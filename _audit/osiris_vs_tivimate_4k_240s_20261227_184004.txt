@@ -1,0 +1,70 @@
+﻿OSIRIS_VS_TIVIMATE_4K 20261227_184004
+HOLD_SECONDS=240
+=== OSIRIS_PID=4244 ===
+      topResumedActivity=ActivityRecord{a73cb7a u0 com.google.android.apps.tv.launcherx/.home.HomeActivity t758}
+Total frames rendered: 301
+Janky frames: 45 (14.95%)
+Janky frames (legacy): 64 (21.26%)
+50th percentile: 11ms
+90th percentile: 36ms
+95th percentile: 65ms
+99th percentile: 150ms
+Number Missed Vsync: 20
+50th gpu percentile: 3ms
+90th gpu percentile: 13ms
+95th gpu percentile: 17ms
+99th gpu percentile: 19ms
+12-27 18:41:34.711  4244  5163 D CCodecConfig: c2 config diff is   c2::u32 coded.vui.color.matrix = 5
+12-27 18:41:34.711  4244  5163 D CCodecConfig:   c2::u32 coded.vui.color.primaries = 6
+12-27 18:41:34.711  4244  5163 D CCodecConfig:   c2::u32 coded.vui.color.range = 2
+12-27 18:41:34.711  4244  5163 D CCodecConfig:   c2::u32 coded.vui.color.transfer = 6
+12-27 18:41:34.713  4244  5163 D BufferPoolAccessor2.0: bufferpool2 0xed5cc088 : 8(67108864 size) total buffers - 1(8388608 size) used buffers - 921/930 (recycle/alloc) - 10/921 (fetch/transfer)
+12-27 18:41:34.718  4244  5163 W Codec2Client: query -- param skipped: index = 1342179345.
+12-27 18:41:34.718  4244  5163 W Codec2Client: query -- param skipped: index = 2415921170.
+12-27 18:41:34.723  4244  5154 D MediaCodec: keep callback message for reclaim
+12-27 18:41:34.723  4244  5178 I CCodecConfig: query failed after returning 8 values (BAD_INDEX)
+12-27 18:41:34.723  4244  5178 D BufferPoolAccessor2.0: bufferpool2 0xed5d0e28 : 4(131072 size) total buffers - 1(32768 size) used buffers - 3594/3599 (recycle/alloc) - 6/7186 (fetch/transfer)
+12-27 18:41:34.730  4244  5163 I MediaCodec: [c2.amlogic.hevc.decoder] setting surface generation to 4345865
+12-27 18:41:34.730  4244  5163 D Codec2-OutputBufferQueue: C2SurfaceSyncMemory created 20(20)
+12-27 18:41:34.730  4244  5163 D Codec2-OutputBufferQueue: remote graphic buffer migration 0/0
+12-27 18:41:34.730  4244  5163 D Codec2Client: setOutputSurface -- generation=4345865 consumer usage=0x900 sync
+12-27 18:41:34.739  4244  5163 D Codec2Client: Surface configure completed
+12-27 18:41:34.740  4244  5163 D CCodecBufferChannel: [c2.amlogic.hevc.decoder#486] MediaCodec discarded an unknown buffer
+12-27 18:41:34.740  4244  5163 D CCodecBufferChannel: [c2.amlogic.hevc.decoder#486] MediaCodec discarded an unknown buffer
+12-27 18:41:34.740  4244  5163 D CCodecBufferChannel: [c2.amlogic.hevc.decoder#486] MediaCodec discarded an unknown buffer
+12-27 18:41:34.740  4244  5163 D CCodecBufferChannel: [c2.amlogic.hevc.decoder#486] MediaCodec discarded an unknown buffer
+12-27 18:41:34.741  4244  5163 D CCodecBufferChannel: [c2.amlogic.hevc.decoder#486] MediaCodec discarded an unknown buffer
+12-27 18:41:34.741  4244  5163 D CCodecBufferChannel: [c2.amlogic.hevc.decoder#486] MediaCodec discarded an unknown buffer
+12-27 18:41:34.741  4244  5163 D CCodecBufferChannel: [c2.amlogic.hevc.decoder#486] MediaCodec discarded an unknown buffer
+12-27 18:41:34.743  4244  5163 D CCodecBufferChannel: [c2.amlogic.hevc.decoder#486] MediaCodec discarded an unknown buffer
+12-27 18:41:34.749  4244  5178 D CCodecBufferChannel: [c2.amlogic.audio.decoder.dts#917] MediaCodec discarded an unknown buffer
+12-27 18:41:34.749  4244  5178 D CCodecBufferChannel: [c2.amlogic.audio.decoder.dts#917] MediaCodec discarded an unknown buffer
+12-27 18:41:34.749  4244  5178 D CCodecBufferChannel: [c2.amlogic.audio.decoder.dts#917] MediaCodec discarded an unknown buffer
+12-27 18:41:34.749  4244  5178 D CCodecBufferChannel: [c2.amlogic.audio.decoder.dts#917] MediaCodec discarded an unknown buffer
+12-27 18:41:34.771  4244  5178 D MediaCodec: flushMediametrics
+12-27 18:41:34.771  4244  5178 D MediaCodec: flushMediametrics
+12-27 18:41:34.771  4244  5178 W MediaCodec: no metrics handle found
+12-27 18:41:34.807  4244  5163 D MediaCodec: flushMediametrics
+12-27 18:41:34.808  4244  5163 D MediaCodec: flushMediametrics
+12-27 18:41:34.809  4244  5163 W MediaCodec: no metrics handle found
+12-27 18:41:39.714  4244  4692 D BufferPoolAccessor2.0: bufferpool2 0xed5cc088 : 0(0 size) total buffers - 0(0 size) used buffers - 928/937 (recycle/alloc) - 10/921 (fetch/transfer)
+12-27 18:41:39.714  4244  4692 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+12-27 18:41:40.715  4244  4692 D BufferPoolAccessor2.0: bufferpool2 0xed5d0e28 : 0(0 size) total buffers - 0(0 size) used buffers - 3597/3603 (recycle/alloc) - 6/7186 (fetch/transfer)
+12-27 18:41:40.715  4244  4692 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+12-27 18:41:40.804  4244  4693 D BufferPoolAccessor2.0: Destruction - bufferpool2 0xed5cc088 cached: 0/0M, 0/0% in use; allocs: 937, 99% recycled; transfers: 921, 99% unfetched
+12-27 18:41:40.805  4244  4693 D BufferPoolAccessor2.0: Destruction - bufferpool2 0xed5d0e28 cached: 0/0M, 0/0% in use; allocs: 3603, 100% recycled; transfers: 7186, 100% unfetched
+12-27 18:41:46.719  4244  4692 D BufferPoolAccessor2.0: evictor expired: 2, evicted: 0
+=== TIVIMATE_PID=5240 ===
+    topResumedActivity=ActivityRecord{94281f u0 ar.tvplayer.tv/.ui.MainActivity t760}
+Total frames rendered: 15305
+Janky frames: 154 (1.01%)
+Janky frames (legacy): 769 (5.02%)
+50th percentile: 8ms
+90th percentile: 19ms
+95th percentile: 28ms
+99th percentile: 46ms
+Number Missed Vsync: 29
+50th gpu percentile: 1ms
+90th gpu percentile: 10ms
+95th gpu percentile: 14ms
+99th gpu percentile: 18ms

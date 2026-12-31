@@ -1,0 +1,130 @@
+
+============================================================
+META
+============================================================
+TIMESTAMP=20261227_172812 | DEVICE=192.168.178.70:5555 | OSIRIS=com.arczi.osiris | TIVIMATE=ar.tvplayer.tv | AUDIO_LOCK=FROZEN
+
+============================================================
+SYSTEM_THERMAL
+============================================================
+/sys/class/thermal/thermal_zone0: =
+
+============================================================
+APP_MEMINFO_OSIRIS_com.arczi.osiris_PID_28064
+============================================================
+Applications Memory Usage (in Kilobytes):
+Uptime: 180698612 Realtime: 260707964
+
+** MEMINFO in pid 28064 [com.arczi.osiris] **
+                   Pss  Private  Private  SwapPss      Rss     Heap     Heap     Heap
+                 Total    Dirty    Clean    Dirty    Total     Size    Alloc     Free
+                ------   ------   ------   ------   ------   ------   ------   ------
+  Native Heap    15131    15028       64       56    15704    29160    17019     2400
+  Dalvik Heap     5330     4696      596     1101     5572    19625     9813     9812
+ Dalvik Other     4253     1344        4       76     7256                           
+        Stack      584      584        0        0      588                           
+       Ashmem       67        0        0        0      388                           
+    Other dev       42       24       12        0      348                           
+     .so mmap    14880      216     4852        6    40520                           
+    .jar mmap    10835        0     5584        0    35284                           
+    .apk mmap      543        0      112        0     2052                           
+    .ttf mmap     2116        0     1988        0     2244                           
+    .dex mmap    19376    19284       48        0    19988                           
+    .oat mmap      300        0       64        0     2004                           
+    .art mmap     8150     5996     1428       90    16704                           
+   Other mmap      366        8      312        0     1060                           
+    GL mtrack    14124    14124        0        0    14124                           
+      Unknown      593      428      148        3      712                           
+        TOTAL    98022    61732    15212     1332   164548    48785    26832    12212
+ 
+ App Summary
+                       Pss(KB)                        Rss(KB)
+                        ------                         ------
+           Java Heap:    12120                          22276
+         Native Heap:    15028                          15704
+                Code:    32148                         107904
+               Stack:      584                            588
+            Graphics:    14124                          14124
+       Private Other:     2940
+              System:    21078
+             Unknown:                                    3952
+ 
+           TOTAL PSS:    98022            TOTAL RSS:   164548       TOTAL SWAP PSS:     1332
+ 
+ Objects
+               Views:       58         ViewRootImpl:        2
+         AppContexts:       14           Activities:        2
+              Assets:       29        AssetManagers:        0
+       Local Binders:       16        Proxy Binders:       39
+       Parcel memory:        5         Parcel count:       20
+    Death Recipients:        0             WebViews:        0
+ 
+ SQL
+         MEMORY_USED:        0
+  PAGECACHE_OVERFLOW:        0          MALLOC_SIZE:        0
+ 
+
+============================================================
+APP_MEMINFO_TIVIMATE_ar.tvplayer.tv_PID_21998
+============================================================
+Applications Memory Usage (in Kilobytes):
+Uptime: 180699453 Realtime: 260708805
+
+** MEMINFO in pid 21998 [ar.tvplayer.tv] **
+                   Pss  Private  Private  SwapPss      Rss     Heap     Heap     Heap
+                 Total    Dirty    Clean    Dirty    Total     Size    Alloc     Free
+                ------   ------   ------   ------   ------   ------   ------   ------
+  Native Heap    13968    12732     1220     8695    14228    36688    20243     7391
+  Dalvik Heap    13581    13472       36       88    13732    20003    15003     5000
+ Dalvik Other     2097     1668      132       76     2612                           
+        Stack      884      836       48      708      888                           
+       Ashmem        4        4        0        0        4                           
+    Other dev        9        0        8        0      228                           
+     .so mmap     1070       40      208      197    13884                           
+    .jar mmap      564        0        0        0     8572                           
+    .apk mmap      189        4       96      488      580                           
+    .dex mmap      196        0      152        4      808                           
+    .oat mmap      352        0        0        0     5576                           
+    .art mmap     5476     3112     1092      261    17268                           
+   Other mmap       45        4       36        4      596                           
+    GL mtrack     2832     2832        0        0     2832                           
+      Unknown     2436      496     1940     2226     2468                           
+        TOTAL    56450    35200     4968    12747    84276    56691    35246    12391
+ 
+ App Summary
+                       Pss(KB)                        Rss(KB)
+                        ------                         ------
+           Java Heap:    17676                          31000
+         Native Heap:    12732                          14228
+                Code:      556                          30068
+               Stack:      836                            888
+            Graphics:     2832                           2832
+       Private Other:     5536
+              System:    16282
+             Unknown:                                    5260
+ 
+           TOTAL PSS:    56450            TOTAL RSS:    84276       TOTAL SWAP PSS:    12747
+ 
+ Objects
+               Views:      978         ViewRootImpl:        1
+         AppContexts:       15           Activities:        1
+              Assets:       37        AssetManagers:        0
+       Local Binders:       31        Proxy Binders:       39
+       Parcel memory:       19         Parcel count:       77
+    Death Recipients:        1             WebViews:        0
+ 
+ SQL
+         MEMORY_USED:      531
+  PAGECACHE_OVERFLOW:      194          MALLOC_SIZE:       46
+ 
+ DATABASES
+      pgsz     dbsz   Lookaside(b) cache hits cache misses cache size  Dbname
+PER CONNECTION STATS
+         4      104            110  2362  1139    25  /data/user/0/ar.tvplayer.tv/no_backup/androidx.work.workdb
+         4        8                    0     0     0    (attached) temp
+         4      104             68   196    49     7  /data/user/0/ar.tvplayer.tv/no_backup/androidx.work.workdb (1)
+         4       56            114   273   180    25  /data/user/0/ar.tvplayer.tv/databases/com.google.android.datatransport.events
+POOL STATS
+     cache hits  cache misses    cache size  Dbname
+           2558          1192          3750  /data/user/0/ar.tvplayer.tv/no_backup/androidx.work.workdb
+            273           181           454  /data/user/0/ar.tvplayer.tv/databases/com.google.android.datatransport.events

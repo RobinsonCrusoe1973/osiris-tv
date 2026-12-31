@@ -1,0 +1,70 @@
+LABEL=osiris_4k_p99_180s PKG=com.arczi.osiris DURATION_SEC=180
+LOGCAT_LINES=4726
+UNDERRUN_HITS=3
+NO_FENCE_HITS=9
+GC_EXPLICIT_HITS=12
+FATAL_ANR_HITS=0
+SAMPLES:
+T+15s | Native Heap:    27780                          28428 | TOTAL PSS:   203101            TOTAL RSS:   264148       TOTAL SWAP PSS:      144 | topResumedActivity=ActivityRecord{395048b u0 com.arczi.osiris/.PlayerActivity t769}
+T+30s | Native Heap:    27756                          28396 | TOTAL PSS:   216408            TOTAL RSS:   273156       TOTAL SWAP PSS:      111 | topResumedActivity=ActivityRecord{395048b u0 com.arczi.osiris/.PlayerActivity t769}
+T+45s | Native Heap:    27836                          28476 | TOTAL PSS:   216574            TOTAL RSS:   273372       TOTAL SWAP PSS:      111 | topResumedActivity=ActivityRecord{395048b u0 com.arczi.osiris/.PlayerActivity t769}
+T+60s | Native Heap:    27848                          28488 | TOTAL PSS:   216657            TOTAL RSS:   273548       TOTAL SWAP PSS:      111 | topResumedActivity=ActivityRecord{395048b u0 com.arczi.osiris/.PlayerActivity t769}
+T+75s | Native Heap:    27672                          28288 | TOTAL PSS:   210875            TOTAL RSS:   266104       TOTAL SWAP PSS:      292 | topResumedActivity=ActivityRecord{395048b u0 com.arczi.osiris/.PlayerActivity t769}
+T+90s | Native Heap:    27704                          28320 | TOTAL PSS:   211003            TOTAL RSS:   266288       TOTAL SWAP PSS:      292 | topResumedActivity=ActivityRecord{395048b u0 com.arczi.osiris/.PlayerActivity t769}
+T+105s | Native Heap:    27720                          28336 | TOTAL PSS:   218922            TOTAL RSS:   274280       TOTAL SWAP PSS:      292 | topResumedActivity=ActivityRecord{395048b u0 com.arczi.osiris/.PlayerActivity t769}
+T+120s | Native Heap:    27764                          28380 | TOTAL PSS:   219955            TOTAL RSS:   275592       TOTAL SWAP PSS:      292 | topResumedActivity=ActivityRecord{395048b u0 com.arczi.osiris/.PlayerActivity t769}
+T+135s | Native Heap:    27768                          28320 | TOTAL PSS:   217713            TOTAL RSS:   267476       TOTAL SWAP PSS:      304 | topResumedActivity=ActivityRecord{395048b u0 com.arczi.osiris/.PlayerActivity t769}
+T+150s | Native Heap:    27900                          28452 | TOTAL PSS:   217685            TOTAL RSS:   267688       TOTAL SWAP PSS:      304 | topResumedActivity=ActivityRecord{395048b u0 com.arczi.osiris/.PlayerActivity t769}
+T+165s | Native Heap:    27892                          28444 | TOTAL PSS:   217699            TOTAL RSS:   267760       TOTAL SWAP PSS:      304 | topResumedActivity=ActivityRecord{395048b u0 com.arczi.osiris/.PlayerActivity t769}
+T+180s | Native Heap:    27900                          28452 | TOTAL PSS:   219207            TOTAL RSS:   269336       TOTAL SWAP PSS:      304 | topResumedActivity=ActivityRecord{395048b u0 com.arczi.osiris/.PlayerActivity t769}
+GFXINFO:
+Total frames rendered: 64
+Janky frames: 19 (29.69%)
+Janky frames (legacy): 21 (32.81%)
+90th percentile: 38ms
+95th percentile: 46ms
+99th percentile: 101ms
+Total frames rendered: 0
+Janky frames: 0 (0.00%)
+Janky frames (legacy): 0 (0.00%)
+90th percentile: 4950ms
+95th percentile: 4950ms
+99th percentile: 4950ms
+Total frames rendered: 0
+Janky frames: 0 (0.00%)
+Janky frames (legacy): 0 (0.00%)
+90th percentile: 4950ms
+95th percentile: 4950ms
+99th percentile: 4950ms
+Total frames rendered: 64
+Janky frames: 19 (29.69%)
+Janky frames (legacy): 21 (32.81%)
+90th percentile: 38ms
+95th percentile: 46ms
+99th percentile: 101ms
+AUDIO_TRACK:
+27291  10121  com.arczi.osiris
+673    1   27291  10121  com.arczi.osiris
+Sample rate: 48000 Hz
+HAL format: 0x1 (AUDIO_FORMAT_PCM_16_BIT)
+Channel count: 2
+Type     Id Active Client Session Port Id S  Flags   Format Chn mask  SRate ST Usg CT  G db  L dB  R dB  VS dB   Server FrmCnt  FrmRdy F Underruns  Flushed BitPerfect   Latency
+Sample rate: 48000 Hz
+HAL format: 0x1 (AUDIO_FORMAT_PCM_16_BIT)
+Channel count: 2
+Sample rate: 48000 Hz
+HAL format: 0x9000000 (AUDIO_FORMAT_AC3)
+Channel count: 6
+Type     Id Active Client Session Port Id S  Flags   Format Chn mask  SRate ST Usg CT  G db  L dB  R dB  VS dB   Server FrmCnt  FrmRdy F Underruns  Flushed BitPerfect
+62	ENUM	1	Audio HAL Format                        PCM, DTS_EXPRESS, > DOLBY_DIGITAL, DTS, DOLBY_DIGITAL_PLUS, DTS_HD, MULTI_CHANNEL PCM, DOLBY_TRUEHD, DTS_HD_MA, HIFI PCM, DOLBY_AC4, DOLBY_MAT, DOLBY_DDP_ATMOS, DOLBY_THD_ATMOS, DOLBY_MAT_ATMOS, DOLBY_AC4_ATMOS, DTS_HP, DOLBY_DDP_ATMOS_PROMPT_ON_ATMOS, DOLBY_THD_ATMOS_PROMPT_ON_ATMOS, DOLBY_MAT_ATMOS_PROMPT_ON_ATMOS, DOLBY_AC4_ATMOS_PROMPT_ON_ATMOS,
+-   Sample rate: 32000 Hz
+-   HAL format: 0x1 (AUDIO_FORMAT_PCM_16_BIT)
+-   Channel count: 1
+-   Sample rate: 8000 Hz
+-   HAL format: 0xd000000 (AUDIO_FORMAT_IEC61937)
+-   Channel count: 1
+-   Sample rate: 32000 Hz
+-   HAL format: 0x9000000 (AUDIO_FORMAT_AC3)
+-   Channel count: 1
+-   Sample rate: 32000 Hz
+-   HAL format: 0x9000000 (AUDIO_FORMAT_AC3)

@@ -1,0 +1,19 @@
+﻿=== POST TEST CHECK (20261229_182045) ===
+
+    versionCode=1 minSdk=24 targetSdk=35
+    versionName=1.0
+    lastUpdateTime=2026-12-29 18:20:12
+  * Task{b034be0 #911 type=standard A=10121:com.arczi.osiris U=0 visible=true visibleRequested=true mode=fullscreen tra
+nslucent=false sz=1}
+    mLastPausedActivity: ActivityRecord{4b35e3 u0 com.arczi.osiris/.SplashActivity t-1 f}}
+    topResumedActivity=ActivityRecord{cd969c u0 com.arczi.osiris/.MainActivity t911}
+    * Hist  #0: ActivityRecord{cd969c u0 com.arczi.osiris/.MainActivity t911}
+      packageName=com.arczi.osiris processName=com.arczi.osiris
+      launchedFromUid=10121 launchedFromPackage=com.arczi.osiris launchedFromFeature=null userId=0
+      app=ProcessRecord{79af55e 17402:com.arczi.osiris/u0a121}
+      Intent { cmp=com.arczi.osiris/.MainActivity }
+      rootOfTask=true task=Task{b034be0 #911 type=standard A=10121:com.arczi.osiris}
+      taskAffinity=10121:com.arczi.osiris
+--- LOGCAT E (OSIRIS/RUNTIME/EXO) ---
+
+

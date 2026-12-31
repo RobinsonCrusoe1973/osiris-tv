@@ -1,0 +1,73 @@
+REPORT=switch_test_osiris_120s_20261228_111458.txt
+LOGCAT=switch_test_osiris_120s_logcat_20261228_111458.txt
+--- GFXINFO_RAW ---
+GFXINFO:
+Total frames rendered: 743
+Janky frames: 321 (43.20%)
+Janky frames (legacy): 256 (34.45%)
+90th percentile: 38ms
+95th percentile: 69ms
+99th percentile: 550ms
+Total frames rendered: 18
+Janky frames: 13 (72.22%)
+Janky frames (legacy): 13 (72.22%)
+90th percentile: 950ms
+95th percentile: 2450ms
+99th percentile: 2450ms
+Total frames rendered: 284
+Janky frames: 67 (23.59%)
+Janky frames (legacy): 154 (54.23%)
+90th percentile: 40ms
+95th percentile: 73ms
+99th percentile: 750ms
+Total frames rendered: 410
+Janky frames: 237 (57.80%)
+Janky frames (legacy): 76 (18.54%)
+90th percentile: 25ms
+95th percentile: 40ms
+99th percentile: 150ms
+
+--- LOGCAT_COUNTS ---
+underrun=6
+no_present_fence=6
+GC_explicit=12
+Codec_error=0
+--- DISPLAY_MODE ---
+DisplayDeviceInfo{"Wbudowany ekran": uniqueId="local:4613572469144303371", 3840 x 2160, modeId 258, renderFrameRate 59.94006, defaultModeId 258, supportedModes [{id=256, width=1920, height=1080, fps=59.94006, alternativeRefreshRates=[], supportedHdrTypes=[2]}, {id=257, width=1920, height=1080, fps=60.000004, alternativeRefreshRates=[], supportedHdrTypes=[2]}, {id=258, width=3840, height=2160, fps=59.94006, alternativeRefreshRates=[], supportedHdrTypes=[2]}, {id=259, width=3840, height=2160, fps=60.000004, alternativeRefreshRates=[], supportedHdrTypes=[2]}, {id=260, width=3840, height=2160, fps=50.0, alternativeRefreshRates=[], supportedHdrTypes=[2]}, {id=261, width=3840, height=2160, fps=29.97003, alternativeRefreshRates=[], supportedHdrTypes=[2]}, {id=262, width=3840, height=2160, fps=30.000002, alternativeRefreshRates=[], supportedHdrTypes=[2]}, {id=263, width=3840, height=2160, fps=25.0, alternativeRefreshRates=[], supportedHdrTypes=[2]}, {id=264, width=3840, height=2160, fps=23.976025, alternativeRefreshRates=[], supportedHdrTypes=[2]}, {id=265, width=3840, height=2160, fps=24.000002, alternativeRefreshRates=[], supportedHdrTypes=[2]}, {id=266, width=1920, height=1080, fps=50.0, alternativeRefreshRates=[], supportedHdrTypes=[2]}, {id=267, width=1280, height=720, fps=59.94006, alternativeRefreshRates=[], supportedHdrTypes=[2]}, {id=268, width=1280, height=720, fps=60.000004, alternativeRefreshRates=[], supportedHdrTypes=[2]}, {id=269, width=1280, height=720, fps=50.0, alternativeRefreshRates=[], supportedHdrTypes=[2]}], colorMode 0, supportedColorModes [0], hdrCapabilities HdrCapabilities{mSupportedHdrTypes=[2], mMaxLuminance=102.0, mMaxAverageLuminance=89.0, mMinLuminance=40.0}, isForceSdr false, allmSupported false, gameContentTypeSupported false, density 640, 162.56 x 161.364 dpi, appVsyncOff 2000000, presDeadline 13683333, touch INTERNAL, rotation 0, type INTERNAL, address {port=11, model=0x4006b3b788de37}, deviceProductInfo DeviceProductInfo{name=VG27WQ, manufacturerPnpId=AUS, productId=10027, modelYear=null, manufactureDate=ManufactureDate{week=50, year=2020}, connectionToSinkType=2}, state ON, committedState ON, frameRateOverride , brightnessMinimum 0.0, brightnessMaximum 1.0, brightnessDefault 0.39763778, hdrSdrRatio NaN, FLAG_ALLOWED_TO_BE_DEFAULT_DISPLAY, FLAG_ROTATES_WITH_CONTENT, FLAG_SECURE, FLAG_SUPPORTS_PROTECTED_BUFFERS, FLAG_TRUSTED, installOrientation 0, displayShape DisplayShape{ spec=-545313861 displayWidth=3840 displayHeight=2160 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}}
+DisplayMode{id=255, width=1920, height=1080, xDpi=81.28, yDpi=80.682, refreshRate=59.94006, appVsyncOffsetNanos=2000000, presentationDeadlineNanos=13683333, supportedHdrTypes=[2], group=0}
+DisplayMode{id=256, width=1920, height=1080, xDpi=81.28, yDpi=80.682, refreshRate=60.000004, appVsyncOffsetNanos=2000000, presentationDeadlineNanos=13666666, supportedHdrTypes=[2], group=1}
+DisplayMode{id=257, width=3840, height=2160, xDpi=162.56, yDpi=161.364, refreshRate=59.94006, appVsyncOffsetNanos=2000000, presentationDeadlineNanos=13683333, supportedHdrTypes=[2], group=2}
+DisplayMode{id=258, width=3840, height=2160, xDpi=162.56, yDpi=161.364, refreshRate=60.000004, appVsyncOffsetNanos=2000000, presentationDeadlineNanos=13666666, supportedHdrTypes=[2], group=3}
+DisplayMode{id=259, width=3840, height=2160, xDpi=162.56, yDpi=161.364, refreshRate=50.0, appVsyncOffsetNanos=2000000, presentationDeadlineNanos=17000000, supportedHdrTypes=[2], group=4}
+DisplayMode{id=260, width=3840, height=2160, xDpi=162.56, yDpi=161.364, refreshRate=29.97003, appVsyncOffsetNanos=2000000, presentationDeadlineNanos=30366666, supportedHdrTypes=[2], group=5}
+DisplayMode{id=261, width=3840, height=2160, xDpi=162.56, yDpi=161.364, refreshRate=30.000002, appVsyncOffsetNanos=2000000, presentationDeadlineNanos=30333333, supportedHdrTypes=[2], group=6}
+DisplayMode{id=262, width=3840, height=2160, xDpi=162.56, yDpi=161.364, refreshRate=25.0, appVsyncOffsetNanos=2000000, presentationDeadlineNanos=37000000, supportedHdrTypes=[2], group=7}
+DisplayMode{id=263, width=3840, height=2160, xDpi=162.56, yDpi=161.364, refreshRate=23.976025, appVsyncOffsetNanos=2000000, presentationDeadlineNanos=38708332, supportedHdrTypes=[2], group=8}
+DisplayMode{id=264, width=3840, height=2160, xDpi=162.56, yDpi=161.364, refreshRate=24.000002, appVsyncOffsetNanos=2000000, presentationDeadlineNanos=38666666, supportedHdrTypes=[2], group=9}
+DisplayMode{id=265, width=1920, height=1080, xDpi=81.28, yDpi=80.682, refreshRate=50.0, appVsyncOffsetNanos=2000000, presentationDeadlineNanos=17000000, supportedHdrTypes=[2], group=12}
+--- AUDIO_TRACK_OSIRIS ---
+Client: 19683
+19683  10121  com.arczi.osiris
+377    1   19683  10121  com.arczi.osiris
+Sample rate: 48000 Hz
+HAL format: 0x1 (AUDIO_FORMAT_PCM_16_BIT)
+Channel count: 2
+Processing format: 0x1 (AUDIO_FORMAT_PCM_16_BIT)
+Type     Id Active Client Session Port Id S  Flags   Format Chn mask  SRate ST Usg CT  G db  L dB  R dB  VS dB   Server FrmCnt  FrmRdy F Underruns  Flushed BitPerfect   Latency
+Sample rate: 48000 Hz
+HAL format: 0x1 (AUDIO_FORMAT_PCM_16_BIT)
+Channel count: 2
+Processing format: 0x1 (AUDIO_FORMAT_PCM_16_BIT)
+12-28 11:08:39.512 AT::add       (0xf3580010)          74     no  19683     369     221 A  0x000 00000001 00000001  44100  3   0  0  -inf  -1.9  -1.9     0  00000000  22050       0 f         0        0      false       new
+12-28 11:08:39.557 AT::remove    (0xf3580010)          74     no  19683     369     221 S  0x600 00000001 00000001  44100  3   0  0  -inf  -1.9  -1.9     0  00000000  22050       0 f         0        0      false   66.21 k
+12-28 11:08:44.951 removeTrack_l (0xf3580010)          74     no  19683     369     221 T  0x600 00000001 00000001  44100  3   0  0  -inf  -1.9  -1.9     0  00000000  22050       0 f         0        0      false   66.21 k
+Sample rate: 48000 Hz
+HAL format: 0xa000000 (AUDIO_FORMAT_E_AC3)
+Channel count: 6
+Processing format: 0xa000000 (AUDIO_FORMAT_E_AC3)
+Type     Id Active Client Session Port Id S  Flags   Format Chn mask  SRate ST Usg CT  G db  L dB  R dB  VS dB   Server FrmCnt  FrmRdy F Underruns  Flushed BitPerfect
+75    yes  19683     377     235 A  0x000 0A000000 0000003F  48000  3   1  3     0     0     0     0  01581000 192000  192000 A         0        0      false
+12-28 11:11:45.419 AT::add       (0xf3580010)          75     no  19683     377     235 A  0x000 0A000000 0000003F  48000  3   1  3  -inf     0     0     0  00000000 192000  192000 f         0        0      false
+12-28 11:12:25.116 AT::remove    (0xf3580010)          75     no  19683     377     235 P  0x200 0A000000 0000003F  48000  3   1  3     0     0     0     0  00307B00 192000  182016 A         0        0      false
+12-28 11:15:43.133 AT::add       (0xf3580010)          75     no  19683     377     235 r  0x000 0A000000 0000003F  48000  3   1  3     0     0     0     0  00307B00 192000  192000 f         0        0      false
+12-28 11:16:44.656 AT::remove    (0xf3580010)          75     no  19683     377     235 P  0x000 0A000000 0000003F  48000  3   1  3     0     0     0     0  007B9900 192000  192000 A         0        0      false

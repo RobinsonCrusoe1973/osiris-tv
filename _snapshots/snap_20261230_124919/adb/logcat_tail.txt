@@ -1,0 +1,223 @@
+﻿
+D/ProfileInstaller(11944): Installing profile for com.arczi.osiris
+D/ActivityManager(  663): freezing 11944 com.arczi.osiris
+I/Finsky  (32134): [2] VerifyApps: Install-time verification requested for package com.arczi.osiris, PackageManager id 
+= 65, Verifier id = 412f0ee1-f71b-4eae-874c-70793aa43b39
+I/Finsky  (32134): [443] VerifyApps: Anti-malware verification task started for package=com.arczi.osiris
+I/Finsky  (32134): [443] VerifyApps: chooseScanResult for package=com.arczi.osiris with timeout=15000ms
+I/Finsky  (32134): [77] VerifyApps: Starting APK Analysis scan for com.arczi.osiris.
+I/Finsky  (32134): [77] VerifyApps: APK Analysis scan skipped for com.arczi.osiris.
+I/Finsky  (32134): [443] VerifyApps: firstScanResult for package=com.arczi.osiris: 0
+I/Finsky  (32134): [446] VerifyApps: Verification package=com.arczi.osiris, id=65, response=0, upload_requested=false, 
+enable_ecm=false
+I/Finsky  (32134): [446] VerifyApps: PAM result saving to datastore delayed for package: com.arczi.osiris
+I/Finsky  (32134): [443] VerifyApps: overallScanResult for package=com.arczi.osiris: 0
+I/Finsky  (32134): [443] VerifyApps: chooseScanResult returning verdict 0 for package=com.arczi.osiris
+I/Finsky  (32134): [2] VerifyApps: Install-time verification complete: id=65, package_name=com.arczi.osiris
+I/ActivityManager(  663): Force stopping com.arczi.osiris appid=10121 user=-1: installPackageLI
+I/ActivityManager(  663): Killing 11944:com.arczi.osiris/u0a121 (adj 900): stop com.arczi.osiris due to installPackageL
+I
+I/PackageManager(  663): Update package com.arczi.osiris code path from /data/app/~~35WjryzsTrc9247oBltk7g==/com.arczi.
+osiris-Su666nW5ntY0Tzq6ullRYg== to /data/app/~~c35HSWQexv1ByhHrB4Q4eg==/com.arczi.osiris-mq90wJmOVWMuVYYml1S8Xg==; Reta
+in data and using new
+V/ActivityManager(  663): Got obituary of 11944:com.arczi.osiris
+E/vold    (  242): Failed to find mounted volume for /sdcard/Android/obb/com.arczi.osiris/
+E/StorageManagerService(  663): Failed to fixup app dir for com.arczi.osiris
+I/ActivityManager(  663): Force stopping com.arczi.osiris appid=10121 user=10: pkg removed
+I/ActivityManager(  663): Force stopping com.arczi.osiris appid=10121 user=0: pkg removed
+I/Finsky  (32134): [2] AIM: AppInfoCacheUpdater -> invalidating apps: [com.arczi.osiris]
+I/Finsky  (32134): [78] AIM: AppInfoManager-Perf > OnDeviceAppInfo > cacheHitCount=0, cacheMissCount=1. Missed  in cach
+e (limit 10) : [com.arczi.osiris]
+I/SdkSandboxManager(  663): No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10121, mPackageName='com
+.arczi.osiris, mAppProcessToken='null'}
+I/SdkSandboxManager(  663): No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10121, mPackageName='com
+.arczi.osiris, mAppProcessToken='null'}
+W/PackageConfigPersister(  663): App-specific configuration not found for packageName: com.arczi.osiris and userId: 10
+I/Finsky:background(32221): [76] IQ:PSL: skipping onPackageRemoved(replacing=true) for untracked package=com.arczi.osir
+is
+I/Finsky  (32134): [2] AIM: AppInfoCacheUpdater -> invalidating apps: [com.arczi.osiris]
+I/Finsky  (32134): [451] Asset module broadcast after update successful for package com.arczi.osiris.
+I/Finsky  (32134): [77] AIM: AppInfoManager-Perf > OnDeviceAppInfo > cacheHitCount=0, cacheMissCount=1. Missed  in cach
+e (limit 10) : [com.arczi.osiris]
+W/AlarmManager(  663): Package com.arczi.osiris, uid 10121 lost permission to set exact alarms!
+W/AlarmManager(  663): Package com.arczi.osiris, uid 1010121 lost permission to set exact alarms!
+I/ActivityManager(  663): Force stopping com.arczi.osiris appid=10121 user=0: from pid 12129
+I/katniss_interactor_PackageCache( 1574): Apps for Intent { act=android.intent.action.MAIN cat=[android.intent.category
+.LEANBACK_LAUNCHER] }: [AppInfo(enabled=true, longVersionCode=85440928, packageName=com.android.vending, versionCode=85
+440928, versionName=54.4.09-34 [8] [PR] 1025624981), AppInfo(enabled=true, longVersionCode=803302320, packageName=com.g
+oogle.android.youtube.tv, versionCode=803302320, versionName=8.03.302), AppInfo(enabled=true, longVersionCode=112007300
+, packageName=com.google.android.youtube.tvmusic, versionCode=112007300, versionName=1.12.07), AppInfo(enabled=true, lo
+ngVersionCode=11900120, packageName=com.wolf.firelauncher, versionCode=11900120, versionName=0.1.9-Wolf), AppInfo(enabl
+ed=true, longVersionCode=606024150, packageName=com.amazon.amazonvideo.livingroom, versionCode=606024150, versionName=6
+.24.15+v16.0.1.422-allAbis), AppInfo(enabled=true, longVersionCode=717635470, packageName=com.google.android.play.games
+, versionCode=717635470, versionName=2026.11.71763 (1028004192.1028004192-040700)), AppInfo(enabled=true, longVersionCo
+de=28901, packageName=com.netflix.ninja, versionCode=28901, versionName=13.2.4 build 28901), AppInfo(enabled=true, long
+VersionCode=5332, packageName=ar.tvplayer.tv, versionCode=5332, versionName=5.3.3), AppInfo(enabled=true, longVersionCo
+de=1, packageName=com.arczi.osiris, versionCode=1, versionName=1.0), AppInfo(enabled=true, longVersionCode=75, packageN
+ame=com.esaba.downloader, versionCode=75, versionName=2.0.4-ForGoogleAndroidDevices)]
+D/PowerManagerService(  663): updateWakeLockWorkSourceInternal: lock=186858639 [Icing], ws=WorkSource{10067 com.google.
+android.gms, 10121 com.arczi.osiris}
+I/katniss_interactor_PackageCache( 1574): Apps for Intent { act=android.intent.action.MAIN cat=[android.intent.category
+.LEANBACK_LAUNCHER] }: [AppInfo(enabled=true, longVersionCode=85440928, packageName=com.android.vending, versionCode=85
+440928, versionName=54.4.09-34 [8] [PR] 1025624981), AppInfo(enabled=true, longVersionCode=803302320, packageName=com.g
+oogle.android.youtube.tv, versionCode=803302320, versionName=8.03.302), AppInfo(enabled=true, longVersionCode=112007300
+, packageName=com.google.android.youtube.tvmusic, versionCode=112007300, versionName=1.12.07), AppInfo(enabled=true, lo
+ngVersionCode=11900120, packageName=com.wolf.firelauncher, versionCode=11900120, versionName=0.1.9-Wolf), AppInfo(enabl
+ed=true, longVersionCode=606024150, packageName=com.amazon.amazonvideo.livingroom, versionCode=606024150, versionName=6
+.24.15+v16.0.1.422-allAbis), AppInfo(enabled=true, longVersionCode=717635470, packageName=com.google.android.play.games
+, versionCode=717635470, versionName=2026.11.71763 (1028004192.1028004192-040700)), AppInfo(enabled=true, longVersionCo
+de=28901, packageName=com.netflix.ninja, versionCode=28901, versionName=13.2.4 build 28901), AppInfo(enabled=true, long
+VersionCode=5332, packageName=ar.tvplayer.tv, versionCode=5332, versionName=5.3.3), AppInfo(enabled=true, longVersionCo
+de=1, packageName=com.arczi.osiris, versionCode=1, versionName=1.0), AppInfo(enabled=true, longVersionCode=75, packageN
+ame=com.esaba.downloader, versionCode=75, versionName=2.0.4-ForGoogleAndroidDevices)]
+D/PowerManagerService(  663): updateWakeLockWorkSourceInternal: lock=186858639 [Icing], ws=WorkSource{10067 com.google.
+android.gms, 10121 com.arczi.osiris}
+W/SQLiteLog(30334): (28) double-quoted string literal: "com.arczi.osiris"
+I/katniss_interactor_PackageCache( 1574): Apps for Intent { act=android.intent.action.MAIN cat=[android.intent.category
+.LEANBACK_LAUNCHER] }: [AppInfo(enabled=true, longVersionCode=85440928, packageName=com.android.vending, versionCode=85
+440928, versionName=54.4.09-34 [8] [PR] 1025624981), AppInfo(enabled=true, longVersionCode=803302320, packageName=com.g
+oogle.android.youtube.tv, versionCode=803302320, versionName=8.03.302), AppInfo(enabled=true, longVersionCode=112007300
+, packageName=com.google.android.youtube.tvmusic, versionCode=112007300, versionName=1.12.07), AppInfo(enabled=true, lo
+ngVersionCode=11900120, packageName=com.wolf.firelauncher, versionCode=11900120, versionName=0.1.9-Wolf), AppInfo(enabl
+ed=true, longVersionCode=606024150, packageName=com.amazon.amazonvideo.livingroom, versionCode=606024150, versionName=6
+.24.15+v16.0.1.422-allAbis), AppInfo(enabled=true, longVersionCode=717635470, packageName=com.google.android.play.games
+, versionCode=717635470, versionName=2026.11.71763 (1028004192.1028004192-040700)), AppInfo(enabled=true, longVersionCo
+de=28901, packageName=com.netflix.ninja, versionCode=28901, versionName=13.2.4 build 28901), AppInfo(enabled=true, long
+VersionCode=5332, packageName=ar.tvplayer.tv, versionCode=5332, versionName=5.3.3), AppInfo(enabled=true, longVersionCo
+de=1, packageName=com.arczi.osiris, versionCode=1, versionName=1.0), AppInfo(enabled=true, longVersionCode=75, packageN
+ame=com.esaba.downloader, versionCode=75, versionName=2.0.4-ForGoogleAndroidDevices)]
+D/AndroidRuntime(12144): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+I/AndroidRuntime(12144): Using default boot image
+I/AndroidRuntime(12144): Leaving lock profiling enabled
+D/AndroidRuntime(12144): Calling main entry com.android.commands.monkey.Monkey
+W/Monkey  (12144): args: [-p, com.arczi.osiris, -c, android.intent.category.LEANBACK_LAUNCHER, 1]
+W/Monkey  (12144):  arg: "com.arczi.osiris"
+W/Monkey  (12144): data="com.arczi.osiris"
+I/ActivityTaskManager(  663): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LEANBACK_LAUNCHER] 
+flg=0x10200000 cmp=com.arczi.osiris/.SplashActivity} with LAUNCH_MULTIPLE from uid 2000 (BAL_ALLOW_PERMISSION) result c
+ode=0
+V/WindowManagerShell(  996): Transition requested: android.os.BinderProxy@7374bfe TransitionRequestInfo { type = OPEN, 
+triggerTask = TaskInfo{userId=0 taskId=994 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAI
+N cat=[android.intent.category.LEANBACK_LAUNCHER] flg=0x10200000 cmp=com.arczi.osiris/.SplashActivity } baseActivity=Co
+mponentInfo{com.arczi.osiris/com.arczi.osiris.SplashActivity} topActivity=ComponentInfo{com.arczi.osiris/com.arczi.osir
+is.SplashActivity} origActivity=null realActivity=ComponentInfo{com.arczi.osiris/com.arczi.osiris.SplashActivity} numAc
+tivities=1 lastActiveTime=61009247 supportsMultiWindow=false resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 de
+faultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@26ef5f} topActivityType=1 pictureInPicturePa
+rams=null shouldDockBigOverlays=true launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=nu
+ll topActivityInfo=ActivityInfo{ffd0dac com.arczi.osiris.SplashActivity} launchCookies=[] positionInParent=Point(0, 0) 
+parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false
+ topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetter
+boxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHei
+ght=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = n
+ull }
+I/AndroidRuntime(12144): VM exiting with result code 0.
+I/ActivityManager(  663): Start proc 12209:com.arczi.osiris/u0a121 for next-top-activity {com.arczi.osiris/com.arczi.os
+iris.SplashActivity}
+W/ziparchive(12209): Unable to open '/data/app/~~c35HSWQexv1ByhHrB4Q4eg==/com.arczi.osiris-mq90wJmOVWMuVYYml1S8Xg==/bas
+e.dm': No such file or directory
+W/ziparchive(12209): Unable to open '/data/app/~~c35HSWQexv1ByhHrB4Q4eg==/com.arczi.osiris-mq90wJmOVWMuVYYml1S8Xg==/bas
+e.dm': No such file or directory
+D/[VoiceSubtitle-ActivityListener]( 7901): Foreground app changed to: com.arczi.osiris
+D/[VoiceSubtitle-SubtitleService]( 7901): ---onForegroundAppChanged: com.arczi.osiris
+D/nativeloader(12209): Configuring clns-4 for other apk /data/app/~~c35HSWQexv1ByhHrB4Q4eg==/com.arczi.osiris-mq90wJmOV
+WMuVYYml1S8Xg==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~c35HSWQexv1ByhHrB4Q4eg==/com
+.arczi.osiris-mq90wJmOVWMuVYYml1S8Xg==/lib/arm, permitted_path=/data:/mnt/expand:/data/user/0/com.arczi.osiris
+V/GraphicsEnvironment(12209): ANGLE GameManagerService for com.arczi.osiris: false
+V/GraphicsEnvironment(12209): com.arczi.osiris is not listed in per-application setting
+D/CoreBackPreview(  663): Window{ab67283 u0 com.arczi.osiris/com.arczi.osiris.SplashActivity}: Setting back callback On
+BackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@679dc39, mPriority=0, mIsAnimationCa
+llback=false}
+W/ziparchive(  663): Unable to open '/data/app/~~c35HSWQexv1ByhHrB4Q4eg==/com.arczi.osiris-mq90wJmOVWMuVYYml1S8Xg==/bas
+e.dm': No such file or directory
+I/ActivityTaskManager(  663): Displayed com.arczi.osiris/.SplashActivity for user 0: +2s31ms
+V/WindowManager(  663): Sent Transition #465 createdAt=12-30 12:49:24.673 via request=TransitionRequestInfo { type = OP
+EN, triggerTask = TaskInfo{userId=0 taskId=994 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action
+.MAIN cat=[android.intent.category.LEANBACK_LAUNCHER] flg=0x10200000 cmp=com.arczi.osiris/.SplashActivity } baseActivit
+y=ComponentInfo{com.arczi.osiris/com.arczi.osiris.SplashActivity} topActivity=ComponentInfo{com.arczi.osiris/com.arczi.
+osiris.SplashActivity} origActivity=null realActivity=ComponentInfo{com.arczi.osiris/com.arczi.osiris.SplashActivity} n
+umActivities=1 lastActiveTime=61009247 supportsMultiWindow=false resizeMode=1 isResizeable=true minWidth=-1 minHeight=-
+1 defaultMinSize=220 token=WCT{RemoteToken{1302f5 Task{71fbd2a #994 type=standard A=10121:com.arczi.osiris}}} topActivi
+tyType=1 pictureInPictureParams=null shouldDockBigOverlays=true launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1
+ displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{17d188a com.arczi.osiris.SplashActivity} launchCookies=[] po
+sitionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false to
+pActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleT
+ap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth
+=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransitio
+n = null, displayChange = null }
+V/WindowManager(  663):     info={id=465 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{1302f5 Task{71fbd2a #
+994 type=standard A=10121:com.arczi.osiris}}} m=OPEN f=NONE leash=Surface(name=Task=994)/@0x12527e sb=Rect(0, 0 - 1920,
+ 1080) eb=Rect(0, 0 - 1920, 1080) d=0},{WCT{RemoteToken{84f8d9b Task{af63348 #1 type=home}}} m=TO_BACK f=NONE leash=Sur
+face(name=Task=1)/@0x8796273 sb=Rect(0, 0 - 1920, 1080) eb=Rect(0, 0 - 1920, 1080) d=0}]}
+I/ImeTracker(  663): com.arczi.osiris:c986e64a: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDO
+W
+I/ImeTracker(  663): com.arczi.osiris:c986e64a: onCancelled at PHASE_SERVER_SHOULD_HIDE
+I/GoogleInputMethodService( 1426): GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{EditorInfo{pack
+ageName=com.arczi.osiris, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=f
+alse, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd
+=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+W/TifLauncherHelper( 1645): Allow remove LastInput? com.arczi.osiris in foreground
+I/ActivityTaskManager(  663): START u0 {cmp=com.arczi.osiris/.MainActivity} with LAUNCH_MULTIPLE from uid 10121 (BAL_AL
+LOW_VISIBLE_WINDOW) result code=0
+V/WindowManagerShell(  996): Transition requested: android.os.BinderProxy@b3539dc TransitionRequestInfo { type = OPEN, 
+triggerTask = TaskInfo{userId=0 taskId=994 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAI
+N cat=[android.intent.category.LEANBACK_LAUNCHER] flg=0x10200000 cmp=com.arczi.osiris/.SplashActivity } baseActivity=Co
+mponentInfo{com.arczi.osiris/com.arczi.osiris.SplashActivity} topActivity=ComponentInfo{com.arczi.osiris/com.arczi.osir
+is.MainActivity} origActivity=null realActivity=ComponentInfo{com.arczi.osiris/com.arczi.osiris.SplashActivity} numActi
+vities=2 lastActiveTime=61012364 supportsMultiWindow=false resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defa
+ultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@972dae5} topActivityType=1 pictureInPicturePar
+ams=null shouldDockBigOverlays=true launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=nul
+l topActivityInfo=ActivityInfo{6b729ba com.arczi.osiris.MainActivity} launchCookies=[] positionInParent=Point(0, 0) par
+entTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topAc
+tivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVer
+ticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1
+ locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+D/CoreBackPreview(  663): Window{f976e63 u0 com.arczi.osiris/com.arczi.osiris.MainActivity}: Setting back callback OnBa
+ckInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@205eb19, mPriority=0, mIsAnimationCall
+back=false}
+V/WindowManagerShell(  996): onTransitionReady android.os.BinderProxy@b3539dc: {id=466 t=OPEN f=0x0 trk=0 r=[0@Point(0,
+ 0)] c=[{null m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{9461e06 u0 com.arczi.osiris/.MainActivity)/@0xa8fa0
+6b sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1920, 1080) d=-1->0 r=-1->0:-1},{null m=CLOSE f=FILLS_TASK leash=Surface(name=Ac
+tivityRecord{dfcd615 u0 com.arczi.osiris/.SplashActivity)/@0xfca17c8 sb=Rect(0, 0 - 1920, 1080) eb=Rect(0, 0 - 1920, 10
+80) d=0}]}
+V/WindowManagerShell(  996): Transition doesn't have explicit remote, search filters for match for {id=466 t=OPEN f=0x0
+ trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{9461e06 u0 com.arczi.osiris/.Ma
+inActivity)/@0xa8fa06b sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1920, 1080) d=-1->0 r=-1->0:-1},{null m=CLOSE f=FILLS_TASK l
+eash=Surface(name=ActivityRecord{dfcd615 u0 com.arczi.osiris/.SplashActivity)/@0xfca17c8 sb=Rect(0, 0 - 1920, 1080) eb=
+Rect(0, 0 - 1920, 1080) d=0}]}
+V/WindowManagerShell(  996): start default transition animation, info = {id=466 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=
+[{null m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{9461e06 u0 com.arczi.osiris/.MainActivity)/@0xa8fa06b sb=R
+ect(0, 0 - 0, 0) eb=Rect(0, 0 - 1920, 1080) d=-1->0 r=-1->0:-1},{null m=CLOSE f=FILLS_TASK leash=Surface(name=ActivityR
+ecord{dfcd615 u0 com.arczi.osiris/.SplashActivity)/@0xfca17c8 sb=Rect(0, 0 - 1920, 1080) eb=Rect(0, 0 - 1920, 1080) d=0
+}]}
+I/ActivityTaskManager(  663): Displayed com.arczi.osiris/.MainActivity for user 0: +1s122ms
+V/WindowManager(  663): Sent Transition #466 createdAt=12-30 12:49:27.793 via request=TransitionRequestInfo { type = OP
+EN, triggerTask = TaskInfo{userId=0 taskId=994 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action
+.MAIN cat=[android.intent.category.LEANBACK_LAUNCHER] flg=0x10200000 cmp=com.arczi.osiris/.SplashActivity } baseActivit
+y=ComponentInfo{com.arczi.osiris/com.arczi.osiris.SplashActivity} topActivity=ComponentInfo{com.arczi.osiris/com.arczi.
+osiris.MainActivity} origActivity=null realActivity=ComponentInfo{com.arczi.osiris/com.arczi.osiris.SplashActivity} num
+Activities=2 lastActiveTime=61012364 supportsMultiWindow=false resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 
+defaultMinSize=220 token=WCT{RemoteToken{1302f5 Task{71fbd2a #994 type=standard A=10121:com.arczi.osiris}}} topActivity
+Type=1 pictureInPictureParams=null shouldDockBigOverlays=true launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 d
+isplayCutoutSafeInsets=null topActivityInfo=ActivityInfo{eba3ea com.arczi.osiris.MainActivity} launchCookies=[] positio
+nInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivit
+yInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= fals
+e topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topA
+ctivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null
+, displayChange = null }
+V/WindowManager(  663):     info={id=466 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK leash=Surfac
+e(name=ActivityRecord{9461e06 u0 com.arczi.osiris/.MainActivity)/@0x90ebc8c sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1920, 1
+080) d=-1->0 r=-1->0:-1},{null m=CLOSE f=FILLS_TASK leash=Surface(name=ActivityRecord{dfcd615 u0 com.arczi.osiris/.Spla
+shActivity)/@0xf888dbf sb=Rect(0, 0 - 1920, 1080) eb=Rect(0, 0 - 1920, 1080) d=0}]}
+D/CoreBackPreview(  663): Window{ab67283 u0 com.arczi.osiris/com.arczi.osiris.SplashActivity}: Setting back callback nu
+ll
+W/InputManager-JNI(  663): Input channel object 'ab67283 com.arczi.osiris/com.arczi.osiris.SplashActivity (client)' was
+ disposed without first being removed with the input manager!
+I/ImeTracker(  663): com.arczi.osiris:4ed3be06: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDO
+W
+I/ImeTracker(  663): com.arczi.osiris:4ed3be06: onCancelled at PHASE_SERVER_SHOULD_HIDE
+I/GoogleInputMethodService( 1426): GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{EditorInfo{pack
+ageName=com.arczi.osiris, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=f
+alse, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd
+=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+
+

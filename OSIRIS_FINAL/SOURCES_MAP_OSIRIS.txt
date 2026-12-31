@@ -1,0 +1,16 @@
+=== ZRODLO FINALIZACJI OSIRIS (2026-12-29) ===
+GLOWNY_PROJEKT: F:\Gry\osiris (1486 plikow, 9 APK, GradleCfg=True, Manifest=True, GradleBat=False)
+LAB_TESTY:      F:\Gry\Osiris_LAB (3753 plikow, 3 APK)
+ARCHIWUM:       F:\Gry\Osiris_ARCHIVE, F:\Gry\Osiris_archive_20261228, OSIRIS_BACKUP_2026-12-29_13-49
+ZAMROZONE_AUDIO: AudioOutputMode, osiris_audio_prefs, TrackSelector (NIE DOTYKAC, bez pm clear)
+
+=== KLUCZOWE PLIKI W F:\Gry\osiris ===
+app\build.gradle                                     BRAK
+app\build.gradle.kts                                 OK  (26.12.2026 19:40:20)
+settings.gradle                                      BRAK
+settings.gradle.kts                                  OK  (22.12.2026 20:10:38)
+gradle\wrapper\gradle-wrapper.properties             OK  (23.12.2026 00:36:34)
+app\src\main\AndroidManifest.xml                     OK  (23.12.2026 20:17:20)
+app\src\main\java\com\arczi\osiris\PlayerActivity.kt OK  (29.12.2026 18:14:08)
+app\src\main\java\com\arczi\osiris\MainActivity.kt   OK  (29.12.2026 18:14:08)
+app\src\main\java\com\arczi\osiris\SettingsActivity.kt OK  (29.12.2026 18:10:02)

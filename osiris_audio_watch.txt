@@ -1,0 +1,14 @@
+﻿
+12-26 23:55:09.220 I/audio_hw_hal_ms12v2(  393): dolby_ms12_main_resume  ms12_runtime_update_ret:0
+12-26 23:55:09.221 I/audio_hw_hal_primary(  393): continuous_mode(adev) 1 ms12->dolby_ms12_enable 1
+12-26 23:55:09.221 I/audio_hw_hal_ms12v2(  393): +dolby_ms12_encoder_reconfig()
+12-26 23:55:09.227 D/audio_hw_hal_stream(  393): update_audio_hal_info() cur_out_devices 0x400, dap_bypass_enab
+le = 0, is_ms12_tuning_dat = 0, dolby_ms12_enable = 1, output_config = 0x29
+12-26 23:55:12.217 D/audio_hw_hal_primary(  393): [out_standby_new:5649] io 13: out:0xeaac4210 streamType:PCM_N
+ORMAL
+12-26 23:55:12.217 I/audio_hw_hal_primary(  393): [do_output_standby_l:5563] io 13: out:0xeaac4210, stream stre
+amType:PCM_NORMAL, continuous:1
+12-26 23:55:12.217 D/audio_hw_hal_primary(  393): [out_standby_new:5701] io 13: out:0xeaac4210 streamType:PCM_N
+ORMAL exit
+
+

@@ -1,0 +1,22 @@
+﻿=== OSIRIS RUNTIME CHECK (20261229_181835) ===
+
+  * Task{d72d2e1 #910 type=standard A=10121:com.arczi.osiris U=0 visible=true visibleRequested=true mode=fullscreen tra
+nslucent=false sz=1}
+    mLastPausedActivity: ActivityRecord{4f26448 u0 com.arczi.osiris/.SplashActivity t-1 f}}
+    topResumedActivity=ActivityRecord{4d517a2 u0 com.arczi.osiris/.MainActivity t910}
+    * Hist  #0: ActivityRecord{4d517a2 u0 com.arczi.osiris/.MainActivity t910}
+      packageName=com.arczi.osiris processName=com.arczi.osiris
+      launchedFromUid=10121 launchedFromPackage=com.arczi.osiris launchedFromFeature=null userId=0
+      app=ProcessRecord{f31eec7 17182:com.arczi.osiris/u0a121}
+      Intent { cmp=com.arczi.osiris/.MainActivity }
+      rootOfTask=true task=Task{d72d2e1 #910 type=standard A=10121:com.arczi.osiris}
+      taskAffinity=10121:com.arczi.osiris
+      mActivityComponent=com.arczi.osiris/.MainActivity
+      baseDir=/data/app/~~CM3npTTidPeV3ZAETWwQSA==/com.arczi.osiris-ycoIgGlNn6LkMEEExMPApg==/base.apk
+      dataDir=/data/user/0/com.arczi.osiris
+      windows=[Window{922d569 u0 com.arczi.osiris/com.arczi.osiris.MainActivity}]
+    Resumed: ActivityRecord{4d517a2 u0 com.arczi.osiris/.MainActivity t910}
+--- AUDIO / PREFS GUARD (BEZ CZYSZCZENIA) ---
+--- LOGCAT ERRORS (OSIRIS / RUNTIME / EXO) ---
+
+

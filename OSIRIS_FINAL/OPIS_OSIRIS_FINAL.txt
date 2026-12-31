@@ -1,0 +1,26 @@
+OSIRIS FINAL (com.arczi.osiris) - SPECYFIKACJA WDROZENIOWA
+Data: 
+2026-12-29 18:14:08
+Zrodlo APK: 
+F:\Gry\osiris\app\build\outputs\apk\debug\app-debug.apk (SHA256: 47264CED33ED787F33A27011B51A4E2C8ADD542150E0C73E75F480050C895B12)
+Kopia zapasowa przed zmianami: 
+F:\Gry\osiris\_fix_backups\osiris_final_20261229_181407
+
+1. CO MA TRAFIC DO OSIRIS:
+   - Start: .SplashActivity (exported=true, LEANBACK_LAUNCHER).
+   - Pozostale ekrany (MainActivity, PlayerActivity, LoginActivity, SettingsActivity, CatalogActivity): exported=false.
+   - PlayerActivity: pojedynczy HTTP DataSource (timeout 15000/25000 ms), brak samorekursji w osirisPlayerStr.
+   - Teksty UI i OSD: czyste UTF-8 bez BOM, brak nakladajacych sie kontenerow (OSD na LinearLayout z ellipsize).
+
+2. WARSTWA ZAMROZONA (ZAKAZ ZMIAN / ZAKAZ CZYSZCZENIA):
+   - AudioOutputMode, osiris_audio_prefs, TrackSelector.
+   - Instalacja tylko przez adb install -r -t (bez pm clear).
+
+3. TOR DOCELOWY (STRONG LEAP-S3+):
+   - Siec: Ethernet.
+   - Obraz: HDMI -> Ultimea Apollo P60 (4K @ 50 Hz, HDR10/HLG).
+   - Dzwiek: optyk -> Samsung HT-J4500 (PASSTHROUGH / PCM).
+
+4. INSTALACJA I TEST:
+   - powershell -NoProfile -ExecutionPolicy Bypass -File .\install_osiris_final.ps1 -BoxIpPort 192.168.X.X:5555
+   - Uwaga: jesli APK pochodzi sprzed poprawki PlayerActivity.kt, najpierw zrob Rebuild w Android Studio i podmien osiris_final.apk.

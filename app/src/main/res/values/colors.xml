@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="osiris_bg_start">#070D1A</color>
+    <color name="osiris_bg_mid">#0E1B33</color>
+    <color name="osiris_bg_end">#1C130B</color>
+    <color name="osiris_glass_panel">#CC0C172B</color>
+    <color name="osiris_glass_border">#3367A8FF</color>
+    <color name="osiris_accent_blue">#1D8CF8</color>
+    <color name="osiris_accent_amber">#0E7490</color>
+    <color name="osiris_text_primary">#F8FAFC</color>
+    <color name="osiris_text_muted">#94A3B8</color>
+</resources>

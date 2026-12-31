@@ -1,0 +1,245 @@
+TIMESTAMP=20261227_170105 | DEVICE=192.168.178.70:5555 | TIVIMATE_PKG=ar.tvplayer.tv
+
+=== SYSTEM /PROC/MEMINFO ===
+MemTotal:        1966132 kB
+MemFree:          144672 kB
+MemAvailable:     409444 kB
+Cached:           333172 kB
+SwapCached:        18752 kB
+SwapTotal:        489480 kB
+SwapFree:           1484 kB
+
+=== CPUINFO (TOP) ===
+Load: 1.15 / 2.24 / 2.61
+CPU usage from 508863ms to 208717ms ago (2026-12-27 16:52:37.524 to 2026-12-27 16:57:37.670):
+  25% 24453/com.arczi.osiris: 20% user + 5.2% kernel / faults: 158509 minor 665 major
+  8.8% 393/android.hardware.audio.service-droidlogic: 6.6% user + 2.2% kernel / faults: 9 minor
+  6.8% 413/android.hardware.media.c2@1.2-service: 3.1% user + 3.7% kernel / faults: 369841 minor 239 major
+  4.7% 541/surfaceflinger: 3.6% user + 1.1% kernel / faults: 4519 minor 4 major
+  2.3% 4023/com.google.android.apps.tv.launcherx: 1.7% user + 0.6% kernel / faults: 44588 minor 1057 major
+  2.1% 407/android.hardware.graphics.composer@3.2-service.droidlogic: 0.7% user + 1.4% kernel / faults: 523 minor
+  1.7% 676/system_server: 1.1% user + 0.6% kernel / faults: 28577 minor 588 major
+  0.8% 518/audioserver: 0.6% user + 0.2% kernel / faults: 1625 minor 140 major
+  0.6% 22877/com.amlogic.voicesubtitle:service: 0.3% user + 0.2% kernel / faults: 964 minor 1 major
+  0.5% 24237/kworker/3:3-events: 0% user + 0.5% kernel
+  0.5% 60/kswapd0: 0% user + 0.5% kernel
+  0.4% 689/media.swcodec: 0.3% user + 0.1% kernel / faults: 1637 minor 35 major
+  0.3% 4310/sugov:0: 0% user + 0.3% kernel
+  0.3% 251/irq/47-vdec-1: 0% user + 0.3% kernel
+  0.3% 227/logd: 0.1% user + 0.2% kernel / faults: 2409 minor 4 major
+  0.3% 24558/hdcp_tx22: 0% user + 0.2% kernel / faults: 29 minor
+
+=== TOP -N 1 ===
+Tasks: 368 total,   1 running, 367 sleeping,   0 stopped,   0 zombie
+  Mem:  1966132K total,  1824180K used,   141952K free,     3756K buffers
+ Swap:   489480K total,   487976K used,     1504K free,   337968K cached
+400%cpu   9%user   0%nice  18%sys 371%idle   0%iow   3%irq   0%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+25900 shell        20   0  17M 3.8M 3.1M R 23.5   0.2   0:00.13 top -n 1 -b
+25898 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/3:0H-kverityd]
+25892 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/0:5H-kverityd]
+25891 root          0 -20    0    0    0 I  0.0   0.0   0:00.02 [kworker/0:4H-kverityd]
+25890 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/0:3H-kverityd]
+25889 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/0:2H-kverityd]
+25888 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/0:1H-kverityd]
+25887 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/0:0H-kverityd]
+25647 u0_a64       20   0 1.2G  79M  54M S  0.0   4.1   0:00.65 com.google.android.tungsten.setupwraith
+25541 u0_a66       20   0 1.3G 106M  77M S  0.0   5.5   0:01.23 com.google.android.apps.tv.dreamx
+25497 u0_a66       20   0 1.4G 150M 119M S  0.0   7.8   0:01.72 com.google.android.apps.tv.dreamx:smarthome
+25433 root          0 -20    0    0    0 I  0.0   0.0   0:00.13 [kworker/1:6H-kverityd]
+25173 root         20   0    0    0    0 I  0.0   0.0   0:00.03 [kworker/2:2-events]
+24998 root         20   0    0    0    0 I  0.0   0.0   0:00.57 [kworker/0:0-events]
+24738 root          0 -20    0    0    0 I  0.0   0.0   0:00.23 [kworker/0:10H-kverityd]
+24558 root         20   0  16M 3.1M 2.6M S  0.0   0.1   0:01.99 hdcp_tx22 -f /odm/etc/firmware/firmware.le
+24489 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kbase_event]
+24453 u0_a121      20   0 1.4G 142M  55M S  0.0   7.3   2:45.12 com.arczi.osiris
+24438 root          0 -20    0    0    0 I  0.0   0.0   0:00.08 [kworker/3:7H-kverityd]
+24435 root          0 -20    0    0    0 I  0.0   0.0   0:00.17 [kworker/3:4H-kblockd]
+
+=== AUDIO DUMPSYS (PODGLAD) ===
+- STREAM_VOICE_CALL (aliased to: STREAM_MUSIC):
+   Current: 2 (speaker): 80, 400 (hdmi): 40, 40000000 (default): 80
+   Devices: hdmi(400)
+- STREAM_SYSTEM (aliased to: STREAM_MUSIC):
+   Current: 2 (speaker): 80, 400 (hdmi): 40, 40000000 (default): 80
+   Devices: hdmi(400)
+- STREAM_RING (aliased to: STREAM_MUSIC):
+   Current: 2 (speaker): 80, 400 (hdmi): 40, 40000000 (default): 80
+   Devices: hdmi(400)
+- STREAM_MUSIC:
+   Current: 2 (speaker): 12, 400 (hdmi): 6, 40000000 (default): 12
+   Devices: hdmi(400)
+- STREAM_ALARM (aliased to: STREAM_MUSIC):
+   Current: 2 (speaker): 80, 400 (hdmi): 40, 40000000 (default): 80
+   Devices: hdmi(400)
+- STREAM_NOTIFICATION (aliased to: STREAM_MUSIC):
+   Current: 2 (speaker): 80, 400 (hdmi): 40, 40000000 (default): 80
+   Devices: hdmi(400)
+   Current: 2 (speaker): 7, 400 (hdmi): 7, 40000000 (default): 7
+   Devices: hdmi(400)
+- STREAM_SYSTEM_ENFORCED (aliased to: STREAM_MUSIC):
+   Current: 2 (speaker): 80, 400 (hdmi): 40, 40000000 (default): 80
+   Devices: hdmi(400)
+- STREAM_DTMF (aliased to: STREAM_MUSIC):
+   Current: 2 (speaker): 80, 400 (hdmi): 40, 40000000 (default): 80
+   Devices: hdmi(400)
+- STREAM_TTS (aliased to: STREAM_MUSIC):
+   Current: 2 (speaker): 80, 400 (hdmi): 40, 40000000 (default): 80
+   Devices: speaker(2)
+- STREAM_ACCESSIBILITY (aliased to: STREAM_MUSIC):
+   Current: 2 (speaker): 80, 400 (hdmi): 40, 40000000 (default): 80
+   Devices: hdmi(400)
+- STREAM_ASSISTANT (aliased to: STREAM_MUSIC):
+   Current: 2 (speaker): 80, 400 (hdmi): 40, 40000000 (default): 80
+   Devices: hdmi(400)
+
+============================================================
+[OSIRIS : com.arczi.osiris | PID=24453 | APK_MB=9,62]
+============================================================
+Applications Memory Usage (in Kilobytes):
+Uptime: 179073581 Realtime: 259082933
+
+** MEMINFO in pid 24453 [com.arczi.osiris] **
+                   Pss  Private  Private  SwapPss      Rss     Heap     Heap     Heap
+                 Total    Dirty    Clean    Dirty    Total     Size    Alloc     Free
+                ------   ------   ------   ------   ------   ------   ------   ------
+  Native Heap    31798    31720       24      586    32340    94360    21646    62707
+  Dalvik Heap    16018    16000        8       70    16092    15054    11291     3763
+ Dalvik Other     7229     2392        0        0    12252                           
+        Stack     1160     1160        0        8     1164                           
+       Ashmem      199        0        0        0      560                           
+    Other dev        6        0        4        0      300                           
+     .so mmap     3976      276     1052        9    19356                           
+    .jar mmap     4201        0     1544        0    19908                           
+    .apk mmap      167        0       20        0      724                           
+    .ttf mmap       72        0       48        0       96                           
+    .dex mmap    19260    19220        0       64    19812                           
+    .oat mmap      101        0       60        0      896                           
+    .art mmap     8008     7120      368       85    16072                           
+   Other mmap       14        8        0        0      612                           
+    GL mtrack     5404     5404        0        0     5404                           
+      Unknown      458      448        8        2      500                           
+        TOTAL    98895    83748     3136      824   146088   109414    32937    66470
+ 
+ App Summary
+                       Pss(KB)                        Rss(KB)
+                        ------                         ------
+           Java Heap:    23488                          32164
+         Native Heap:    31720                          32340
+                Code:    22220                          70464
+               Stack:     1160                           1164
+            Graphics:     5404                           5404
+       Private Other:     2892
+              System:    12011
+             Unknown:                                    4552
+ 
+           TOTAL PSS:    98895            TOTAL RSS:   146088       TOTAL SWAP PSS:      824
+ 
+ Objects
+               Views:      145         ViewRootImpl:        2
+         AppContexts:        9           Activities:        2
+              Assets:       29        AssetManagers:        0
+       Local Binders:       66        Proxy Binders:       41
+       Parcel memory:        8         Parcel count:       32
+    Death Recipients:        0             WebViews:        0
+ 
+ SQL
+         MEMORY_USED:        0
+  PAGECACHE_OVERFLOW:        0          MALLOC_SIZE:        0
+ 
+
+--- GFXINFO (com.arczi.osiris) ---
+Total frames rendered: 875
+Janky frames: 234 (26.74%)
+Janky frames (legacy): 352 (40.23%)
+50th percentile: 19ms
+90th percentile: 129ms
+95th percentile: 200ms
+99th percentile: 600ms
+Number Slow issue draw commands: 54
+50th gpu percentile: 4ms
+90th gpu percentile: 11ms
+95th gpu percentile: 14ms
+99th gpu percentile: 23ms
+
+============================================================
+[TIVIMATE : ar.tvplayer.tv | PID=21998 | APK_MB=10,20]
+============================================================
+Applications Memory Usage (in Kilobytes):
+Uptime: 179075005 Realtime: 259084357
+
+** MEMINFO in pid 21998 [ar.tvplayer.tv] **
+                   Pss  Private  Private  SwapPss      Rss     Heap     Heap     Heap
+                 Total    Dirty    Clean    Dirty    Total     Size    Alloc     Free
+                ------   ------   ------   ------   ------   ------   ------   ------
+  Native Heap    10994    10108      884    12096    11200    36688    20912     6670
+  Dalvik Heap    13613    13604        8      152    13664    20058    15044     5014
+ Dalvik Other     1619     1456      160      219     1788                           
+        Stack      912      864       48      700      916                           
+    Other dev        9        0        8        0      228                           
+     .so mmap     1380       32      752      192    11812                           
+    .jar mmap      167        0        0        0     4940                           
+    .apk mmap      182        4       84      492      276                           
+    .dex mmap      860        0      860        4      896                           
+    .oat mmap      114        0        0        0     3020                           
+    .art mmap     3931     2796      928      799    12704                           
+   Other mmap        9        4        0        4      500                           
+    GL mtrack     2832     2832        0        0     2832                           
+      Unknown     1876      476     1400     2786     1904                           
+        TOTAL    55942    32176     5132    17444    66680    56746    35956    11684
+ 
+ App Summary
+                       Pss(KB)                        Rss(KB)
+                        ------                         ------
+           Java Heap:    17328                          26368
+         Native Heap:    10108                          11200
+                Code:     1732                          20944
+               Stack:      864                            916
+            Graphics:     2832                           2832
+       Private Other:     4444
+              System:    18634
+             Unknown:                                    4420
+ 
+           TOTAL PSS:    55942            TOTAL RSS:    66680       TOTAL SWAP PSS:    17444
+ 
+ Objects
+               Views:      978         ViewRootImpl:        1
+         AppContexts:       16           Activities:        1
+              Assets:       37        AssetManagers:        0
+       Local Binders:       31        Proxy Binders:       41
+       Parcel memory:       20         Parcel count:       83
+    Death Recipients:        1             WebViews:        0
+ 
+ SQL
+         MEMORY_USED:      532
+  PAGECACHE_OVERFLOW:      194          MALLOC_SIZE:       46
+ 
+ DATABASES
+      pgsz     dbsz   Lookaside(b) cache hits cache misses cache size  Dbname
+PER CONNECTION STATS
+         4      104            114  2076   982    25  /data/user/0/ar.tvplayer.tv/no_backup/androidx.work.workdb
+         4        8                    0     0     0    (attached) temp
+         4      104             68   174    28     7  /data/user/0/ar.tvplayer.tv/no_backup/androidx.work.workdb (1)
+         4       56            114   273   159    25  /data/user/0/ar.tvplayer.tv/databases/com.google.android.datatransport.events
+POOL STATS
+     cache hits  cache misses    cache size  Dbname
+           2250          1014          3264  /data/user/0/ar.tvplayer.tv/no_backup/androidx.work.workdb
+            273           160           433  /data/user/0/ar.tvplayer.tv/databases/com.google.android.datatransport.events
+
+--- GFXINFO (ar.tvplayer.tv) ---
+Total frames rendered: 19
+Janky frames: 12 (63.16%)
+Janky frames (legacy): 16 (84.21%)
+50th percentile: 53ms
+90th percentile: 450ms
+95th percentile: 1100ms
+99th percentile: 1100ms
+Number Slow issue draw commands: 9
+50th gpu percentile: 21ms
+90th gpu percentile: 4950ms
+95th gpu percentile: 4950ms
+99th gpu percentile: 4950ms
+
+=== PROCSTATS (3H) ===
+  * com.arczi.osiris / u0a121 / v1:
+  * ar.tvplayer.tv / u0a113 / v5332:

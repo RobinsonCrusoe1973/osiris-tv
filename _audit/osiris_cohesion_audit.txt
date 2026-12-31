@@ -1,0 +1,88 @@
+
+=== DUP_TYPES ===
+Entry: PlayerActivity.kt:823, OsirisShortEpg.kt:12, OsirisLiveChannelCache.kt:6
+OsirisEpgEntry: PlayerActivity.kt:2342, OsirisEpgOverlayBinder.kt:10
+
+=== DUP_TOP_LEVEL_FUNS ===
+osirisTintDialogTree: PlayerActivity.kt:2830, MainActivity.kt:3377, CatalogActivity.kt:1586
+osirisApplyCalmDialogStyle: PlayerActivity.kt:2851, MainActivity.kt:3398, CatalogActivity.kt:1607
+
+=== PREFS_MAP ===
+ (1x) -> LoginActivity.kt
+osiris_audio_prefs (4x) -> PlayerActivity.kt, ConfigBackupManager.kt, StreamDiagnosticsFormatter.kt
+osiris_auth_prefs (47x) -> PlayerActivity.kt, MainActivity.kt, LoginActivity.kt, SettingsActivity.kt, BackupManager.kt, CatalogActivity.kt, ConfigBackupManager.kt
+osiris_backup_tile (2x) -> SettingsActivity.kt
+osiris_bt_prefs (3x) -> SettingsActivity.kt, BluetoothAudioManager.kt, BackupManager.kt
+osiris_catalog_lens (2x) -> CatalogActivity.kt
+osiris_epg_prefs (8x) -> PlayerActivity.kt, SettingsActivity.kt, BackupManager.kt, ConfigBackupManager.kt
+osiris_epg_toast_overlay (1x) -> PlayerActivity.kt
+osiris_fav_btn (1x) -> MainActivity.kt
+osiris_fav_cb_root (4x) -> PlayerActivity.kt
+osiris_fav_hud_v2 (3x) -> PlayerActivity.kt
+osiris_favorites_prefs (9x) -> PlayerActivity.kt, MainActivity.kt, SettingsActivity.kt, BackupManager.kt, ConfigBackupManager.kt
+osiris_from_live_exit (1x) -> PlayerActivity.kt
+osiris_gothic (3x) -> MainActivity.kt, SplashActivity.kt, CatalogActivity.kt
+osiris_groups_prefs (2x) -> GroupVisibilityManager.kt, ConfigBackupManager.kt
+osiris_history_expand_btn (2x) -> MainActivity.kt
+osiris_history_prefs (7x) -> PlayerActivity.kt, MainActivity.kt, SettingsActivity.kt, BackupManager.kt, ConfigBackupManager.kt
+osiris_home_radio_bar (1x) -> MainActivity.kt
+osiris_home_widgets_prefs (3x) -> MainActivity.kt, SettingsActivity.kt, BackupManager.kt
+osiris_inline_search_bar (2x) -> CatalogActivity.kt
+osiris_last_watched_box (6x) -> MainActivity.kt, SplashActivity.kt, CatalogActivity.kt
+osiris_last_watched_value (5x) -> MainActivity.kt, SplashActivity.kt, CatalogActivity.kt
+osiris_media_ai_prefs (1x) -> MediaAssistantPrefs.kt
+osiris_osd_prefs (9x) -> PlayerActivity.kt, SettingsActivity.kt, BackupManager.kt, ConfigBackupManager.kt
+osiris_osd_timeout_btn (1x) -> PlayerActivity.kt
+osiris_performance_prefs (3x) -> SettingsActivity.kt, DevicePerformanceManager.kt, BackupManager.kt
+osiris_player_prefs (13x) -> PlayerActivity.kt, MainActivity.kt, SettingsActivity.kt, BackupManager.kt, OsirisLang.kt, ConfigBackupManager.kt
+osiris_player_settings_tile (3x) -> SettingsActivity.kt
+osiris_prefs (7x) -> PlayerActivity.kt, SettingsActivity.kt, BackupManager.kt, SplashActivity.kt, CatalogActivity.kt
+osiris_radio_bar (1x) -> MainActivity.kt
+osiris_rec_ts_osd (1x) -> PlayerActivity.kt
+osiris_refresh_prefs (15x) -> MainActivity.kt, SettingsActivity.kt, AutoRefreshManager.kt, BackupManager.kt, CatalogActivity.kt, ConfigBackupManager.kt
+osiris_reminder_prefs (2x) -> MainActivity.kt, ConfigBackupManager.kt
+osiris_reminders_prefs (1x) -> ReminderScheduler.kt
+osiris_resume_prefs (12x) -> PlayerActivity.kt, MainActivity.kt, SettingsActivity.kt, BackupManager.kt, CatalogActivity.kt, ConfigBackupManager.kt
+osiris_search_lens (3x) -> MainActivity.kt
+osiris_search_refresh_bar (2x) -> MainActivity.kt
+osiris_settings_prefs (2x) -> SettingsActivity.kt, ConfigBackupManager.kt
+osiris_settings_v8 (3x) -> SettingsActivity.kt
+osiris_skip_auto_live (4x) -> PlayerActivity.kt, MainActivity.kt
+osiris_vod_resume_prefs (2x) -> PlayerActivity.kt
+
+=== UNUSED_LAYOUTS ===
+osd_epg_overlay
+
+=== QUARANTINE_REFS ===
+BRAK (kwarantanna czysta)
+
+=== KT_FILES_STATS ===
+MainActivity.kt                    177107 B   3496 L
+PlayerActivity.kt                  147470 B   3136 L
+CatalogActivity.kt                  77303 B   1701 L
+SettingsActivity.kt                 54724 B   1103 L
+SplashActivity.kt                   11421 B    267 L
+OsirisLang.kt                       11246 B    206 L
+LoginActivity.kt                    10647 B    245 L
+ReminderMessagesProvider.kt          8567 B    168 L
+DevicePerformanceManager.kt          7541 B    144 L
+OsirisShortEpg.kt                    6607 B    153 L
+ReminderScheduler.kt                 5732 B    160 L
+BackupManager.kt                     5224 B    126 L
+MediaAssistantHelper.kt              5160 B    116 L
+ReminderStageView.kt                 4646 B     89 L
+TmdbAssistantClient.kt               4241 B    106 L
+MediaAssistantHook.kt                3855 B    116 L
+ConfigBackupManager.kt               3741 B    105 L
+ReminderPresets.kt                   3625 B     66 L
+OsirisEpgOverlayBinder.kt            2961 B     81 L
+ReminderBubbleView.kt                2956 B     92 L
+BluetoothAudioManager.kt             1605 B     27 L
+GroupVisibilityManager.kt            1575 B     41 L
+ReminderPlayerHook.kt                1479 B     51 L
+PlaylistInputHelper.kt               1422 B     44 L
+StreamDiagnosticsFormatter.kt        1282 B     42 L
+MediaAssistantPrefs.kt               1063 B     36 L
+OsirisLiveChannelCache.kt             824 B     29 L
+QrLoginHelper.kt                      568 B     17 L
+AutoRefreshManager.kt                 458 B      8 L

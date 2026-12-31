@@ -1,0 +1,47 @@
+﻿OSIRIS_VS_TIVIMATE_4K 20261227_183725
+=== OSIRIS_PID=4244 ===
+    topResumedActivity=ActivityRecord{3074fb5 u0 com.arczi.osiris/.PlayerActivity t759}
+Total frames rendered: 573
+Janky frames: 93 (16.23%)
+Janky frames (legacy): 258 (45.03%)
+50th percentile: 22ms
+90th percentile: 31ms
+95th percentile: 36ms
+99th percentile: 150ms
+Number Missed Vsync: 13
+50th gpu percentile: 9ms
+90th gpu percentile: 12ms
+95th gpu percentile: 12ms
+99th gpu percentile: 17ms
+12-27 18:37:59.282  4244  4935 D CCodecBuffers:   int32_t android._dataspace = 298188800
+12-27 18:37:59.282  4244  4935 D CCodecBuffers:   int32_t color-standard = 6
+12-27 18:37:59.282  4244  4935 D CCodecBuffers:   int32_t color-range = 2
+12-27 18:37:59.282  4244  4935 D CCodecBuffers:   int32_t color-transfer = 6
+12-27 18:37:59.282  4244  4935 D CCodecBuffers:   int32_t sar-height = 1
+12-27 18:37:59.282  4244  4935 D CCodecBuffers:   int32_t rotation-degrees = 0
+12-27 18:37:59.282  4244  4935 D CCodecBuffers:   Buffer hdr-static-info = {
+12-27 18:37:59.282  4244  4935 D CCodecBuffers:     00000000:  00 d0 84 80 3e c2 33 c4  86 4c 1d b8 0b 13 3d 42  ....>.3..L....=B
+12-27 18:37:59.282  4244  4935 D CCodecBuffers:     00000010:  40 e8 03 32 00 93 03 02  01                       @..2.....
+12-27 18:37:59.282  4244  4935 D CCodecBuffers:   }
+12-27 18:37:59.282  4244  4935 D CCodecBuffers:   int32_t sar-width = 1
+12-27 18:37:59.282  4244  4935 D CCodecBuffers:   Rect crop(0, 0, 3839, 2159)
+12-27 18:37:59.282  4244  4935 D CCodecBuffers:   int32_t width = 3840
+12-27 18:37:59.282  4244  4935 D CCodecBuffers:   int32_t frame-rate = 30
+12-27 18:37:59.282  4244  4935 D CCodecBuffers:   int32_t height = 2160
+12-27 18:37:59.282  4244  4935 D CCodecBuffers:   string mime = "video/raw"
+12-27 18:37:59.282  4244  4935 D CCodecBuffers:   Buffer output.hdr-dynamic-info.data = {
+12-27 18:37:59.282  4244  4935 D CCodecBuffers:   }
+12-27 18:37:59.282  4244  4935 D CCodecBuffers:   int32_t output.hdr-dynamic-info.type = 0
+12-27 18:37:59.282  4244  4935 D CCodecBuffers:   int32_t color-format = 2130708361
+12-27 18:37:59.282  4244  4935 D CCodecBuffers: }
+12-27 18:38:01.845  4244  4693 D PipelineWatcher: onInputBufferReleased: frameIndex not found (22); ignored
+12-27 18:38:03.841  4244  4693 D PipelineWatcher: onInputBufferReleased: frameIndex not found (69); ignored
+12-27 18:38:04.435  4244  4949 D BufferPoolAccessor2.0: bufferpool2 0xed5cbd28 : 5(163840 size) total buffers - 1(32768 size) used buffers - 319/324 (recycle/alloc) - 8/644 (fetch/transfer)
+12-27 18:38:04.505  4244  4693 D BufferPoolAccessor2.0: bufferpool2 0xed5cd948 : 9(75497472 size) total buffers - 9(75497472 size) used buffers - 85/94 (recycle/alloc) - 11/93 (fetch/transfer)
+12-27 18:38:05.143  4244  4692 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 0
+12-27 18:38:11.144  4244  4692 D BufferPoolAccessor2.0: bufferpool2 0xed5cd948 : 9(75497472 size) total buffers - 8(67108864 size) used buffers - 118/127 (recycle/alloc) - 12/127 (fetch/transfer)
+12-27 18:38:11.144  4244  4692 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+12-27 18:38:12.144  4244  4692 D BufferPoolAccessor2.0: bufferpool2 0xed5cbd28 : 5(163840 size) total buffers - 0(0 size) used buffers - 453/458 (recycle/alloc) - 11/914 (fetch/transfer)
+12-27 18:38:12.145  4244  4692 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+=== TIVIMATE_PID= ===
+      topResumedActivity=ActivityRecord{a73cb7a u0 com.google.android.apps.tv.launcherx/.home.HomeActivity t758}

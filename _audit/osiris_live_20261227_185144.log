@@ -1,0 +1,500 @@
+﻿12-27 18:44:18.971 D/ActivityManager(  663): freezing 4244 com.arczi.osiris
+12-27 18:44:53.604 I/[0 T61    ..] resman(    0): notify error info = {"subModule":11,"level":2,"logType":1,"errorType":6,"msg":"HDMITX_HPD_PLUGOUT"}
+12-27 18:44:53.654 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 526908 ms)
+12-27 18:44:53.654 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:53.680 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 526882 ms)
+12-27 18:44:53.680 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:53.681 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 526881 ms)
+12-27 18:44:53.681 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:53.748 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 526814 ms)
+12-27 18:44:53.748 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:53.750 E/MesonHwc(  405): wait for hw vsync error:-1
+12-27 18:44:53.782 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 526780 ms)
+12-27 18:44:53.782 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:53.799 E/CompositionEngine(  491): chooseCompositionStrategy failed for VG27WQ: -2147483648 (Unknown error -2147483648)
+12-27 18:44:53.807 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 526755 ms)
+12-27 18:44:53.807 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:54.127 W/BatteryExternalStatsWorker(  663): error reading Bluetooth stats: 11
+12-27 18:44:54.969 I/[2 T5759  ..] [hdmitx(    0): ] 00ffffffffffff0006b32b2701000000321e0103803c2278ae9315ae4e46a1260e5054a5cb0081c081809500a9c0b300d1c001010101565e00a0a0a029503020
+12-27 18:44:54.969 I/        (    0): [2 T5759  ..] 07016659289ee00078a0a032501040350055502100001ef5bd00a0a0a032502040450055502100001e589d00a0a0a029503020350055502100001e0000000006
+12-27 18:44:54.972 E/[0 T5759  ..] [hdmitx(    0): ] *HDMITX_ERROR* E: ddc_read_1byte hdcp 0x3a 0x50
+12-27 18:44:54.985 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525577 ms)
+12-27 18:44:54.985 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:54.999 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525563 ms)
+12-27 18:44:54.999 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.000 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525562 ms)
+12-27 18:44:55.000 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.006 W/DeviceHAL(  393): Error from HAL Device in function get_audio_port_v7: Function not implemented
+12-27 18:44:55.023 I/AudioFlinger(  472): AudioFlinger's thread 0xee4040a0 tid=5828 ready to run
+12-27 18:44:55.025 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525536 ms)
+12-27 18:44:55.026 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.027 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525535 ms)
+12-27 18:44:55.027 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.028 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525534 ms)
+12-27 18:44:55.028 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.029 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525533 ms)
+12-27 18:44:55.029 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.031 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525531 ms)
+12-27 18:44:55.031 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.032 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525530 ms)
+12-27 18:44:55.032 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.034 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525528 ms)
+12-27 18:44:55.034 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.035 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525527 ms)
+12-27 18:44:55.035 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.037 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525525 ms)
+12-27 18:44:55.037 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.039 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525523 ms)
+12-27 18:44:55.039 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.042 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525519 ms)
+12-27 18:44:55.042 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.045 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525517 ms)
+12-27 18:44:55.045 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.046 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525516 ms)
+12-27 18:44:55.046 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.048 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525514 ms)
+12-27 18:44:55.048 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.049 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525513 ms)
+12-27 18:44:55.049 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.050 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525512 ms)
+12-27 18:44:55.050 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.051 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525510 ms)
+12-27 18:44:55.051 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.054 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525508 ms)
+12-27 18:44:55.054 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.055 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525507 ms)
+12-27 18:44:55.055 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.057 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525505 ms)
+12-27 18:44:55.057 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.058 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525504 ms)
+12-27 18:44:55.058 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.059 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525503 ms)
+12-27 18:44:55.059 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.060 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525502 ms)
+12-27 18:44:55.060 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.061 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525501 ms)
+12-27 18:44:55.061 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.068 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525493 ms)
+12-27 18:44:55.068 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.070 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525492 ms)
+12-27 18:44:55.070 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.075 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525487 ms)
+12-27 18:44:55.075 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.076 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525485 ms)
+12-27 18:44:55.076 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.079 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525483 ms)
+12-27 18:44:55.079 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.080 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525481 ms)
+12-27 18:44:55.081 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.090 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525472 ms)
+12-27 18:44:55.090 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.092 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525470 ms)
+12-27 18:44:55.092 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.093 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525469 ms)
+12-27 18:44:55.093 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.094 E/MesonHwc(  405): wait for hw vsync error:-1
+12-27 18:44:55.095 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525467 ms)
+12-27 18:44:55.095 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.095 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525466 ms)
+12-27 18:44:55.096 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.097 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525465 ms)
+12-27 18:44:55.097 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.098 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525464 ms)
+12-27 18:44:55.098 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.099 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525463 ms)
+12-27 18:44:55.099 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.101 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525461 ms)
+12-27 18:44:55.101 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.102 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525460 ms)
+12-27 18:44:55.102 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.103 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525458 ms)
+12-27 18:44:55.103 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.105 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525457 ms)
+12-27 18:44:55.105 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.105 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525456 ms)
+12-27 18:44:55.105 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.107 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525455 ms)
+12-27 18:44:55.107 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.107 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525455 ms)
+12-27 18:44:55.107 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.108 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525454 ms)
+12-27 18:44:55.108 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.109 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525453 ms)
+12-27 18:44:55.109 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.110 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525452 ms)
+12-27 18:44:55.110 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.111 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525451 ms)
+12-27 18:44:55.111 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.112 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525450 ms)
+12-27 18:44:55.112 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.113 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525449 ms)
+12-27 18:44:55.113 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.114 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525448 ms)
+12-27 18:44:55.114 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.115 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525447 ms)
+12-27 18:44:55.115 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.116 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525446 ms)
+12-27 18:44:55.116 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.117 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525445 ms)
+12-27 18:44:55.117 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.118 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525444 ms)
+12-27 18:44:55.118 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.121 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525441 ms)
+12-27 18:44:55.121 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.122 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525440 ms)
+12-27 18:44:55.122 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.124 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525438 ms)
+12-27 18:44:55.124 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.138 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525424 ms)
+12-27 18:44:55.138 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.139 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525423 ms)
+12-27 18:44:55.139 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.140 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525422 ms)
+12-27 18:44:55.140 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.153 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525409 ms)
+12-27 18:44:55.153 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.154 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525408 ms)
+12-27 18:44:55.154 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.155 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525407 ms)
+12-27 18:44:55.155 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.157 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525404 ms)
+12-27 18:44:55.158 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.217 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525345 ms)
+12-27 18:44:55.217 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.218 E/MesonHwc(  405):  open file [/sys/class/amhdmitx/amhdmitx0/aud_mute] error:No such file or directory
+12-27 18:44:55.218 E/MesonHwc(  405):  open file [/sys/class/amhdmitx/amhdmitx0/aud_mute] error:No such file or directory
+12-27 18:44:55.220 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525342 ms)
+12-27 18:44:55.220 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.226 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525336 ms)
+12-27 18:44:55.226 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.230 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525331 ms)
+12-27 18:44:55.230 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.237 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525325 ms)
+12-27 18:44:55.237 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.238 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525324 ms)
+12-27 18:44:55.238 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.239 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525323 ms)
+12-27 18:44:55.239 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.281 D/PowerManagerService(  663): acquireWakeLockInternal: lock=250403157, flags=0x1, tag="AudioDirectOut", ws=null, uid=1041, pid=0
+12-27 18:44:55.281 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525280 ms)
+12-27 18:44:55.282 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.288 D/PowerManagerService(  663): updateWakeLockWorkSourceInternal: lock=250403157 [AudioDirectOut], ws=null
+12-27 18:44:55.288 D/PowerManagerService(  663): releaseWakeLockInternal: lock=250403157 [AudioDirectOut], flags=0x0
+12-27 18:44:55.289 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525273 ms)
+12-27 18:44:55.289 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.291 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525271 ms)
+12-27 18:44:55.291 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.293 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525269 ms)
+12-27 18:44:55.293 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.302 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525260 ms)
+12-27 18:44:55.302 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.303 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525259 ms)
+12-27 18:44:55.303 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.315 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525247 ms)
+12-27 18:44:55.315 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.317 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525245 ms)
+12-27 18:44:55.317 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.321 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525241 ms)
+12-27 18:44:55.321 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.329 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525233 ms)
+12-27 18:44:55.329 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.335 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525227 ms)
+12-27 18:44:55.335 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.342 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525220 ms)
+12-27 18:44:55.342 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.353 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525209 ms)
+12-27 18:44:55.353 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.395 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 525167 ms)
+12-27 18:44:55.395 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:55.622 E/HDMI    (  663): [1]:Failed to send <Give Device Vendor Id> 40:8C with errorCode=1
+12-27 18:44:55.734 E/HDMI    (  663): [1]:Failed to send <Set Osd Name> 40:47:53:61:6C:6F:6E:3F:20:74:65:6C:65:77:69:7A with errorCode=1
+12-27 18:44:55.847 E/HDMI    (  663): [1]:Failed to send <Give System Audio Mode Status> 45:7D with errorCode=1
+12-27 18:44:55.958 E/HDMI    (  663): [11]:Failed to send <Give Device Power Status> 40:8F with errorCode=1
+12-27 18:44:56.751 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 523811 ms)
+12-27 18:44:56.751 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:56.792 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1650077 (in 523770 ms)
+12-27 18:44:56.792 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:57.473 E/hdcp_tx22( 5853): <ERROR>:[vendor/amlogic/esm_tx/android/host_lib/esm_host_lib_auth.c/219] 
+12-27 18:44:59.001 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1721513 (in 592997 ms)
+12-27 18:44:59.001 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:59.169 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1721682 (in 592998 ms)
+12-27 18:44:59.169 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:59.190 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1721682 (in 592977 ms)
+12-27 18:44:59.190 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:59.209 D/CompatibilityChangeReporter(  663): Compat change id reported: 174042980; UID 10113; state: DISABLED
+12-27 18:44:59.209 D/CompatibilityChangeReporter(  663): Compat change id reported: 174042936; UID 10113; state: DISABLED
+12-27 18:44:59.225 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1721682 (in 592942 ms)
+12-27 18:44:59.225 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:59.438 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1721682 (in 592729 ms)
+12-27 18:44:59.438 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:59.457 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1721682 (in 592710 ms)
+12-27 18:44:59.457 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:59.465 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1721682 (in 592702 ms)
+12-27 18:44:59.465 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:59.491 V/WindowManager(  663):     startWCT=WindowContainerTransaction { changes = {} hops = [] errorCallbackToken=null taskFragmentOrganizer=null }
+12-27 18:44:59.502 D/PowerManagerService(  663): acquireWakeLockInternal: lock=183564656, flags=0x1, tag="ExoPlayer:WakeLockManager", ws=null, uid=10113, pid=5240
+12-27 18:44:59.502 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1721682 (in 592665 ms)
+12-27 18:44:59.502 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:59.633 D/TrafficStats( 5240): tagSocket(136) with statsTag=0xffffffff, statsUid=-1
+12-27 18:44:59.720 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1721682 (in 592447 ms)
+12-27 18:44:59.720 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:59.721 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1721682 (in 592446 ms)
+12-27 18:44:59.721 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:59.728 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1721682 (in 592439 ms)
+12-27 18:44:59.728 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:59.756 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1721682 (in 592411 ms)
+12-27 18:44:59.756 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:59.757 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1721682 (in 592410 ms)
+12-27 18:44:59.757 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:59.760 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1721682 (in 592407 ms)
+12-27 18:44:59.760 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:59.820 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1721682 (in 592347 ms)
+12-27 18:44:59.820 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:44:59.836 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1721682 (in 592331 ms)
+12-27 18:44:59.836 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:45:00.000 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1721682 (in 592167 ms)
+12-27 18:45:00.000 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:45:00.002 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1721682 (in 592165 ms)
+12-27 18:45:00.002 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:45:00.390 D/PowerManagerService(  663): releaseWakeLockInternal: lock=183564656 [ExoPlayer:WakeLockManager], flags=0x0
+12-27 18:45:00.390 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1721682 (in 591777 ms)
+12-27 18:45:00.390 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:45:00.411 D/PowerManagerService(  663): acquireWakeLockInternal: lock=113141278, flags=0x1, tag="ExoPlayer:WakeLockManager", ws=null, uid=10113, pid=5240
+12-27 18:45:00.411 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1721682 (in 591756 ms)
+12-27 18:45:00.411 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:45:00.503 I/NetflixService( 1155): fg: false  mIsNetflixFg: false
+12-27 18:45:00.514 D/TrafficStats( 5240): tagSocket(146) with statsTag=0xffffffff, statsUid=-1
+12-27 18:45:01.711 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1724224 (in 592998 ms)
+12-27 18:45:01.711 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:45:01.868 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1724382 (in 592999 ms)
+12-27 18:45:01.868 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:45:02.277 E/TaskPersister(  663): File error accessing recents directory (directory doesn't exist?).
+12-27 18:45:02.312 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1724382 (in 592555 ms)
+12-27 18:45:02.312 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:45:02.315 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1724382 (in 592552 ms)
+12-27 18:45:02.315 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:45:02.351 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1724382 (in 592516 ms)
+12-27 18:45:02.351 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:45:03.994 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1726508 (in 592999 ms)
+12-27 18:45:03.994 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:45:04.077 D/PowerManagerService(  663): releaseWakeLockInternal: lock=113141278 [ExoPlayer:WakeLockManager], flags=0x0
+12-27 18:45:04.078 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1726508 (in 592916 ms)
+12-27 18:45:04.078 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:45:05.445 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1727959 (in 592999 ms)
+12-27 18:45:05.445 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:45:05.625 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1728139 (in 592999 ms)
+12-27 18:45:05.625 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:45:05.632 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1728139 (in 592992 ms)
+12-27 18:45:05.632 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:45:05.818 D/PowerManagerService(  663): acquireWakeLockInternal: lock=131217660, flags=0x1, tag="ExoPlayer:WakeLockManager", ws=null, uid=10113, pid=5240
+12-27 18:45:05.819 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1728139 (in 592805 ms)
+12-27 18:45:05.819 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:45:05.927 D/TrafficStats( 5240): tagSocket(162) with statsTag=0xffffffff, statsUid=-1
+12-27 18:45:06.995 W/[2 T4037  ..] audit(    0): audit_lost=98 audit_rate_limit=5 audit_backlog_limit=64
+12-27 18:45:06.995 E/[2 T4037  ..] audit(    0): rate limit exceeded
+12-27 18:45:07.785 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1728139 (in 590839 ms)
+12-27 18:45:07.785 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:45:07.842 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1728139 (in 590782 ms)
+12-27 18:45:07.842 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:45:08.691 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1728139 (in 589933 ms)
+12-27 18:45:08.691 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:45:10.236 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1728139 (in 588388 ms)
+12-27 18:45:10.236 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:45:12.799 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1728139 (in 585825 ms)
+12-27 18:45:12.799 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:45:12.899 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1728139 (in 585725 ms)
+12-27 18:45:12.899 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:45:13.029 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1728139 (in 585595 ms)
+12-27 18:45:13.029 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:45:15.894 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1728139 (in 582730 ms)
+12-27 18:45:15.894 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:45:16.018 D/TrafficStats( 5240): tagSocket(136) with statsTag=0xffffffff, statsUid=-1
+12-27 18:45:18.403 D/[VoiceSubtitle-ActivityListener]( 2111): No usage stats found
+12-27 18:45:19.403 D/[VoiceSubtitle-ActivityListener]( 2111): No usage stats found
+12-27 18:45:20.404 D/[VoiceSubtitle-ActivityListener]( 2111): No usage stats found
+12-27 18:45:21.404 D/[VoiceSubtitle-ActivityListener]( 2111): No usage stats found
+12-27 18:45:27.137 D/TrafficStats( 5240): tagSocket(136) with statsTag=0xffffffff, statsUid=-1
+12-27 18:45:39.251 D/TrafficStats( 5240): tagSocket(136) with statsTag=0xffffffff, statsUid=-1
+12-27 18:45:49.279 D/PowerManagerService(  663): releaseWakeLockInternal: lock=131217660 [ExoPlayer:WakeLockManager], flags=0x0
+12-27 18:45:49.280 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1728139 (in 549344 ms)
+12-27 18:45:49.280 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:45:49.400 D/PowerManagerService(  663): acquireWakeLockInternal: lock=267630815, flags=0x1, tag="ExoPlayer:WakeLockManager", ws=null, uid=10113, pid=5240
+12-27 18:45:49.401 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1728139 (in 549223 ms)
+12-27 18:45:49.401 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:45:49.495 D/TrafficStats( 5240): tagSocket(171) with statsTag=0xffffffff, statsUid=-1
+12-27 18:45:51.380 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1773893 (in 592998 ms)
+12-27 18:45:51.380 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:45:59.598 D/TrafficStats( 5240): tagSocket(136) with statsTag=0xffffffff, statsUid=-1
+12-27 18:46:00.001 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1773893 (in 584377 ms)
+12-27 18:46:00.001 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:46:00.003 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1773893 (in 584375 ms)
+12-27 18:46:00.003 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:46:06.997 W/[0 T4037  ..] audit(    0): audit_lost=99 audit_rate_limit=5 audit_backlog_limit=64
+12-27 18:46:06.997 E/[0 T4037  ..] audit(    0): rate limit exceeded
+12-27 18:46:10.713 D/TrafficStats( 5240): tagSocket(173) with statsTag=0xffffffff, statsUid=-1
+12-27 18:46:22.815 D/TrafficStats( 5240): tagSocket(136) with statsTag=0xffffffff, statsUid=-1
+12-27 18:46:26.458 D/[VoiceSubtitle-ActivityListener]( 2111): No usage stats found
+12-27 18:46:32.834 D/PowerManagerService(  663): releaseWakeLockInternal: lock=267630815 [ExoPlayer:WakeLockManager], flags=0x0
+12-27 18:46:32.835 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1773893 (in 551543 ms)
+12-27 18:46:32.835 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:46:33.958 D/PowerManagerService(  663): acquireWakeLockInternal: lock=109565922, flags=0x1, tag="ExoPlayer:WakeLockManager", ws=null, uid=10113, pid=5240
+12-27 18:46:33.959 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1773893 (in 550419 ms)
+12-27 18:46:33.959 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:46:34.059 D/TrafficStats( 5240): tagSocket(147) with statsTag=0xffffffff, statsUid=-1
+12-27 18:46:34.265 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1816779 (in 592999 ms)
+12-27 18:46:34.265 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:46:34.490 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1817004 (in 592999 ms)
+12-27 18:46:34.490 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:46:40.272 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1822786 (in 592999 ms)
+12-27 18:46:40.272 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:46:40.441 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1822955 (in 592999 ms)
+12-27 18:46:40.441 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:46:41.598 I/PlayCommon( 5319): [105] Connecting to server for timestamp: https://play.googleapis.com/play/log/timestamp
+12-27 18:46:41.636 D/TrafficStats( 5319): tagSocket(108) with statsTag=0xffffffff, statsUid=-1
+12-27 18:46:41.821 I/PlayCommon( 5319): [105] Connecting to server: https://play.googleapis.com/play/log?format=raw&proto_v2=true
+12-27 18:46:44.155 D/TrafficStats( 5240): tagSocket(137) with statsTag=0xffffffff, statsUid=-1
+12-27 18:46:51.455 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1833969 (in 592999 ms)
+12-27 18:46:51.455 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:46:51.579 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1834092 (in 592998 ms)
+12-27 18:46:51.579 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:46:55.261 D/TrafficStats( 5240): tagSocket(137) with statsTag=0xffffffff, statsUid=-1
+12-27 18:47:00.001 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1834092 (in 584576 ms)
+12-27 18:47:00.001 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:47:00.002 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1834092 (in 584574 ms)
+12-27 18:47:00.002 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:47:07.359 D/TrafficStats( 5240): tagSocket(137) with statsTag=0xffffffff, statsUid=-1
+12-27 18:47:17.385 D/PowerManagerService(  663): releaseWakeLockInternal: lock=109565922 [ExoPlayer:WakeLockManager], flags=0x0
+12-27 18:47:17.385 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1834092 (in 567191 ms)
+12-27 18:47:17.385 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:47:18.505 D/PowerManagerService(  663): acquireWakeLockInternal: lock=141414948, flags=0x1, tag="ExoPlayer:WakeLockManager", ws=null, uid=10113, pid=5240
+12-27 18:47:18.506 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1834092 (in 566071 ms)
+12-27 18:47:18.506 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:47:18.609 D/TrafficStats( 5240): tagSocket(146) with statsTag=0xffffffff, statsUid=-1
+12-27 18:47:28.715 D/TrafficStats( 5240): tagSocket(143) with statsTag=0xffffffff, statsUid=-1
+12-27 18:47:38.404 I/ThermalService( 1155): CPU temperatures: [54.9]
+12-27 18:47:39.823 D/TrafficStats( 5240): tagSocket(5) with statsTag=0xffffffff, statsUid=-1
+12-27 18:47:51.924 D/TrafficStats( 5240): tagSocket(5) with statsTag=0xffffffff, statsUid=-1
+12-27 18:48:00.001 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1834092 (in 524576 ms)
+12-27 18:48:00.001 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:48:00.002 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1834092 (in 524575 ms)
+12-27 18:48:00.002 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:48:00.961 W/ar.tvplayer.tv( 5240): type=1400 audit(0.0:1403): avc:  denied  { getattr } for  path="/proc/bootconfig" dev="proc" ino=4026532012 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_bootconfig:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+12-27 18:48:00.961 W/ar.tvplayer.tv( 5240): type=1400 audit(0.0:1404): avc:  denied  { getattr } for  path="/proc/modules" dev="proc" ino=4026532079 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_modules:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+12-27 18:48:01.949 D/PowerManagerService(  663): releaseWakeLockInternal: lock=141414948 [ExoPlayer:WakeLockManager], flags=0x0
+12-27 18:48:01.950 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1834092 (in 522627 ms)
+12-27 18:48:01.950 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:48:03.071 D/PowerManagerService(  663): acquireWakeLockInternal: lock=202960706, flags=0x1, tag="ExoPlayer:WakeLockManager", ws=null, uid=10113, pid=5240
+12-27 18:48:03.072 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1834092 (in 521505 ms)
+12-27 18:48:03.072 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:48:03.171 D/TrafficStats( 5240): tagSocket(137) with statsTag=0xffffffff, statsUid=-1
+12-27 18:48:06.999 W/[0 T4037  ..] audit(    0): audit_lost=100 audit_rate_limit=5 audit_backlog_limit=64
+12-27 18:48:06.999 E/[0 T4037  ..] audit(    0): rate limit exceeded
+12-27 18:48:11.547 D/ActivityManager(  663): sync unfroze 4244 com.arczi.osiris for 19
+12-27 18:48:11.650 D/PowerManagerService(  663): acquireWakeLockInternal: lock=247014554, flags=0x1, tag="f:HTTPMetricsTransportWakeLock", ws=null, uid=10055, pid=2377
+12-27 18:48:11.651 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1834092 (in 512926 ms)
+12-27 18:48:11.651 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:48:11.697 D/TrafficStats( 2377): tagSocket(5) with statsTag=0xffffffff, statsUid=-1
+12-27 18:48:12.231 D/PowerManagerService(  663): releaseWakeLockInternal: lock=247014554 [f:HTTPMetricsTransportWakeLock], flags=0x0
+12-27 18:48:12.231 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1834092 (in 512346 ms)
+12-27 18:48:12.231 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:48:12.280 D/PowerManagerService(  663): acquireWakeLockInternal: lock=118993355, flags=0x1, tag="f:HTTPMetricsTransportWakeLock", ws=null, uid=10055, pid=2377
+12-27 18:48:12.280 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1834092 (in 512297 ms)
+12-27 18:48:12.280 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:48:12.398 D/PowerManagerService(  663): releaseWakeLockInternal: lock=118993355 [f:HTTPMetricsTransportWakeLock], flags=0x0
+12-27 18:48:12.399 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1834092 (in 512178 ms)
+12-27 18:48:12.399 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:48:12.404 I/f       ( 2377): Acquiring wifi lock.
+12-27 18:48:12.407 D/PowerManagerService(  663): acquireWakeLockInternal: lock=189054376, flags=0x1, tag="f:HTTPMetricsTransportWakeLock", ws=null, uid=10055, pid=2377
+12-27 18:48:12.407 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1834092 (in 512170 ms)
+12-27 18:48:12.407 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:48:12.530 D/PowerManagerService(  663): releaseWakeLockInternal: lock=189054376 [f:HTTPMetricsTransportWakeLock], flags=0x0
+12-27 18:48:12.530 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1834092 (in 512047 ms)
+12-27 18:48:12.530 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:48:12.537 D/PowerManagerService(  663): acquireWakeLockInternal: lock=100540609, flags=0x1, tag="f:HTTPMetricsTransportWakeLock", ws=null, uid=10055, pid=2377
+12-27 18:48:12.537 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1834092 (in 512039 ms)
+12-27 18:48:12.538 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:48:12.655 D/PowerManagerService(  663): releaseWakeLockInternal: lock=100540609 [f:HTTPMetricsTransportWakeLock], flags=0x0
+12-27 18:48:12.655 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1834092 (in 511922 ms)
+12-27 18:48:12.655 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:48:12.666 D/PowerManagerService(  663): acquireWakeLockInternal: lock=24440934, flags=0x1, tag="f:HTTPMetricsTransportWakeLock", ws=null, uid=10055, pid=2377
+12-27 18:48:12.667 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1834092 (in 511910 ms)
+12-27 18:48:12.667 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:48:12.782 D/PowerManagerService(  663): releaseWakeLockInternal: lock=24440934 [f:HTTPMetricsTransportWakeLock], flags=0x0
+12-27 18:48:12.783 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1834092 (in 511794 ms)
+12-27 18:48:12.783 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:48:12.790 D/PowerManagerService(  663): acquireWakeLockInternal: lock=82681767, flags=0x1, tag="f:HTTPMetricsTransportWakeLock", ws=null, uid=10055, pid=2377
+12-27 18:48:12.790 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1834092 (in 511786 ms)
+12-27 18:48:12.790 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:48:12.907 D/PowerManagerService(  663): releaseWakeLockInternal: lock=82681767 [f:HTTPMetricsTransportWakeLock], flags=0x0
+12-27 18:48:12.908 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1834092 (in 511669 ms)
+12-27 18:48:12.908 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:48:12.916 D/PowerManagerService(  663): acquireWakeLockInternal: lock=33295444, flags=0x1, tag="f:HTTPMetricsTransportWakeLock", ws=null, uid=10055, pid=2377
+12-27 18:48:12.916 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1834092 (in 511661 ms)
+12-27 18:48:12.916 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:48:13.033 D/PowerManagerService(  663): releaseWakeLockInternal: lock=33295444 [f:HTTPMetricsTransportWakeLock], flags=0x0
+12-27 18:48:13.033 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1834092 (in 511544 ms)
+12-27 18:48:13.033 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:48:13.285 D/TrafficStats( 5240): tagSocket(137) with statsTag=0xffffffff, statsUid=-1
+12-27 18:48:21.613 D/ActivityManager(  663): freezing 4244 com.arczi.osiris
+12-27 18:48:22.965 W/ar.tvplayer.tv( 5240): type=1400 audit(0.0:1458): avc:  denied  { getattr } for  path="/proc/keys" dev="proc" ino=4026532087 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_keys:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+12-27 18:48:24.393 D/TrafficStats( 5240): tagSocket(137) with statsTag=0xffffffff, statsUid=-1
+12-27 18:48:36.504 D/TrafficStats( 5240): tagSocket(137) with statsTag=0xffffffff, statsUid=-1
+12-27 18:48:40.969 W/ar.tvplayer.tv( 5240): type=1400 audit(0.0:1503): avc:  denied  { getattr } for  path="/proc/keys" dev="proc" ino=4026532087 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_keys:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+12-27 18:48:46.522 D/PowerManagerService(  663): releaseWakeLockInternal: lock=202960706 [ExoPlayer:WakeLockManager], flags=0x0
+12-27 18:48:46.523 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1834092 (in 478054 ms)
+12-27 18:48:46.523 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:48:47.644 D/PowerManagerService(  663): acquireWakeLockInternal: lock=17500157, flags=0x1, tag="ExoPlayer:WakeLockManager", ws=null, uid=10113, pid=5240
+12-27 18:48:47.645 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1834092 (in 476932 ms)
+12-27 18:48:47.645 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:48:47.760 D/TrafficStats( 5240): tagSocket(137) with statsTag=0xffffffff, statsUid=-1
+12-27 18:48:57.859 D/TrafficStats( 5240): tagSocket(137) with statsTag=0xffffffff, statsUid=-1
+12-27 18:49:00.001 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1834092 (in 464576 ms)
+12-27 18:49:00.001 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:49:00.002 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1834092 (in 464575 ms)
+12-27 18:49:00.002 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:49:08.974 D/TrafficStats( 5240): tagSocket(137) with statsTag=0xffffffff, statsUid=-1
+12-27 18:49:21.076 D/TrafficStats( 5240): tagSocket(137) with statsTag=0xffffffff, statsUid=-1
+12-27 18:49:31.097 D/PowerManagerService(  663): releaseWakeLockInternal: lock=17500157 [ExoPlayer:WakeLockManager], flags=0x0
+12-27 18:49:31.098 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1834092 (in 433479 ms)
+12-27 18:49:31.098 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:49:31.160 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1834092 (in 433416 ms)
+12-27 18:49:31.160 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:49:31.168 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1834092 (in 433409 ms)
+12-27 18:49:31.168 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:49:31.170 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1834092 (in 433407 ms)
+12-27 18:49:31.170 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:49:31.175 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1834092 (in 433401 ms)
+12-27 18:49:31.175 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:49:31.178 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1834092 (in 433398 ms)
+12-27 18:49:31.178 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:49:31.229 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1834092 (in 433347 ms)
+12-27 18:49:31.229 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:49:31.250 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1834092 (in 433327 ms)
+12-27 18:49:31.250 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:49:31.260 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1834092 (in 433317 ms)
+12-27 18:49:31.260 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:49:32.219 D/PowerManagerService(  663): acquireWakeLockInternal: lock=229620785, flags=0x1, tag="ExoPlayer:WakeLockManager", ws=null, uid=10113, pid=5240
+12-27 18:49:32.220 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1834092 (in 432357 ms)
+12-27 18:49:32.220 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:49:32.321 D/TrafficStats( 5240): tagSocket(137) with statsTag=0xffffffff, statsUid=-1
+12-27 18:49:42.435 D/TrafficStats( 5240): tagSocket(137) with statsTag=0xffffffff, statsUid=-1
+12-27 18:49:53.541 D/TrafficStats( 5240): tagSocket(148) with statsTag=0xffffffff, statsUid=-1
+12-27 18:50:00.001 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1834092 (in 404576 ms)
+12-27 18:50:00.001 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:50:00.002 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1834092 (in 404575 ms)
+12-27 18:50:00.002 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:50:05.650 D/TrafficStats( 5240): tagSocket(141) with statsTag=0xffffffff, statsUid=-1
+12-27 18:50:15.673 D/PowerManagerService(  663): releaseWakeLockInternal: lock=229620785 [ExoPlayer:WakeLockManager], flags=0x0
+12-27 18:50:15.674 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1834092 (in 388903 ms)
+12-27 18:50:15.674 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:50:15.719 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1834092 (in 388858 ms)
+12-27 18:50:15.719 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:51:00.001 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1834092 (in 344576 ms)
+12-27 18:51:00.001 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:51:00.004 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1834092 (in 344573 ms)
+12-27 18:51:00.004 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:51:51.067 I/        (    0): [2 T594   ..] WCN BASE: : rx:loopcheck_ack:ap_send=1540576,cp2_bootup=9608,cp2_send=1540493
+12-27 18:52:00.001 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1834092 (in 284576 ms)
+12-27 18:52:00.001 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.
+12-27 18:52:00.005 D/PowerManagerService(  663): updateUserActivitySummaryLocked: groupId=0, mWakefulness=Awake, mUserActivitySummary=0x1, nextTimeout=1834092 (in 284572 ms)
+12-27 18:52:00.005 D/PowerManagerService(  663): updateSdtSleepTimeout --ignore.

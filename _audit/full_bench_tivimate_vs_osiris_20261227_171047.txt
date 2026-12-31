@@ -1,0 +1,338 @@
+
+============================================================
+META
+============================================================
+TIMESTAMP=20261227_171047 | DEVICE=192.168.178.70:5555 | OSIRIS=com.arczi.osiris | TIVIMATE=ar.tvplayer.tv | AUDIO_LOCK=FROZEN
+
+============================================================
+SYSTEM_MEMINFO
+============================================================
+MemTotal:        1966132 kB
+MemFree:          102068 kB
+MemAvailable:     443244 kB
+Buffers:            2300 kB
+Cached:           408176 kB
+SwapCached:        20384 kB
+SwapTotal:        489480 kB
+SwapFree:           3460 kB
+Shmem:             11056 kB
+KReclaimable:      55512 kB
+SReclaimable:      55512 kB
+
+============================================================
+SYSTEM_CPU_LOAD
+============================================================
+1.21 1.33 1.80 1/2540 26743
+---
+Load: 1.54 / 1.41 / 1.93
+CPU usage from 490861ms to 190805ms ago (2026-12-27 17:02:37.738 to 2026-12-27 17:07:37.794):
+  3.2% 676/system_server: 2.2% user + 1% kernel / faults: 82992 minor 1445 major
+  2.7% 4023/com.google.android.apps.tv.launcherx: 1.9% user + 0.7% kernel / faults: 48858 minor 836 major
+  1.7% 393/android.hardware.audio.service-droidlogic: 0.6% user + 1.1% kernel / faults: 17 minor
+  1% 30199/com.android.vending: 0.8% user + 0.2% kernel / faults: 43894 minor 883 major
+  1% 11375/com.google.android.gms: 0.6% user + 0.3% kernel / faults: 50523 minor 2501 major
+  0.9% 60/kswapd0: 0% user + 0.9% kernel
+  0.7% 541/surfaceflinger: 0.4% user + 0.2% kernel / faults: 5517 minor 86 major
+  0.5% 24237/kworker/3:3-events: 0% user + 0.5% kernel
+  0.4% 22877/com.amlogic.voicesubtitle:service: 0.2% user + 0.1% kernel / faults: 4285 minor 11 major
+  0.3% 24558/hdcp_tx22: 0% user + 0.3% kernel / faults: 56 minor
+  0.2% 228/lmkd: 0% user + 0.1% kernel
+  0.2% 407/android.hardware.graphics.composer@3.2-service.droidlogic: 0% user + 0.1% kernel / faults: 775 minor 23 major
+  0.2% 16896/kworker/u9:1-blk_crypto_wq: 0% user + 0.2% kernel
+  0.2% 683/dhp_daemon: 0% user + 0.1% kernel / faults: 51 minor
+  0% 669/installd: 0% user + 0% kernel / faults: 443 minor 44 major
+  0.1% 1555/com.google.android.katniss:interactor: 0.1% user + 0% kernel / faults: 11042 minor 597 major
+  0.1% 715/adbd: 0% user + 0.1% kernel / faults: 15368 minor 25 major
+  0.1% 1016/com.android.systemui: 0.1% user + 0% kernel / faults: 12305 minor 747 major
+  0.1% 1280/com.google.android.apps.mediashell: 0% user + 0% kernel / faults: 3997 minor 128 major
+  0.1% 16947/kworker/u9:5-fscrypt_read_queue: 0% user + 0.1% kernel
+  0.1% 25892/kworker/0:5H-kverityd: 0% user + 0.1% kernel
+  0.1% 303/jbd2/dm-58-8: 0% user + 0.1% kernel
+  0.1% 13/ksoftirqd/0: 0% user + 0.1% kernel
+
+============================================================
+SYSTEM_TOP_N1
+============================================================
+Tasks: 390 total,   1 running, 389 sleeping,   0 stopped,   0 zombie
+  Mem:  1966132K total,  1866064K used,   100068K free,     2308K buffers
+ Swap:   489480K total,   486016K used,     3464K free,   408316K cached
+400%cpu  15%user   0%nice  15%sys 368%idle   0%iow   3%irq   0%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+26749 shell        20   0  17M 3.9M 3.1M R 26.4   0.2   0:00.10 top -n 1 -b
+26750 shell        20   0  15M 3.1M 2.6M S  0.0   0.1   0:00.02 head -n 35
+26747 shell        20   0  17M 2.7M 2.2M S  0.0   0.1   0:00.02 sh -c top -n 1 -b | head -n 35
+26551 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kbase_event]
+26515 u0_a121      10 -10 1.3G 157M  93M S  0.0   8.1   0:17.45 com.arczi.osiris
+26474 root         20   0    0    0    0 I  0.0   0.0   0:00.00 [kworker/u8:5]
+26402 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kbase_event]
+26349 u0_a67       20   0 1.4G 158M 126M S  0.0   8.2   0:03.04 com.google.android.gms.unstable
+26311 root          0 -20    0    0    0 I  0.0   0.0   0:00.05 [kworker/1:6H-kverityd]
+26294 root          0 -20    0    0    0 I  0.0   0.0   0:00.17 [kworker/2:8H-kblockd]
+26293 root          0 -20    0    0    0 I  0.0   0.0   0:00.04 [kworker/2:7H-kverityd]
+26281 root          0 -20    0    0    0 I  0.0   0.0   0:00.12 [kworker/1:5H-kverityd]
+26191 root          0 -20    0    0    0 I  0.0   0.0   0:00.07 [kworker/2:6H-kverityd]
+26190 root         20   0    0    0    0 I  0.0   0.0   0:00.13 [kworker/u8:4-loop6]
+26189 root          0 -20    0    0    0 I  0.0   0.0   0:01.14 [kworker/0:6H-kverityd]
+26188 root          0 -20    0    0    0 I  0.0   0.0   0:00.08 [kworker/1:4H-kverityd]
+26187 root          0 -20    0    0    0 I  0.0   0.0   0:00.08 [kworker/1:1H-kverityd]
+26186 root          0 -20    0    0    0 I  0.0   0.0   0:00.07 [kworker/3:8H-kblockd]
+26185 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/3:6H-kverityd]
+26184 root          0 -20    0    0    0 I  0.0   0.0   0:00.21 [kworker/3:5H-kverityd]
+26183 root          0 -20    0    0    0 I  0.0   0.0   0:00.06 [kworker/2:3H-kverityd]
+26172 root          0 -20    0    0    0 I  0.0   0.0   0:00.20 [kworker/1:0H-kblockd]
+26075 root          0 -20    0    0    0 I  0.0   0.0   0:00.11 [kworker/3:3H-kverityd]
+26074 root          0 -20    0    0    0 I  0.0   0.0   0:00.04 [kworker/2:2H-kverityd]
+25968 root          0 -20    0    0    0 I  0.0   0.0   0:00.03 [kworker/2:1H-kverityd]
+25955 root          0 -20    0    0    0 I  0.0   0.0   0:00.42 [kworker/u9:3-fscrypt_read_queue]
+25931 root          0 -20    0    0    0 I  0.0   0.0   0:00.12 [kworker/3:2H-kverityd]
+25927 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/3:1H-kverityd]
+25924 root         20   0    0    0    0 I  0.0   0.0   0:00.30 [kworker/u8:0-codec_mm_sc]
+25905 root          0 -20    0    0    0 I  0.0   0.0   0:00.02 [kworker/2:0H-kverityd]
+
+============================================================
+SYSTEM_THERMAL
+============================================================
+/sys/class/thermal/thermal_zone0: =
+
+============================================================
+SYSTEM_AUDIO_PREVIEW
+============================================================
+- STREAM_VOICE_CALL (aliased to: STREAM_MUSIC):
+   Current: 2 (speaker): 80, 400 (hdmi): 40, 40000000 (default): 80
+   Devices: hdmi(400)
+- STREAM_SYSTEM (aliased to: STREAM_MUSIC):
+   Current: 2 (speaker): 80, 400 (hdmi): 40, 40000000 (default): 80
+   Devices: hdmi(400)
+- STREAM_RING (aliased to: STREAM_MUSIC):
+   Current: 2 (speaker): 80, 400 (hdmi): 40, 40000000 (default): 80
+   Devices: hdmi(400)
+- STREAM_MUSIC:
+   Current: 2 (speaker): 12, 400 (hdmi): 6, 40000000 (default): 12
+   Devices: hdmi(400)
+- STREAM_ALARM (aliased to: STREAM_MUSIC):
+   Current: 2 (speaker): 80, 400 (hdmi): 40, 40000000 (default): 80
+   Devices: hdmi(400)
+- STREAM_NOTIFICATION (aliased to: STREAM_MUSIC):
+   Current: 2 (speaker): 80, 400 (hdmi): 40, 40000000 (default): 80
+   Devices: hdmi(400)
+   Current: 2 (speaker): 7, 400 (hdmi): 7, 40000000 (default): 7
+   Devices: hdmi(400)
+- STREAM_SYSTEM_ENFORCED (aliased to: STREAM_MUSIC):
+   Current: 2 (speaker): 80, 400 (hdmi): 40, 40000000 (default): 80
+   Devices: hdmi(400)
+- STREAM_DTMF (aliased to: STREAM_MUSIC):
+   Current: 2 (speaker): 80, 400 (hdmi): 40, 40000000 (default): 80
+   Devices: hdmi(400)
+- STREAM_TTS (aliased to: STREAM_MUSIC):
+   Current: 2 (speaker): 80, 400 (hdmi): 40, 40000000 (default): 80
+   Devices: speaker(2)
+- STREAM_ACCESSIBILITY (aliased to: STREAM_MUSIC):
+   Current: 2 (speaker): 80, 400 (hdmi): 40, 40000000 (default): 80
+   Devices: hdmi(400)
+- STREAM_ASSISTANT (aliased to: STREAM_MUSIC):
+   Current: 2 (speaker): 80, 400 (hdmi): 40, 40000000 (default): 80
+   Devices: hdmi(400)
+   Current: 400 (hdmi): 40, 40000000 (default): 80
+   Devices: hdmi
+   Current: 2 (speaker): 80, 400 (hdmi): 40, 40000000 (default): 80
+   Devices: hdmi
+   Current: 2 (speaker): 80, 400 (hdmi): 40, 40000000 (default): 80
+   Devices: hdmi
+   Current: 400 (hdmi): 6, 40000000 (default): 12
+   Devices: hdmi
+   Streams: STREAM_MUSIC 
+   Current: 400 (hdmi): 40, 40000000 (default): 80
+   Devices: hdmi
+   Current: 400 (hdmi): 40, 40000000 (default): 80
+   Devices: hdmi
+   Devices: hdmi
+   Current: 400 (hdmi): 40, 40000000 (default): 80
+
+============================================================
+APP_MEMINFO_OSIRIS_com.arczi.osiris_PID_26515
+============================================================
+Applications Memory Usage (in Kilobytes):
+Uptime: 179655803 Realtime: 259665155
+
+** MEMINFO in pid 26515 [com.arczi.osiris] **
+                   Pss  Private  Private  SwapPss      Rss     Heap     Heap     Heap
+                 Total    Dirty    Clean    Dirty    Total     Size    Alloc     Free
+                ------   ------   ------   ------   ------   ------   ------   ------
+  Native Heap    14920    14860       12       23    15496    29020    16109     2990
+  Dalvik Heap     8367     8260       24       22     8528    19296     9648     9648
+ Dalvik Other     4319     1396        0        0     7464                           
+        Stack      644      644        0        0      648                           
+       Ashmem       85        0        0        0      388                           
+    Other dev       28        8        4        0      340                           
+     .so mmap    14147      224     2692        6    40636                           
+    .jar mmap     9875        0     3632        0    34756                           
+    .apk mmap      603        0      188        0     1976                           
+    .ttf mmap     2136        0     2012        0     2260                           
+    .dex mmap    19344    19284        0        0    19988                           
+    .oat mmap      343        0       60        0     2004                           
+    .art mmap     8762     6908      548       43    18168                           
+   Other mmap      240        8       56        0     1052                           
+    GL mtrack     7744     7744        0        0     7744                           
+      Unknown      501      432       16        0      720                           
+        TOTAL    92152    59768     9244       94   162168    48316    25757    12638
+ 
+ App Summary
+                       Pss(KB)                        Rss(KB)
+                        ------                         ------
+           Java Heap:    15716                          26696
+         Native Heap:    14860                          15496
+                Code:    28096                         107464
+               Stack:      644                            648
+            Graphics:     7744                           7744
+       Private Other:     1952
+              System:    23140
+             Unknown:                                    4120
+ 
+           TOTAL PSS:    92152            TOTAL RSS:   162168       TOTAL SWAP PSS:       94
+ 
+ Objects
+               Views:       48         ViewRootImpl:        1
+         AppContexts:        6           Activities:        1
+              Assets:       29        AssetManagers:        0
+       Local Binders:       16        Proxy Binders:       38
+       Parcel memory:        5         Parcel count:       22
+    Death Recipients:        0             WebViews:        0
+ 
+ SQL
+         MEMORY_USED:        0
+  PAGECACHE_OVERFLOW:        0          MALLOC_SIZE:        0
+ 
+
+============================================================
+APP_GFXINFO_OSIRIS_com.arczi.osiris
+============================================================
+Total frames rendered: 17
+Janky frames: 9 (52.94%)
+Janky frames (legacy): 16 (94.12%)
+50th percentile: 57ms
+90th percentile: 1000ms
+95th percentile: 2950ms
+99th percentile: 2950ms
+Number Missed Vsync: 6
+Number Slow issue draw commands: 9
+50th gpu percentile: 23ms
+90th gpu percentile: 4950ms
+95th gpu percentile: 4950ms
+99th gpu percentile: 4950ms
+
+============================================================
+PROCSTATS_3H
+============================================================
+  * com.arczi.osiris / u0a121 / v1:
+  * ar.tvplayer.tv / u0a113 / v5332:
+
+============================================================
+POWER_WAKELOCKS
+============================================================
+  mWakefulness=Awake
+  mWakefulnessChanging=false
+Wake Locks: size=0
+
+============================================================
+LOGCAT_TAIL
+============================================================
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55410): avc:  denied  { getattr } for  path="/proc/keys" dev="proc" ino=4026532087 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_keys:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55411): avc:  denied  { getattr } for  path="/proc/bootconfig" dev="proc" ino=4026532012 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_bootconfig:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55412): avc:  denied  { getattr } for  path="/proc/modules" dev="proc" ino=4026532079 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_modules:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55413): avc:  denied  { read } for  name="enforce" dev="selinuxfs" ino=4 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:selinuxfs:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+I/ar.tvplayer.tv(21998): Explicit concurrent copying GC freed 4913(270KB) AllocSpace objects, 2(40KB) LOS objects, 25% free, 14MB/19MB, paused 142us,93us total 294.530ms
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55414): avc:  denied  { getattr } for  path="/proc/kallsyms" dev="proc" ino=4026532080 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_kallsyms:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55415): avc:  denied  { getattr } for  path="/proc/keys" dev="proc" ino=4026532087 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_keys:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55416): avc:  denied  { getattr } for  path="/proc/bootconfig" dev="proc" ino=4026532012 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_bootconfig:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55417): avc:  denied  { getattr } for  path="/proc/modules" dev="proc" ino=4026532079 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_modules:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55418): avc:  denied  { read } for  name="enforce" dev="selinuxfs" ino=4 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:selinuxfs:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55419): avc:  denied  { getattr } for  path="/proc/kallsyms" dev="proc" ino=4026532080 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_kallsyms:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55420): avc:  denied  { getattr } for  path="/proc/keys" dev="proc" ino=4026532087 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_keys:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55421): avc:  denied  { getattr } for  path="/proc/bootconfig" dev="proc" ino=4026532012 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_bootconfig:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55422): avc:  denied  { getattr } for  path="/proc/modules" dev="proc" ino=4026532079 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_modules:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55423): avc:  denied  { read } for  name="enforce" dev="selinuxfs" ino=4 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:selinuxfs:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55424): avc:  denied  { getattr } for  path="/proc/kallsyms" dev="proc" ino=4026532080 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_kallsyms:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55425): avc:  denied  { getattr } for  path="/proc/keys" dev="proc" ino=4026532087 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_keys:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55426): avc:  denied  { getattr } for  path="/proc/bootconfig" dev="proc" ino=4026532012 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_bootconfig:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55427): avc:  denied  { getattr } for  path="/proc/modules" dev="proc" ino=4026532079 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_modules:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55428): avc:  denied  { read } for  name="enforce" dev="selinuxfs" ino=4 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:selinuxfs:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+D/PowerManagerService(  676): acquireWakeLockInternal: lock=163101348, flags=0x1, tag="*job*/@androidx.work.systemjobscheduler@ar.tvplayer.tv/androidx.work.impl.background.systemjob.SystemJobService#1911", ws=WorkSource{10113 ar.tvplayer.tv}, uid=1000, pid=676
+D/PowerManagerService(  676): acquireWakeLockInternal: lock=190685197, flags=0x1, tag="*job*/@androidx.work.systemjobscheduler@ar.tvplayer.tv/androidx.work.impl.background.systemjob.SystemJobService#1911", ws=WorkSource{10113 ar.tvplayer.tv}, uid=1000, pid=676
+W/ProcessStats(  676): Tracking association SourceState{90601b ar.tvplayer.tv/10113 ImpBg #126555} whose proc state 6 is better than process ProcessState{3ff255e com.android.vending/10070 pkg=com.android.vending} proc state 14 (4 skipped)
+D/PowerManagerService(  676): releaseWakeLockInternal: lock=163101348 [*job*/@androidx.work.systemjobscheduler@ar.tvplayer.tv/androidx.work.impl.background.systemjob.SystemJobService#1911], flags=0x0
+D/PowerManagerService(  676): acquireWakeLockInternal: lock=254435854, flags=0x1, tag="*job*/@androidx.work.systemjobscheduler@ar.tvplayer.tv/androidx.work.impl.background.systemjob.SystemJobService#1912", ws=WorkSource{10113 ar.tvplayer.tv}, uid=1000, pid=676
+D/PowerManagerService(  676): acquireWakeLockInternal: lock=62927919, flags=0x1, tag="*job*/@androidx.work.systemjobscheduler@ar.tvplayer.tv/androidx.work.impl.background.systemjob.SystemJobService#1912", ws=WorkSource{10113 ar.tvplayer.tv}, uid=1000, pid=676
+D/PowerManagerService(  676): releaseWakeLockInternal: lock=254435854 [*job*/@androidx.work.systemjobscheduler@ar.tvplayer.tv/androidx.work.impl.background.systemjob.SystemJobService#1912], flags=0x0
+I/ar.tvplayer.tv(21998): Background young concurrent copying GC freed 51403(8193KB) AllocSpace objects, 1(20KB) LOS objects, 22% free, 22MB/29MB, paused 137us,107us total 102.087ms
+I/ar.tvplayer.tv(21998): Background concurrent copying GC freed 43826(14MB) AllocSpace objects, 114(2000KB) LOS objects, 50% free, 22MB/45MB, paused 127us,101us total 264.438ms
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55429): avc:  denied  { getattr } for  path="/proc/kallsyms" dev="proc" ino=4026532080 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_kallsyms:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55430): avc:  denied  { getattr } for  path="/proc/keys" dev="proc" ino=4026532087 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_keys:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55431): avc:  denied  { getattr } for  path="/proc/bootconfig" dev="proc" ino=4026532012 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_bootconfig:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55432): avc:  denied  { getattr } for  path="/proc/modules" dev="proc" ino=4026532079 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_modules:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55433): avc:  denied  { read } for  name="enforce" dev="selinuxfs" ino=4 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:selinuxfs:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+I/ar.tvplayer.tv(21998): Background young concurrent copying GC freed 255821(23MB) AllocSpace objects, 0(0B) LOS objects, 47% free, 23MB/45MB, paused 140us,97us total 121.293ms
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55434): avc:  denied  { getattr } for  path="/proc/kallsyms" dev="proc" ino=4026532080 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_kallsyms:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55435): avc:  denied  { getattr } for  path="/proc/keys" dev="proc" ino=4026532087 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_keys:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55436): avc:  denied  { getattr } for  path="/proc/bootconfig" dev="proc" ino=4026532012 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_bootconfig:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55437): avc:  denied  { getattr } for  path="/proc/modules" dev="proc" ino=4026532079 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_modules:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55438): avc:  denied  { read } for  name="enforce" dev="selinuxfs" ino=4 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:selinuxfs:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55439): avc:  denied  { getattr } for  path="/proc/kallsyms" dev="proc" ino=4026532080 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_kallsyms:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55440): avc:  denied  { getattr } for  path="/proc/keys" dev="proc" ino=4026532087 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_keys:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55441): avc:  denied  { getattr } for  path="/proc/bootconfig" dev="proc" ino=4026532012 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_bootconfig:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55442): avc:  denied  { getattr } for  path="/proc/modules" dev="proc" ino=4026532079 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_modules:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55443): avc:  denied  { read } for  name="enforce" dev="selinuxfs" ino=4 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:selinuxfs:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+I/ar.tvplayer.tv(21998): Background young concurrent copying GC freed 221525(14MB) AllocSpace objects, 3(64KB) LOS objects, 27% free, 33MB/45MB, paused 152us,115us total 167.135ms
+I/ar.tvplayer.tv(21998): Background concurrent copying GC freed 324807(21MB) AllocSpace objects, 60(1028KB) LOS objects, 46% free, 27MB/51MB, paused 150us,106us total 302.488ms
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55444): avc:  denied  { getattr } for  path="/proc/kallsyms" dev="proc" ino=4026532080 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_kallsyms:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55445): avc:  denied  { getattr } for  path="/proc/keys" dev="proc" ino=4026532087 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_keys:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55446): avc:  denied  { getattr } for  path="/proc/bootconfig" dev="proc" ino=4026532012 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_bootconfig:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55447): avc:  denied  { getattr } for  path="/proc/modules" dev="proc" ino=4026532079 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_modules:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55448): avc:  denied  { read } for  name="enforce" dev="selinuxfs" ino=4 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:selinuxfs:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+D/PowerManagerService(  676): acquireWakeLockInternal: lock=162301727, flags=0x1, tag="*job*/@androidx.work.systemjobscheduler@ar.tvplayer.tv/androidx.work.impl.background.systemjob.SystemJobService#1914", ws=WorkSource{10113 ar.tvplayer.tv}, uid=1000, pid=676
+D/PowerManagerService(  676): acquireWakeLockInternal: lock=10168940, flags=0x1, tag="*job*/@androidx.work.systemjobscheduler@ar.tvplayer.tv/androidx.work.impl.background.systemjob.SystemJobService#1914", ws=WorkSource{10113 ar.tvplayer.tv}, uid=1000, pid=676
+D/PowerManagerService(  676): releaseWakeLockInternal: lock=162301727 [*job*/@androidx.work.systemjobscheduler@ar.tvplayer.tv/androidx.work.impl.background.systemjob.SystemJobService#1914], flags=0x0
+D/PowerManagerService(  676): releaseWakeLockInternal: lock=62927919 [*job*/@androidx.work.systemjobscheduler@ar.tvplayer.tv/androidx.work.impl.background.systemjob.SystemJobService#1912], flags=0x0
+D/PowerManagerService(  676): releaseWakeLockInternal: lock=10168940 [*job*/@androidx.work.systemjobscheduler@ar.tvplayer.tv/androidx.work.impl.background.systemjob.SystemJobService#1914], flags=0x0
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55449): avc:  denied  { getattr } for  path="/proc/kallsyms" dev="proc" ino=4026532080 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_kallsyms:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55450): avc:  denied  { getattr } for  path="/proc/keys" dev="proc" ino=4026532087 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_keys:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55451): avc:  denied  { getattr } for  path="/proc/bootconfig" dev="proc" ino=4026532012 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_bootconfig:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55452): avc:  denied  { getattr } for  path="/proc/modules" dev="proc" ino=4026532079 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_modules:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55453): avc:  denied  { read } for  name="enforce" dev="selinuxfs" ino=4 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:selinuxfs:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+I/ar.tvplayer.tv(21998): Background young concurrent copying GC freed 556484(21MB) AllocSpace objects, 9(376KB) LOS objects, 41% free, 30MB/51MB, paused 127us,95us total 122.487ms
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55454): avc:  denied  { getattr } for  path="/proc/kallsyms" dev="proc" ino=4026532080 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_kallsyms:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55455): avc:  denied  { getattr } for  path="/proc/keys" dev="proc" ino=4026532087 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_keys:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55456): avc:  denied  { getattr } for  path="/proc/bootconfig" dev="proc" ino=4026532012 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_bootconfig:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55457): avc:  denied  { getattr } for  path="/proc/modules" dev="proc" ino=4026532079 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_modules:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55458): avc:  denied  { read } for  name="enforce" dev="selinuxfs" ino=4 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:selinuxfs:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+D/PowerManagerService(  676): releaseWakeLockInternal: lock=190685197 [*job*/@androidx.work.systemjobscheduler@ar.tvplayer.tv/androidx.work.impl.background.systemjob.SystemJobService#1911], flags=0x0
+W/ProcessStats(  676): Tracking association SourceState{90601b ar.tvplayer.tv/10113 Service #126565} whose proc state 8 is better than process ProcessState{3ff255e com.android.vending/10070 pkg=com.android.vending} proc state 14 (5 skipped)
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55459): avc:  denied  { getattr } for  path="/proc/kallsyms" dev="proc" ino=4026532080 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_kallsyms:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55460): avc:  denied  { getattr } for  path="/proc/keys" dev="proc" ino=4026532087 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_keys:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55461): avc:  denied  { getattr } for  path="/proc/bootconfig" dev="proc" ino=4026532012 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_bootconfig:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55462): avc:  denied  { getattr } for  path="/proc/modules" dev="proc" ino=4026532079 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_modules:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55463): avc:  denied  { read } for  name="enforce" dev="selinuxfs" ino=4 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:selinuxfs:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55464): avc:  denied  { getattr } for  path="/proc/kallsyms" dev="proc" ino=4026532080 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_kallsyms:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55465): avc:  denied  { getattr } for  path="/proc/keys" dev="proc" ino=4026532087 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_keys:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55466): avc:  denied  { getattr } for  path="/proc/bootconfig" dev="proc" ino=4026532012 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_bootconfig:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55467): avc:  denied  { getattr } for  path="/proc/modules" dev="proc" ino=4026532079 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_modules:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55468): avc:  denied  { read } for  name="enforce" dev="selinuxfs" ino=4 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:selinuxfs:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55469): avc:  denied  { getattr } for  path="/proc/kallsyms" dev="proc" ino=4026532080 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_kallsyms:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55470): avc:  denied  { getattr } for  path="/proc/keys" dev="proc" ino=4026532087 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_keys:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55471): avc:  denied  { getattr } for  path="/proc/bootconfig" dev="proc" ino=4026532012 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_bootconfig:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55472): avc:  denied  { getattr } for  path="/proc/modules" dev="proc" ino=4026532079 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_modules:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55473): avc:  denied  { read } for  name="enforce" dev="selinuxfs" ino=4 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:selinuxfs:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55474): avc:  denied  { getattr } for  path="/proc/kallsyms" dev="proc" ino=4026532080 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_kallsyms:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55475): avc:  denied  { getattr } for  path="/proc/keys" dev="proc" ino=4026532087 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_keys:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55476): avc:  denied  { getattr } for  path="/proc/bootconfig" dev="proc" ino=4026532012 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_bootconfig:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55477): avc:  denied  { getattr } for  path="/proc/modules" dev="proc" ino=4026532079 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_modules:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55478): avc:  denied  { read } for  name="enforce" dev="selinuxfs" ino=4 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:selinuxfs:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55479): avc:  denied  { getattr } for  path="/proc/kallsyms" dev="proc" ino=4026532080 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_kallsyms:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55480): avc:  denied  { getattr } for  path="/proc/keys" dev="proc" ino=4026532087 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_keys:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55481): avc:  denied  { getattr } for  path="/proc/bootconfig" dev="proc" ino=4026532012 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_bootconfig:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55482): avc:  denied  { getattr } for  path="/proc/modules" dev="proc" ino=4026532079 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_modules:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55483): avc:  denied  { read } for  name="enforce" dev="selinuxfs" ino=4 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:selinuxfs:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+D/ActivityManager(  676): freezing 21998 ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55487): avc:  denied  { getattr } for  path="/proc/kallsyms" dev="proc" ino=4026532080 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_kallsyms:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+D/ActivityManager(  676): sync unfroze 21998 ar.tvplayer.tv for 19
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55488): avc:  denied  { getattr } for  path="/proc/keys" dev="proc" ino=4026532087 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_keys:s0 tclass=file permissive=0 app=ar.tvplayer.tv
+W/ar.tvplayer.tv(21998): type=1400 audit(0.0:55489): avc:  denied  { getattr } for  path="/proc/bootconfig" dev="proc" ino=4026532012 scontext=u:r:untrusted_app:s0:c113,c256,c512,c768 tcontext=u:object_r:proc_bootconfig:s0 tclass=file permissive=0 app=ar.tvplayer.tv

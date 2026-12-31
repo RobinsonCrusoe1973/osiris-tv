@@ -1,0 +1,6 @@
+OSIRIS_FINAL - STATUS (2026-12-29)
+1. Zrodlo prawdy: F:\Gry\osiris (Kotlin DSL: app\build.gradle.kts, settings.gradle.kts).
+2. Poprawione: PlayerActivity.kt (18:14:08), MainActivity.kt (18:14:08), SettingsActivity.kt (18:10:02).
+3. Warstwa zamrozona: AudioOutputMode, osiris_audio_prefs, TrackSelector (bez pm clear).
+4. Wdrozenie na Strong LEAP-S3+: .\install_osiris_final.ps1 -BoxIpPort <IP:5555>
+5. Jesli APK z 15:21 nie zawiera zmian z 18:14: Build -> Rebuild Project w Android Studio, potem uruchom ponownie ten skrypt.

@@ -1,0 +1,35 @@
+﻿
+  * Task{872f677 #995 type=standard A=10121:com.arczi.osiris U=0 visible=true visibleRequested=true mode=fullscreen tra
+nslucent=false sz=1}
+    mLastPausedActivity: ActivityRecord{8112076 u0 com.arczi.osiris/.SplashActivity t-1 f}}
+    topResumedActivity=ActivityRecord{17e616b u0 com.arczi.osiris/.MainActivity t995}
+    * Hist  #0: ActivityRecord{17e616b u0 com.arczi.osiris/.MainActivity t995}
+      packageName=com.arczi.osiris processName=com.arczi.osiris
+      launchedFromUid=10121 launchedFromPackage=com.arczi.osiris launchedFromFeature=null userId=0
+      app=ProcessRecord{894c34d 12602:com.arczi.osiris/u0a121}
+      Intent { cmp=com.arczi.osiris/.MainActivity }
+      rootOfTask=true task=Task{872f677 #995 type=standard A=10121:com.arczi.osiris}
+      taskAffinity=10121:com.arczi.osiris
+      mActivityComponent=com.arczi.osiris/.MainActivity
+      baseDir=/data/app/~~tjieea7KWiJsuU-i0O00QQ==/com.arczi.osiris-nMFPCi0qVQcfgXrE5vOFoQ==/base.apk
+      dataDir=/data/user/0/com.arczi.osiris
+      windows=[Window{6289c86 u0 com.arczi.osiris/com.arczi.osiris.MainActivity}]
+    Resumed: ActivityRecord{17e616b u0 com.arczi.osiris/.MainActivity t995}
+  ResumedActivity: ActivityRecord{17e616b u0 com.arczi.osiris/.MainActivity t995}
+  topDisplayFocusedRootTask=Task{872f677 #995 type=standard A=10121:com.arczi.osiris}
+  mCurrentFocus=Window{6289c86 u0 com.arczi.osiris/com.arczi.osiris.MainActivity}
+  mFocusedApp=ActivityRecord{17e616b u0 com.arczi.osiris/.MainActivity t995}
+  mObscuringWindow=Window{6289c86 u0 com.arczi.osiris/com.arczi.osiris.MainActivity}
+      mPreferredTopFocusableRootTask=Task{872f677 #995 type=standard A=10121:com.arczi.osiris}
+      mLastFocusedRootTask=Task{872f677 #995 type=standard A=10121:com.arczi.osiris}
+      * Task{872f677 #995 type=standard A=10121:com.arczi.osiris U=0 visible=true visibleRequested=true mode=fullscreen
+ translucent=false sz=1}
+        * ActivityRecord{17e616b u0 com.arczi.osiris/.MainActivity t995}
+    mFocusedWindow=Window{6289c86 u0 com.arczi.osiris/com.arczi.osiris.MainActivity}
+    mTopFullscreenOpaqueWindowState=Window{6289c86 u0 com.arczi.osiris/com.arczi.osiris.MainActivity}
+      Window{6289c86 u0 com.arczi.osiris/com.arczi.osiris.MainActivity}:
+        mControlTarget=Window{6289c86 u0 com.arczi.osiris/com.arczi.osiris.MainActivity}
+        (fullscreen) Task{872f677 #995 type=standard A=10121:com.arczi.osiris}
+  VisibleActivityProcess:[ ProcessRecord{894c34d 12602:com.arczi.osiris/u0a121}]
+
+

@@ -1,0 +1,5 @@
+﻿
+      topResumedActivity=ActivityRecord{d8419ad u0 com.google.android.apps.tv.launcherx/.home.HomeActivity t26
+4}
+
+

@@ -1,0 +1,46 @@
+﻿
+  * Task{f300b59 #997 type=standard A=10121:com.arczi.osiris U=0 visible=true visibleRequested=true mode=fullscreen tra
+nslucent=false sz=2}
+    mLastPausedActivity: ActivityRecord{627d3a0 u0 com.arczi.osiris/.SplashActivity t997 f}}
+    topResumedActivity=ActivityRecord{5ca073 u0 com.arczi.osiris/.MainActivity t997}
+    * Hist  #1: ActivityRecord{5ca073 u0 com.arczi.osiris/.MainActivity t997}
+      packageName=com.arczi.osiris processName=com.arczi.osiris
+      launchedFromUid=10121 launchedFromPackage=com.arczi.osiris launchedFromFeature=null userId=0
+      app=ProcessRecord{6c689cc 13217:com.arczi.osiris/u0a121}
+      Intent { cmp=com.arczi.osiris/.MainActivity }
+      rootOfTask=true task=Task{f300b59 #997 type=standard A=10121:com.arczi.osiris}
+      taskAffinity=10121:com.arczi.osiris
+      mActivityComponent=com.arczi.osiris/.MainActivity
+      baseDir=/data/app/~~xI3lGJ1_C_sD3lxRdQIWPQ==/com.arczi.osiris-D4U5bcYCKueFJrMl1SRmow==/base.apk
+      dataDir=/data/user/0/com.arczi.osiris
+    * Hist  #0: ActivityRecord{627d3a0 u0 com.arczi.osiris/.SplashActivity t997 f}}
+      packageName=com.arczi.osiris processName=com.arczi.osiris
+      app=ProcessRecord{6c689cc 13217:com.arczi.osiris/u0a121}
+      Intent { act=android.intent.action.MAIN cat=[android.intent.category.LEANBACK_LAUNCHER] flg=0x10200000 cmp=com.ar
+czi.osiris/.SplashActivity }
+      rootOfTask=false task=Task{f300b59 #997 type=standard A=10121:com.arczi.osiris}
+      taskAffinity=10121:com.arczi.osiris
+      mActivityComponent=com.arczi.osiris/.SplashActivity
+      baseDir=/data/app/~~xI3lGJ1_C_sD3lxRdQIWPQ==/com.arczi.osiris-D4U5bcYCKueFJrMl1SRmow==/base.apk
+      dataDir=/data/user/0/com.arczi.osiris
+      windows=[Window{c8e1094 u0 com.arczi.osiris/com.arczi.osiris.SplashActivity}]
+    Resumed: ActivityRecord{5ca073 u0 com.arczi.osiris/.MainActivity t997}
+    Task{f300b59 #997 type=standard A=10121:com.arczi.osiris}
+      Stop #0: ActivityRecord{627d3a0 u0 com.arczi.osiris/.SplashActivity t997 f}}
+  ResumedActivity: ActivityRecord{5ca073 u0 com.arczi.osiris/.MainActivity t997}
+  topDisplayFocusedRootTask=Task{f300b59 #997 type=standard A=10121:com.arczi.osiris}
+  mFocusedApp=ActivityRecord{5ca073 u0 com.arczi.osiris/.MainActivity t997}
+  mObscuringWindow=Window{c8e1094 u0 com.arczi.osiris/com.arczi.osiris.SplashActivity}
+      mPreferredTopFocusableRootTask=Task{f300b59 #997 type=standard A=10121:com.arczi.osiris}
+      mLastFocusedRootTask=Task{f300b59 #997 type=standard A=10121:com.arczi.osiris}
+      * Task{f300b59 #997 type=standard A=10121:com.arczi.osiris U=0 visible=true visibleRequested=true mode=fullscreen
+ translucent=false sz=2}
+        * ActivityRecord{5ca073 u0 com.arczi.osiris/.MainActivity t997}
+        * ActivityRecord{627d3a0 u0 com.arczi.osiris/.SplashActivity t997 f}}
+    mTopFullscreenOpaqueWindowState=Window{c8e1094 u0 com.arczi.osiris/com.arczi.osiris.SplashActivity}
+      Window{c8e1094 u0 com.arczi.osiris/com.arczi.osiris.SplashActivity}:
+        mControlTarget=Window{c8e1094 u0 com.arczi.osiris/com.arczi.osiris.SplashActivity}
+        (fullscreen) Task{f300b59 #997 type=standard A=10121:com.arczi.osiris}
+  VisibleActivityProcess:[ ProcessRecord{6c689cc 13217:com.arczi.osiris/u0a121}]
+
+

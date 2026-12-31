@@ -1,0 +1,136 @@
+﻿=== TARGET: 192.168.178.70:5555 | PKG: com.arczi.osiris | PID:  ===
+--- DUMPSYS AUDIO (HDMI/SPDIF/OFFLOAD) ---
+
+   Current: 400 (hdmi): 40, 40000000 (default): 80
+   Current: 400 (hdmi): 40, 40000000 (default): 80
+   Devices: hdmi
+   Devices: hdmi
+   Devices: hdmi
+   Devices: hdmi
+  mHdmiAudioSystemClient=null
+  mHdmiPlaybackClient=android.hardware.hdmi.HdmiPlaybackClient@1f35360
+  mHdmiTvClient=null
+  mHdmiSystemAudioSupported=false
+  mHdmiCecVolumeControlEnabled=false
+  mHdmiCecSink=false
+  mHdmiFullVolumeEnabled=true
+  hdmi volume behavior=1
+    [DeviceInfo: type:0x400 (hdmi) name: addr: codec: 0 sensorUuid: null disabled modes: {}]
+  Active communication device: AudioDeviceAttributes: role:output type:speaker addr: name:4K Google TV Box prof
+iles:[] descriptors:[]
+12-26 22:39:34:423 Volume behavior 0 for dev=0x400 from:AudioService.updateHdmiCecSinkLocked()
+12-26 22:39:34:423 Hdmi cec enabled:true available:false
+12-26 22:44:42:990 Volume behavior 0 for dev=0x400 from:AudioService.updateHdmiCecSinkLocked()
+12-26 22:44:42:990 Hdmi cec enabled:true available:false
+12-26 22:47:47:050 Volume behavior 0 for dev=0x400 from:AudioService.updateHdmiCecSinkLocked()
+12-26 22:47:47:050 Hdmi cec enabled:true available:false
+12-26 22:53:20:046 Volume behavior 0 for dev=0x400 from:AudioService.updateHdmiCecSinkLocked()
+12-26 22:53:20:046 Hdmi cec enabled:true available:false
+12-26 23:01:44:526 Volume behavior 0 for dev=0x400 from:AudioService.updateHdmiCecSinkLocked()
+12-26 23:01:44:526 Hdmi cec enabled:true available:false
+12-26 23:06:01:639 Volume behavior 0 for dev=0x400 from:AudioService.updateHdmiCecSinkLocked()
+12-26 23:06:01:639 Hdmi cec enabled:true available:false
+12-26 23:09:07:594 Volume behavior 0 for dev=0x400 from:AudioService.updateHdmiCecSinkLocked()
+12-26 23:09:07:594 Hdmi cec enabled:true available:false
+12-26 23:14:09:582 Volume behavior 0 for dev=0x400 from:AudioService.updateHdmiCecSinkLocked()
+12-26 23:14:09:582 Hdmi cec enabled:true available:false
+12-26 23:24:20:132 Volume behavior 0 for dev=0x400 from:AudioService.updateHdmiCecSinkLocked()
+12-26 23:24:20:132 Hdmi cec enabled:true available:false
+12-26 23:26:11:479 Volume behavior 0 for dev=0x400 from:AudioService.updateHdmiCecSinkLocked()
+12-26 23:26:11:479 Hdmi cec enabled:true available:false
+		AudioDeviceAttributes: role:output type:hdmi addr: name: profiles:[] descriptors:[]
+		AudioDeviceAttributes: role:output type:hdmi addr: name: profiles:[] descriptors:[]
+		AudioDeviceAttributes: role:output type:hdmi addr: name: profiles:[] descriptors:[]
+		AudioDeviceAttributes: role:output type:hdmi addr: name: profiles:[] descriptors:[]
+		AudioDeviceAttributes: role:output type:hdmi addr: name: profiles:[] descriptors:[]
+		AudioDeviceAttributes: role:output type:hdmi addr: name: profiles:[] descriptors:[]
+		AudioDeviceAttributes: role:output type:hdmi addr: name: profiles:[] descriptors:[]
+		AudioDeviceAttributes: role:output type:hdmi addr: name: profiles:[] descriptors:[]
+		AudioDeviceAttributes: role:output type:hdmi addr: name: profiles:[] descriptors:[]
+		AudioDeviceAttributes: role:output type:hdmi addr: name: profiles:[] descriptors:[]
+		AudioDeviceAttributes: role:output type:speaker addr: name: profiles:[] descriptors:[]
+		AudioDeviceAttributes: role:output type:hdmi addr: name: profiles:[] descriptors:[]
+		AudioDeviceAttributes: role:output type:hdmi addr: name: profiles:[] descriptors:[]
+		AudioDeviceAttributes: role:output type:hdmi addr: name: profiles:[] descriptors:[]
+		AudioDeviceAttributes: role:output type:hdmi addr: name: profiles:[] descriptors:[]
+		AudioDeviceAttributes: role:output type:hdmi addr: name: profiles:[] descriptors:[]
+		AudioDeviceAttributes: role:output type:hdmi addr: name: profiles:[] descriptors:[]
+		AudioDeviceAttributes: role:output type:hdmi addr: name: profiles:[] descriptors:[]
+		AudioDeviceAttributes: role:output type:hdmi addr: name: profiles:[] descriptors:[]
+		AudioDeviceAttributes: role:output type:hdmi addr: name: profiles:[] descriptors:[]
+		AudioDeviceAttributes: role:output type:hdmi addr: name: profiles:[] descriptors:[]
+		AudioDeviceAttributes: role:output type:hdmi addr: name: profiles:[] descriptors:[]
+		AudioDeviceAttributes: role:output type:hdmi addr: name: profiles:[] descriptors:[]
+		AudioDeviceAttributes: role:output type:speaker addr: name: profiles:[] descriptors:[]
+--- LOGCAT HAL ---
+12-26 23:33:16.452 D/audio_hw_hal_primary(  393): [out_standby_new:5701] io 69: out:0xeaac2950 streamType:PCM_D
+EEP_BUF exit
+12-26 23:33:34.569 E/audio_hw_hal_primary(  393): [out_get_presentation_position:1973] stream 0xeaac4a50, frame
+s 974178 fallback, correct to last_frame_reported 974370
+12-26 23:33:40.202 E/audio_hw_hal_primary(  393): [out_get_presentation_position:1973] stream 0xeaac4a50, frame
+s 1244461 fallback, correct to last_frame_reported 1244653
+12-26 23:33:42.537 E/audio_hw_hal_primary(  393): [out_get_presentation_position:1973] stream 0xeaac4a50, frame
+s 1356651 fallback, correct to last_frame_reported 1356747
+12-26 23:34:45.097 E/audio_hw_hal_primary(  393): [out_get_presentation_position:1973] stream 0xeaac4a50, frame
+s 4359526 fallback, correct to last_frame_reported 4359718
+12-26 23:35:23.671 I/audio_hw_hal_primary(  393): [audiohal_get_latency:1059] io 28669: out:0xeaac4a50 frames:1
+152 rate:48000 whole_latency:24 alsa_latency:24
+12-26 23:35:23.685 I/audio_hw_hal_primary(  393): [audiohal_get_latency:1059] io 28669: out:0xeaac4a50 frames:1
+152 rate:48000 whole_latency:24 alsa_latency:24
+12-26 23:35:23.696 I/audio_hw_hal_primary(  393): [audiohal_get_latency:1059] io 28669: out:0xeaac4a50 frames:1
+152 rate:48000 whole_latency:24 alsa_latency:24
+12-26 23:35:23.707 I/audio_hw_hal_primary(  393): [audiohal_get_latency:1059] io 28669: out:0xeaac4a50 frames:1
+152 rate:48000 whole_latency:24 alsa_latency:24
+12-26 23:35:23.756 D/audio_hw_hal_primary(  393): [out_standby_new:5649] io 28669: out:0xeaac4a50 streamType:RA
+W_DIRECT
+12-26 23:35:23.756 I/audio_hw_hal_primary(  393): [do_output_standby_l:5563] io 28669: out:0xeaac4a50, stream s
+treamType:RAW_DIRECT, continuous:1
+12-26 23:35:23.756 D/audio_hw_hal_primary(  393): [out_standby_new:5701] io 28669: out:0xeaac4a50 streamType:RA
+W_DIRECT exit
+12-26 23:35:24.539 I/audio_hw_hal_primary(  393): [out_flush_new:1451] io 28669: out:0xeaac4a50
+12-26 23:35:24.540 I/audio_hw_hal_primary(  393): [out_flush_new:1615] io 28669: out:0xeaac4a50 exit
+12-26 23:35:24.581 I/audio_hw_hal_primary(  393): [adev_release_audio_patch:7741] ++ handle(728)
+12-26 23:35:24.628 D/audio_hw_hal_primary(  393): [out_set_parameters:802] out:0xeaac4a50 kvpairs:closing=true 
+out->out_device:0x400, adev->out_device:0x80002
+12-26 23:35:24.628 E/audio_hw_hal_primary(  393): out_set_parameters, ret:-2, hw_sync_mode:is false
+12-26 23:35:24.628 I/audio_hw_hal_primary(  393): out_set_parameters stream 0xeaac4a50 is_closing
+12-26 23:35:24.634 D/audio_hw_hal_primary(  393): [out_dump:781] io 28669: out:0xeaac4a50, fd:28
+12-26 23:35:24.677 D/audio_hw_hal_primary(  393): [out_set_parameters:802] out:0xeaac4a50 kvpairs:exiting=1 out
+->out_device:0x400, adev->out_device:0x80002
+12-26 23:35:24.677 E/audio_hw_hal_primary(  393): out_set_parameters, ret:-2, hw_sync_mode:is false
+12-26 23:35:24.681 I/audio_hw_hal_primary(  393): [out_set_event_callback:2967] io 28669: out:0xeaac4a50, callb
+ack:0xec73584d cookie:0xecf82890
+12-26 23:35:24.681 I/audio_hw_hal_primary(  393): [adev_close_output_stream_new:7617] io handle 28669: out:0xea
+ac4a50
+12-26 23:35:24.681 D/audio_hw_hal_primary(  393): adev_close_output_stream_new: enter streamType = RAW_DIRECT
+12-26 23:35:24.681 I/audio_hw_hal_primary(  393): [adev_close_output_stream:3490] io 28669: out:0xeaac4a50 dev:
+OUT_HDMI(0x400) flags:0x1, streamType:RAW_DIRECT
+12-26 23:35:24.681 D/audio_hw_hal_primary(  393): [out_standby_new:5649] io 28669: out:0xeaac4a50 streamType:RA
+W_DIRECT
+12-26 23:35:24.681 I/audio_hw_hal_primary(  393): already standby, do nothing
+12-26 23:35:24.683 I/audio_hw_hal_primary(  393): main stream message is processed cost =0 ms
+12-26 23:35:24.686 I/audio_hw_hal_primary(  393): [adev_close_output_stream:3691] io 28669: out:0xeaac4a50 exit
+ ------
+12-26 23:35:25.271 I/audio_hw_hal_primary(  393): [audiohal_get_latency:1059] io 69: out:0xeaac2950 frames:1152
+ rate:48000 whole_latency:24 alsa_latency:24
+12-26 23:35:25.278 I/audio_hw_hal_primary(  393): [audiohal_get_latency:1059] io 69: out:0xeaac2950 frames:1024
+ rate:48000 whole_latency:21 alsa_latency:21
+12-26 23:35:25.352 I/audio_hw_hal_primary(  393): [audiohal_get_latency:1059] io 69: out:0xeaac2950 frames:1152
+ rate:48000 whole_latency:24 alsa_latency:24
+12-26 23:35:25.353 I/audio_hw_hal_primary(  393): [audiohal_get_latency:1059] io 13: out:0xeaac4210 frames:1024
+ rate:48000 whole_latency:21 alsa_latency:21
+12-26 23:35:25.367 I/audio_hw_hal_primary(  393): [adev_set_parameters:3951] dev:0xeae81940, kv: hal_param_musi
+c_gain=-2900
+12-26 23:35:25.367 D/audio_hw_hal_primary(  393): set AQ param(kv: hal_param_music_gain=-2900)
+12-26 23:35:25.379 I/audio_hw_hal_primary(  393): out_update_source_metadata_v7() line 1766 usage:1 content_typ
+e:3
+12-26 23:35:25.393 I/audio_hw_hal_primary(  393): [out_write_new:7200] io 69: out:0xeaac2950 streamType:PCM_DEE
+P_BUF, standby
+12-26 23:35:25.394 I/audio_hw_hal_primary(  393): [out_write_new:7200] io 69: out:0xeaac2950 streamType:PCM_DEE
+P_BUF, standby
+12-26 23:35:25.394 I/audio_hw_hal_primary(  393): [mixer_aux_buffer_write:6537] io 69: out:0xeaac2950 streamTyp
+e:PCM_DEEP_BUF standby to unstandby
+12-26 23:35:25.394 I/audio_hw_hal_primary(  393): mixer_aux_buffer_write : without dolby_stream, pcm drc use li
+ne mode
+
+

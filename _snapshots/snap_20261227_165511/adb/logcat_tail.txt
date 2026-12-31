@@ -1,0 +1,323 @@
+﻿
+V/WindowManagerShell( 1016): Transition requested: android.os.BinderProxy@1a7dc1 TransitionRequestInfo { type 
+= OPEN, triggerTask = TaskInfo{userId=0 taskId=743 displayId=0 isRunning=true baseIntent=Intent { act=android.
+intent.action.MAIN cat=[android.intent.category.LEANBACK_LAUNCHER] flg=0x10200000 cmp=com.arczi.osiris/.Splash
+Activity } baseActivity=ComponentInfo{com.arczi.osiris/com.arczi.osiris.MainActivity} topActivity=ComponentInf
+o{com.arczi.osiris/com.arczi.osiris.PlayerActivity} origActivity=null realActivity=ComponentInfo{com.arczi.osi
+ris/com.arczi.osiris.SplashActivity} numActivities=2 lastActiveTime=258587888 supportsMultiWindow=false resize
+Mode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainer
+Token$Stub$Proxy@1de8966} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=true launchIntoP
+ipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{481c4a7
+ com.arczi.osiris.PlayerActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true
+ isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForL
+etterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosi
+tion= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1
+ locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange 
+= null }
+D/CoreBackPreview(  676): Window{f11960f u0 com.arczi.osiris/com.arczi.osiris.PlayerActivity}: Setting back ca
+llback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@9d5a8a5, mPriority
+=0, mIsAnimationCallback=false}
+V/WindowManagerShell( 1016): onTransitionReady android.os.BinderProxy@1a7dc1: {id=2632 t=OPEN f=0x0 trk=0 r=[0
+@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{64a14ca u0 com.arczi.osiris/.Play
+erActivity)/@0x555cd54 sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1920, 1080) d=-1->0 r=-1->0:-1},{null m=TO_BACK f=F
+ILLS_TASK leash=Surface(name=ActivityRecord{7fdcd49 u0 com.arczi.osiris/.MainActivity)/@0xd1034fd sb=Rect(0, 0
+ - 1920, 1080) eb=Rect(0, 0 - 1920, 1080) d=0}]}
+V/WindowManagerShell( 1016): Transition doesn't have explicit remote, search filters for match for {id=2632 t=
+OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{64a14ca u0 c
+om.arczi.osiris/.PlayerActivity)/@0x555cd54 sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1920, 1080) d=-1->0 r=-1->0:-1
+},{null m=TO_BACK f=FILLS_TASK leash=Surface(name=ActivityRecord{7fdcd49 u0 com.arczi.osiris/.MainActivity)/@0
+xd1034fd sb=Rect(0, 0 - 1920, 1080) eb=Rect(0, 0 - 1920, 1080) d=0}]}
+V/WindowManagerShell( 1016): start default transition animation, info = {id=2632 t=OPEN f=0x0 trk=0 r=[0@Point
+(0, 0)] c=[{null m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{64a14ca u0 com.arczi.osiris/.PlayerActi
+vity)/@0x555cd54 sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1920, 1080) d=-1->0 r=-1->0:-1},{null m=TO_BACK f=FILLS_T
+ASK leash=Surface(name=ActivityRecord{7fdcd49 u0 com.arczi.osiris/.MainActivity)/@0xd1034fd sb=Rect(0, 0 - 192
+0, 1080) eb=Rect(0, 0 - 1920, 1080) d=0}]}
+V/WindowManager(  676): Sent Transition #2632 createdAt=12-27 16:52:52.837 via request=TransitionRequestInfo {
+ type = OPEN, triggerTask = TaskInfo{userId=0 taskId=743 displayId=0 isRunning=true baseIntent=Intent { act=an
+droid.intent.action.MAIN cat=[android.intent.category.LEANBACK_LAUNCHER] flg=0x10200000 cmp=com.arczi.osiris/.
+SplashActivity } baseActivity=ComponentInfo{com.arczi.osiris/com.arczi.osiris.MainActivity} topActivity=Compon
+entInfo{com.arczi.osiris/com.arczi.osiris.PlayerActivity} origActivity=null realActivity=ComponentInfo{com.arc
+zi.osiris/com.arczi.osiris.SplashActivity} numActivities=2 lastActiveTime=258587888 supportsMultiWindow=false 
+resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{cc2bc95 Task{
+2773fb5 #743 type=standard A=10121:com.arczi.osiris}}} topActivityType=1 pictureInPictureParams=null shouldDoc
+kBigOverlays=true launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActi
+vityInfo=ActivityInfo{b7e9088 com.arczi.osiris.PlayerActivity} launchCookies=[] positionInParent=Point(0, 0) p
+arentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=
+false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false top
+ActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 
+topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTran
+sition = null, displayChange = null }
+V/WindowManager(  676):     info={id=2632 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK le
+ash=Surface(name=ActivityRecord{64a14ca u0 com.arczi.osiris/.PlayerActivity)/@0xdf9447a sb=Rect(0, 0 - 0, 0) e
+b=Rect(0, 0 - 1920, 1080) d=-1->0 r=-1->0:-1},{null m=TO_BACK f=FILLS_TASK leash=Surface(name=ActivityRecord{7
+fdcd49 u0 com.arczi.osiris/.MainActivity)/@0x9acdc81 sb=Rect(0, 0 - 1920, 1080) eb=Rect(0, 0 - 1920, 1080) d=0
+}]}
+W/NotificationService(  676): Toast already killed. pkg=com.arczi.osiris token=android.os.BinderProxy@2f075fb
+E/BufferQueueProducer(24453): [SurfaceView[com.arczi.osiris/com.arczi.osiris.PlayerActivity]#14(BLAST Consumer
+)14](id:5f8500000014,api:0,p:-1,c:24453) cancelBuffer: BufferQueue has no connected producer
+E/BufferQueueProducer(24453): [SurfaceView[com.arczi.osiris/com.arczi.osiris.PlayerActivity]#14(BLAST Consumer
+)14](id:5f8500000014,api:0,p:-1,c:24453) cancelBuffer: BufferQueue has no connected producer
+W/NotificationService(  676): Toast already killed. pkg=com.arczi.osiris token=android.os.BinderProxy@8d369cf
+W/NotificationService(  676): Toast already killed. pkg=com.arczi.osiris token=android.os.BinderProxy@a37d563
+W/NotificationService(  676): Toast already killed. pkg=com.arczi.osiris token=android.os.BinderProxy@95f5078
+W/InputDispatcher(  676): Waiting because no window has focus but ActivityRecord{7fdcd49 u0 com.arczi.osiris/.
+MainActivity t743} may eventually add a window when it finishes starting up. Will wait for 5000ms
+V/WindowManagerShell( 1016): onTransitionReady android.os.BinderProxy@66e343c: {id=2633 t=CLOSE f=0x0 trk=0 r=
+[0@Point(0, 0)] c=[{null m=CLOSE f=FILLS_TASK leash=Surface(name=ActivityRecord{64a14ca u0 com.arczi.osiris/.P
+layerActivity)/@0x33eb5c5 sb=Rect(0, 0 - 1920, 1080) eb=Rect(0, 0 - 1920, 1080) d=0},{null m=TO_FRONT f=FILLS_
+TASK leash=Surface(name=ActivityRecord{7fdcd49 u0 com.arczi.osiris/.MainActivity)/@0x8739b1a sb=Rect(0, 0 - 19
+20, 1080) eb=Rect(0, 0 - 1920, 1080) d=0}]}
+V/WindowManager(  676):     info={id=2633 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=CLOSE f=FILLS_TASK 
+leash=Surface(name=ActivityRecord{64a14ca u0 com.arczi.osiris/.PlayerActivity)/@0xdf9447a sb=Rect(0, 0 - 1920,
+ 1080) eb=Rect(0, 0 - 1920, 1080) d=0},{null m=TO_FRONT f=FILLS_TASK leash=Surface(name=ActivityRecord{7fdcd49
+ u0 com.arczi.osiris/.MainActivity)/@0x9acdc81 sb=Rect(0, 0 - 1920, 1080) eb=Rect(0, 0 - 1920, 1080) d=0}]}
+V/WindowManagerShell( 1016): Transition doesn't have explicit remote, search filters for match for {id=2633 t=
+CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=CLOSE f=FILLS_TASK leash=Surface(name=ActivityRecord{64a14ca u0
+ com.arczi.osiris/.PlayerActivity)/@0x33eb5c5 sb=Rect(0, 0 - 1920, 1080) eb=Rect(0, 0 - 1920, 1080) d=0},{null
+ m=TO_FRONT f=FILLS_TASK leash=Surface(name=ActivityRecord{7fdcd49 u0 com.arczi.osiris/.MainActivity)/@0x8739b
+1a sb=Rect(0, 0 - 1920, 1080) eb=Rect(0, 0 - 1920, 1080) d=0}]}
+V/WindowManagerShell( 1016): start default transition animation, info = {id=2633 t=CLOSE f=0x0 trk=0 r=[0@Poin
+t(0, 0)] c=[{null m=CLOSE f=FILLS_TASK leash=Surface(name=ActivityRecord{64a14ca u0 com.arczi.osiris/.PlayerAc
+tivity)/@0x33eb5c5 sb=Rect(0, 0 - 1920, 1080) eb=Rect(0, 0 - 1920, 1080) d=0},{null m=TO_FRONT f=FILLS_TASK le
+ash=Surface(name=ActivityRecord{7fdcd49 u0 com.arczi.osiris/.MainActivity)/@0x8739b1a sb=Rect(0, 0 - 1920, 108
+0) eb=Rect(0, 0 - 1920, 1080) d=0}]}
+I/ImeTracker(  676): com.arczi.osiris:6ccaeceb: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIF
+IED_WINDOW
+I/ImeTracker(  676): com.arczi.osiris:6ccaeceb: onCancelled at PHASE_SERVER_SHOULD_HIDE
+I/GoogleInputMethodService( 1422): GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{Editor
+Info{packageName=com.arczi.osiris, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=fal
+se, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initia
+lSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintTex
+t=null, hintLocales=[]}}, false)
+D/CoreBackPreview(  676): Window{f11960f u0 com.arczi.osiris/com.arczi.osiris.PlayerActivity}: Setting back ca
+llback null
+W/InputManager-JNI(  676): Input channel object 'f11960f com.arczi.osiris/com.arczi.osiris.PlayerActivity (cli
+ent)' was disposed without first being removed with the input manager!
+D/CoreBackPreview(  676): Window{80de3c0 u0 com.arczi.osiris/com.arczi.osiris.MainActivity}: Setting back call
+back OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@c10003e, mPriority=0
+, mIsAnimationCallback=false}
+D/CoreBackPreview(  676): Window{80de3c0 u0 com.arczi.osiris/com.arczi.osiris.MainActivity}: Setting back call
+back null
+W/InputManager-JNI(  676): Input channel object '80de3c0 com.arczi.osiris/com.arczi.osiris.MainActivity (clien
+t)' was disposed without first being removed with the input manager!
+I/ImeTracker(  676): com.arczi.osiris:35faf636: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_SAME_WIN
+DOW_FOCUSED_WITHOUT_EDITOR
+I/ImeTracker(  676): com.arczi.osiris:35faf636: onCancelled at PHASE_SERVER_SHOULD_HIDE
+I/GoogleInputMethodService( 1422): GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{Editor
+Info{packageName=com.arczi.osiris, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=fal
+se, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initia
+lSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintTex
+t=null, hintLocales=[]}}, false)
+D/CoreBackPreview(  676): Window{bf31d23 u0 com.arczi.osiris/com.arczi.osiris.MainActivity}: Setting back call
+back OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@4017d9, mPriority=0,
+ mIsAnimationCallback=false}
+D/CoreBackPreview(  676): Window{bf31d23 u0 com.arczi.osiris/com.arczi.osiris.MainActivity}: Setting back call
+back null
+W/InputManager-JNI(  676): Input channel object 'bf31d23 com.arczi.osiris/com.arczi.osiris.MainActivity (clien
+t)' was disposed without first being removed with the input manager!
+I/ImeTracker(  676): com.arczi.osiris:f7bc831c: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_SAME_WIN
+DOW_FOCUSED_WITHOUT_EDITOR
+I/ImeTracker(  676): com.arczi.osiris:f7bc831c: onCancelled at PHASE_SERVER_SHOULD_HIDE
+I/GoogleInputMethodService( 1422): GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{Editor
+Info{packageName=com.arczi.osiris, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=fal
+se, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initia
+lSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintTex
+t=null, hintLocales=[]}}, false)
+I/GoogleInputMethodService( 1422): GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{Editor
+Info{packageName=com.arczi.osiris, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=fal
+se, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initia
+lSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintTex
+t=null, hintLocales=[]}}, false)
+D/CoreBackPreview(  676): Window{ff555b2 u0 com.arczi.osiris/com.arczi.osiris.MainActivity}: Setting back call
+back OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@3ad5080, mPriority=0
+, mIsAnimationCallback=false}
+D/CoreBackPreview(  676): Window{ff555b2 u0 com.arczi.osiris/com.arczi.osiris.MainActivity}: Setting back call
+back null
+W/InputManager-JNI(  676): Input channel object 'ff555b2 com.arczi.osiris/com.arczi.osiris.MainActivity (clien
+t)' was disposed without first being removed with the input manager!
+D/CoreBackPreview(  676): Window{9cfee57 u0 com.arczi.osiris/com.arczi.osiris.MainActivity}: Setting back call
+back OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@f218029, mPriority=0
+, mIsAnimationCallback=false}
+I/ActivityTaskManager(  676): START u0 {cmp=com.arczi.osiris/.PlayerActivity (has extras)} with LAUNCH_MULTIPL
+E from uid 10121 (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+V/WindowManagerShell( 1016): Transition requested: android.os.BinderProxy@6840440 TransitionRequestInfo { type
+ = OPEN, triggerTask = TaskInfo{userId=0 taskId=743 displayId=0 isRunning=true baseIntent=Intent { act=android
+.intent.action.MAIN cat=[android.intent.category.LEANBACK_LAUNCHER] flg=0x10200000 cmp=com.arczi.osiris/.Splas
+hActivity } baseActivity=ComponentInfo{com.arczi.osiris/com.arczi.osiris.MainActivity} topActivity=ComponentIn
+fo{com.arczi.osiris/com.arczi.osiris.PlayerActivity} origActivity=null realActivity=ComponentInfo{com.arczi.os
+iris/com.arczi.osiris.SplashActivity} numActivities=2 lastActiveTime=258666507 supportsMultiWindow=false resiz
+eMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContaine
+rToken$Stub$Proxy@9017f79} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=true launchInto
+PipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{b1054b
+e com.arczi.osiris.PlayerActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=tru
+e isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleFor
+LetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPos
+ition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-
+1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange
+ = null }
+D/CoreBackPreview(  676): Window{9cfee57 u0 com.arczi.osiris/com.arczi.osiris.MainActivity}: Setting back call
+back null
+W/InputManager-JNI(  676): Input channel object '9cfee57 com.arczi.osiris/com.arczi.osiris.MainActivity (clien
+t)' was disposed without first being removed with the input manager!
+I/MediaFocusControl(  676): requestAudioFocus() from uid/pid 10121/24453 AA=USAGE_MEDIA/CONTENT_TYPE_MOVIE cli
+entId=android.media.AudioManager@6e2c0f6androidx.media3.exoplayer.AudioFocusManager$AudioFocusListener@cdecc63
+ callingPack=com.arczi.osiris req=1 flags=0x0 sdk=35
+D/CoreBackPreview(  676): Window{8f49da4 u0 com.arczi.osiris/com.arczi.osiris.PlayerActivity}: Setting back ca
+llback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@cd66c2, mPriority=
+0, mIsAnimationCallback=false}
+I/ActivityTaskManager(  676): Displayed com.arczi.osiris/.PlayerActivity for user 0: +541ms
+V/WindowManager(  676): Sent Transition #2634 createdAt=12-27 16:54:11.460 via request=TransitionRequestInfo {
+ type = OPEN, triggerTask = TaskInfo{userId=0 taskId=743 displayId=0 isRunning=true baseIntent=Intent { act=an
+droid.intent.action.MAIN cat=[android.intent.category.LEANBACK_LAUNCHER] flg=0x10200000 cmp=com.arczi.osiris/.
+SplashActivity } baseActivity=ComponentInfo{com.arczi.osiris/com.arczi.osiris.MainActivity} topActivity=Compon
+entInfo{com.arczi.osiris/com.arczi.osiris.PlayerActivity} origActivity=null realActivity=ComponentInfo{com.arc
+zi.osiris/com.arczi.osiris.SplashActivity} numActivities=2 lastActiveTime=258666507 supportsMultiWindow=false 
+resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{cc2bc95 Task{
+2773fb5 #743 type=standard A=10121:com.arczi.osiris}}} topActivityType=1 pictureInPictureParams=null shouldDoc
+kBigOverlays=true launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActi
+vityInfo=ActivityInfo{c6e4709 com.arczi.osiris.PlayerActivity} launchCookies=[] positionInParent=Point(0, 0) p
+arentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=
+false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false top
+ActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 
+topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTran
+sition = null, displayChange = null }
+V/WindowManager(  676):     info={id=2634 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK le
+ash=Surface(name=ActivityRecord{5799512 u0 com.arczi.osiris/.PlayerActivity)/@0x8d00cd3 sb=Rect(0, 0 - 0, 0) e
+b=Rect(0, 0 - 1920, 1080) d=-1->0 r=-1->0:-1},{null m=TO_BACK f=FILLS_TASK leash=Surface(name=ActivityRecord{7
+fdcd49 u0 com.arczi.osiris/.MainActivity)/@0x9acdc81 sb=Rect(0, 0 - 1920, 1080) eb=Rect(0, 0 - 1920, 1080) d=0
+}]}
+V/WindowManagerShell( 1016): onTransitionReady android.os.BinderProxy@6840440: {id=2634 t=OPEN f=0x0 trk=0 r=[
+0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{5799512 u0 com.arczi.osiris/.Pla
+yerActivity)/@0x8ba291f sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1920, 1080) d=-1->0 r=-1->0:-1},{null m=TO_BACK f=
+FILLS_TASK leash=Surface(name=ActivityRecord{7fdcd49 u0 com.arczi.osiris/.MainActivity)/@0xcc5246c sb=Rect(0, 
+0 - 1920, 1080) eb=Rect(0, 0 - 1920, 1080) d=0}]}
+V/WindowManagerShell( 1016): Transition doesn't have explicit remote, search filters for match for {id=2634 t=
+OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{5799512 u0 c
+om.arczi.osiris/.PlayerActivity)/@0x8ba291f sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1920, 1080) d=-1->0 r=-1->0:-1
+},{null m=TO_BACK f=FILLS_TASK leash=Surface(name=ActivityRecord{7fdcd49 u0 com.arczi.osiris/.MainActivity)/@0
+xcc5246c sb=Rect(0, 0 - 1920, 1080) eb=Rect(0, 0 - 1920, 1080) d=0}]}
+V/WindowManagerShell( 1016): start default transition animation, info = {id=2634 t=OPEN f=0x0 trk=0 r=[0@Point
+(0, 0)] c=[{null m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{5799512 u0 com.arczi.osiris/.PlayerActi
+vity)/@0x8ba291f sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1920, 1080) d=-1->0 r=-1->0:-1},{null m=TO_BACK f=FILLS_T
+ASK leash=Surface(name=ActivityRecord{7fdcd49 u0 com.arczi.osiris/.MainActivity)/@0xcc5246c sb=Rect(0, 0 - 192
+0, 1080) eb=Rect(0, 0 - 1920, 1080) d=0}]}
+I/ImeTracker(  676): com.arczi.osiris:9cb5edd8: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIF
+IED_WINDOW
+I/ImeTracker(  676): com.arczi.osiris:9cb5edd8: onCancelled at PHASE_SERVER_SHOULD_HIDE
+I/GoogleInputMethodService( 1422): GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{Editor
+Info{packageName=com.arczi.osiris, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=fal
+se, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initia
+lSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintTex
+t=null, hintLocales=[]}}, false)
+I/GoogleInputMethodService( 1422): GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{Editor
+Info{packageName=com.arczi.osiris, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=fal
+se, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initia
+lSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintTex
+t=null, hintLocales=[]}}, false)
+I/GoogleInputMethodService( 1422): GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{Editor
+Info{packageName=com.arczi.osiris, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=fal
+se, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initia
+lSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintTex
+t=null, hintLocales=[]}}, false)
+I/GoogleInputMethodService( 1422): GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{Editor
+Info{packageName=com.arczi.osiris, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=fal
+se, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initia
+lSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintTex
+t=null, hintLocales=[]}}, false)
+I/GoogleInputMethodService( 1422): GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{Editor
+Info{packageName=com.arczi.osiris, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=fal
+se, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initia
+lSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintTex
+t=null, hintLocales=[]}}, false)
+I/GoogleInputMethodService( 1422): GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{Editor
+Info{packageName=com.arczi.osiris, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=fal
+se, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initia
+lSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintTex
+t=null, hintLocales=[]}}, false)
+W/NotificationService(  676): Toast already killed. pkg=com.arczi.osiris token=android.os.BinderProxy@bb8e707
+I/GoogleInputMethodService( 1422): GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{Editor
+Info{packageName=com.arczi.osiris, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=fal
+se, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initia
+lSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintTex
+t=null, hintLocales=[]}}, false)
+I/GoogleInputMethodService( 1422): GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{Editor
+Info{packageName=com.arczi.osiris, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=fal
+se, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initia
+lSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintTex
+t=null, hintLocales=[]}}, false)
+I/GoogleInputMethodService( 1422): GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{Editor
+Info{packageName=com.arczi.osiris, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=fal
+se, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initia
+lSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintTex
+t=null, hintLocales=[]}}, false)
+W/InputDispatcher(  676): Waiting because no window has focus but ActivityRecord{7fdcd49 u0 com.arczi.osiris/.
+MainActivity t743} may eventually add a window when it finishes starting up. Will wait for 5000ms
+V/WindowManager(  676):     info={id=2635 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=CLOSE f=FILLS_TASK 
+leash=Surface(name=ActivityRecord{5799512 u0 com.arczi.osiris/.PlayerActivity)/@0x8d00cd3 sb=Rect(0, 0 - 1920,
+ 1080) eb=Rect(0, 0 - 1920, 1080) d=0},{null m=TO_FRONT f=FILLS_TASK leash=Surface(name=ActivityRecord{7fdcd49
+ u0 com.arczi.osiris/.MainActivity)/@0x9acdc81 sb=Rect(0, 0 - 1920, 1080) eb=Rect(0, 0 - 1920, 1080) d=0}]}
+V/WindowManagerShell( 1016): onTransitionReady android.os.BinderProxy@21e3ef6: {id=2635 t=CLOSE f=0x0 trk=0 r=
+[0@Point(0, 0)] c=[{null m=CLOSE f=FILLS_TASK leash=Surface(name=ActivityRecord{5799512 u0 com.arczi.osiris/.P
+layerActivity)/@0x653f2f7 sb=Rect(0, 0 - 1920, 1080) eb=Rect(0, 0 - 1920, 1080) d=0},{null m=TO_FRONT f=FILLS_
+TASK leash=Surface(name=ActivityRecord{7fdcd49 u0 com.arczi.osiris/.MainActivity)/@0x7cfe564 sb=Rect(0, 0 - 19
+20, 1080) eb=Rect(0, 0 - 1920, 1080) d=0}]}
+V/WindowManagerShell( 1016): Transition doesn't have explicit remote, search filters for match for {id=2635 t=
+CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=CLOSE f=FILLS_TASK leash=Surface(name=ActivityRecord{5799512 u0
+ com.arczi.osiris/.PlayerActivity)/@0x653f2f7 sb=Rect(0, 0 - 1920, 1080) eb=Rect(0, 0 - 1920, 1080) d=0},{null
+ m=TO_FRONT f=FILLS_TASK leash=Surface(name=ActivityRecord{7fdcd49 u0 com.arczi.osiris/.MainActivity)/@0x7cfe5
+64 sb=Rect(0, 0 - 1920, 1080) eb=Rect(0, 0 - 1920, 1080) d=0}]}
+V/WindowManagerShell( 1016): start default transition animation, info = {id=2635 t=CLOSE f=0x0 trk=0 r=[0@Poin
+t(0, 0)] c=[{null m=CLOSE f=FILLS_TASK leash=Surface(name=ActivityRecord{5799512 u0 com.arczi.osiris/.PlayerAc
+tivity)/@0x653f2f7 sb=Rect(0, 0 - 1920, 1080) eb=Rect(0, 0 - 1920, 1080) d=0},{null m=TO_FRONT f=FILLS_TASK le
+ash=Surface(name=ActivityRecord{7fdcd49 u0 com.arczi.osiris/.MainActivity)/@0x7cfe564 sb=Rect(0, 0 - 1920, 108
+0) eb=Rect(0, 0 - 1920, 1080) d=0}]}
+I/ImeTracker(  676): com.arczi.osiris:d89e7882: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIF
+IED_WINDOW
+I/ImeTracker(  676): com.arczi.osiris:d89e7882: onCancelled at PHASE_SERVER_SHOULD_HIDE
+I/GoogleInputMethodService( 1422): GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{Editor
+Info{packageName=com.arczi.osiris, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=fal
+se, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initia
+lSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintTex
+t=null, hintLocales=[]}}, false)
+V/WindowManagerShell( 1016): Transition requested: android.os.BinderProxy@846f1da TransitionRequestInfo { type
+ = CLOSE, triggerTask = TaskInfo{userId=0 taskId=743 displayId=0 isRunning=false baseIntent=Intent { act=andro
+id.intent.action.MAIN cat=[android.intent.category.LEANBACK_LAUNCHER] flg=0x10200000 cmp=com.arczi.osiris/.Spl
+ashActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{com.arczi.osiris
+/com.arczi.osiris.SplashActivity} numActivities=0 lastActiveTime=258689573 supportsMultiWindow=false resizeMod
+e=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerTok
+en$Stub$Proxy@c81960b} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPip
+HostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=null launchCookies=[] 
+positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=
+false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= fa
+lse isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1
+ topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatCo
+ntrolState=hidden}, remoteTransition = null, displayChange = null }
+V/WindowManager(  676): Sent Transition #2636 createdAt=12-27 16:54:34.816 via request=TransitionRequestInfo {
+ type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=743 displayId=0 isRunning=false baseIntent=Intent { act=
+android.intent.action.MAIN cat=[android.intent.category.LEANBACK_LAUNCHER] flg=0x10200000 cmp=com.arczi.osiris
+/.SplashActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{com.arczi.o
+siris/com.arczi.osiris.SplashActivity} numActivities=0 lastActiveTime=258689573 supportsMultiWindow=false resi
+zeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{cc2bc95 Task{2773
+fb5 #743 type=standard A=10121:com.arczi.osiris}}} topActivityType=1 pictureInPictureParams=null shouldDockBig
+Overlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivit
+yInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisib
+leRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= fals
+e topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLet
+terboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAr
+eaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+V/WindowManager(  676):     info={id=2636 t=CLOSE f=0x0 trk=1 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{2fefd6c Ta
+sk{f0665aa #1 type=home}}} m=TO_FRONT f=NONE leash=Surface(name=Task=1)/@0xaf7b12e sb=Rect(0, 0 - 1920, 1080) 
+eb=Rect(0, 0 - 1920, 1080) d=0},{WCT{RemoteToken{cc2bc95 Task{2773fb5 #743 type=standard A=10121:com.arczi.osi
+ris}}} m=CLOSE f=NONE leash=Surface(name=Task=743)/@0x952c99e sb=Rect(0, 0 - 1920, 1080) eb=Rect(0, 0 - 1920, 
+1080) d=0}]}
+D/CoreBackPreview(  676): Window{8f49da4 u0 com.arczi.osiris/com.arczi.osiris.PlayerActivity}: Setting back ca
+llback null
+W/InputManager-JNI(  676): Input channel object '8f49da4 com.arczi.osiris/com.arczi.osiris.PlayerActivity (cli
+ent)' was disposed without first being removed with the input manager!
+D/CoreBackPreview(  676): Window{4ccf505 u0 com.arczi.osiris/com.arczi.osiris.MainActivity}: Setting back call
+back null
+W/InputManager-JNI(  676): Input channel object '4ccf505 com.arczi.osiris/com.arczi.osiris.MainActivity (clien
+t)' was disposed without first being removed with the input manager!
+D/ActivityManager(  676): freezing 24453 com.arczi.osiris
+
+

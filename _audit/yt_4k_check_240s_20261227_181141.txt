@@ -1,0 +1,159 @@
+﻿YT_4K_CHECK 20261227_181141
+HOLD_SECONDS=240
+=== TOP_ACTIVITY ===
+    topResumedActivity=ActivityRecord{4ec6b99 u0 com.google.android.youtube.tv/com.google.android.apps.youtube.tv.activity.MainActivity t624}
+=== DISPLAY_MODE ===
+ mUserPreferredMode={id=-1, width=1920, height=1080, fps=50.0, alternativeRefreshRates=[], supportedHdrTypes=[]}
+  DisplayDeviceInfo{"Wbudowany ekran": uniqueId="local:4625716335649126413", 1920 x 1080, modeId 6523, renderFrameRate 50.0, defaultModeId 6523, supportedModes [{id=6513, width=1920, height=1080, fps=59.94006, alternativeRefreshRates=[], supportedHdrTypes=[2]}, {id=6514, width=1920, height=1080, fps=60.000004, alternativeRefreshRates=[], supportedHdrTypes=[2]}, {id=6515, width=3840, height=2160, fps=59.94006, alternativeRefreshRates=[], supportedHdrTypes=[2]}, {id=6516, width=3840, height=2160, fps=60.000004, alternativeRefreshRates=[], supportedHdrTypes=[2]}, {id=6517, width=3840, height=2160, fps=50.0, alternativeRefreshRates=[], supportedHdrTypes=[2]}, {id=6518, width=3840, height=2160, fps=29.97003, alternativeRefreshRates=[], supportedHdrTypes=[2]}, {id=6519, width=3840, height=2160, fps=30.000002, alternativeRefreshRates=[], supportedHdrTypes=[2]}, {id=6520, width=3840, height=2160, fps=25.0, alternativeRefreshRates=[], supportedHdrTypes=[2]}, {id=6521, width=3840, height=2160, fps=23.976025, alternativeRefreshRates=[], supportedHdrTypes=[2]}, {id=6522, width=3840, height=2160, fps=24.000002, alternativeRefreshRates=[], supportedHdrTypes=[2]}, {id=6523, width=1920, height=1080, fps=50.0, alternativeRefreshRates=[], supportedHdrTypes=[2]}, {id=6524, width=1280, height=720, fps=59.94006, alternativeRefreshRates=[], supportedHdrTypes=[2]}, {id=6525, width=1280, height=720, fps=60.000004, alternativeRefreshRates=[], supportedHdrTypes=[2]}, {id=6526, width=1280, height=720, fps=50.0, alternativeRefreshRates=[], supportedHdrTypes=[2]}], colorMode 0, supportedColorModes [0], hdrCapabilities HdrCapabilities{mSupportedHdrTypes=[2], mMaxLuminance=102.0, mMaxAverageLuminance=89.0, mMinLuminance=40.0}, isForceSdr false, allmSupported false, gameContentTypeSupported false, density 320, 81.28 x 80.682 dpi, appVsyncOff 2000000, presDeadline 17000000, touch INTERNAL, rotation 0, type INTERNAL, address {port=13, model=0x4031d87fca1678}, deviceProductInfo DeviceProductInfo{name=VG27WQ, manufacturerPnpId=AUS, productId=10027, modelYear=null, manufactureDate=ManufactureDate{week=50, year=2020}, connectionToSinkType=2}, state ON, committedState ON, frameRateOverride , brightnessMinimum 0.0, brightnessMaximum 1.0, brightnessDefault 0.39763778, hdrSdrRatio NaN, FLAG_ALLOWED_TO_BE_DEFAULT_DISPLAY, FLAG_ROTATES_WITH_CONTENT, FLAG_SECURE, FLAG_SUPPORTS_PROTECTED_BUFFERS, FLAG_TRUSTED, installOrientation 0, displayShape DisplayShape{ spec=729782573 displayWidth=1920 displayHeight=1080 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}}
+    mActiveModeId=6523
+    mUserPreferredModeId=6523
+    mStaticDisplayInfo=StaticDisplayInfo{isInternal=true, density=2.0, secure=true, deviceProductInfo=DeviceProductInfo{name=VG27WQ, manufacturerPnpId=AUS, productId=10027, modelYear=null, manufactureDate=ManufactureDate{week=50, year=2020}, connectionToSinkType=2}, installOrientation=0}
+    mActiveSfDisplayMode=DisplayMode{id=6522, width=1920, height=1080, xDpi=81.28, yDpi=80.682, refreshRate=50.0, appVsyncOffsetNanos=2000000, presentationDeadlineNanos=17000000, supportedHdrTypes=[2], group=12}
+    mActiveRenderFrameRate=50.0
+    mBaseDisplayInfo=DisplayInfo{"Wbudowany ekran", displayId 0, displayGroupId 0, FLAG_SECURE, FLAG_SUPPORTS_PROTECTED_BUFFERS, FLAG_TRUSTED, real 1920 x 1080, largest app 1920 x 1080, smallest app 1920 x 1080, appVsyncOff 2000000, presDeadline 17000000, mode 652350.0, defaultMode 6523, modes [{id=6513, width=1920, height=1080, fps=59.94006, alternativeRefreshRates=[], supportedHdrTypes=[2]}, {id=6514, width=1920, height=1080, fps=60.000004, alternativeRefreshRates=[], supportedHdrTypes=[2]}, {id=6515, width=3840, height=2160, fps=59.94006, alternativeRefreshRates=[], supportedHdrTypes=[2]}, {id=6516, width=3840, height=2160, fps=60.000004, alternativeRefreshRates=[], supportedHdrTypes=[2]}, {id=6517, width=3840, height=2160, fps=50.0, alternativeRefreshRates=[], supportedHdrTypes=[2]}, {id=6518, width=3840, height=2160, fps=29.97003, alternativeRefreshRates=[], supportedHdrTypes=[2]}, {id=6519, width=3840, height=2160, fps=30.000002, alternativeRefreshRates=[], supportedHdrTypes=[2]}, {id=6520, width=3840, height=2160, fps=25.0, alternativeRefreshRates=[], supportedHdrTypes=[2]}, {id=6521, width=3840, height=2160, fps=23.976025, alternativeRefreshRates=[], supportedHdrTypes=[2]}, {id=6522, width=3840, height=2160, fps=24.000002, alternativeRefreshRates=[], supportedHdrTypes=[2]}, {id=6523, width=1920, height=1080, fps=50.0, alternativeRefreshRates=[], supportedHdrTypes=[2]}, {id=6524, width=1280, height=720, fps=59.94006, alternativeRefreshRates=[], supportedHdrTypes=[2]}, {id=6525, width=1280, height=720, fps=60.000004, alternativeRefreshRates=[], supportedHdrTypes=[2]}, {id=6526, width=1280, height=720, fps=50.0, alternativeRefreshRates=[], supportedHdrTypes=[2]}], hdrCapabilities HdrCapabilities{mSupportedHdrTypes=[2], mMaxLuminance=102.0, mMaxAverageLuminance=89.0, mMinLuminance=40.0}, isForceSdr false, userDisabledHdrTypes [], minimalPostProcessingSupported false, rotation 0, state ON, committedState ON, type INTERNAL, uniqueId "local:4625716335649126413", app 1920 x 1080, density 320 (81.28 x 80.682) dpi, layerStack 0, colorMode 0, supportedColorModes [0], address {port=13, model=0x4031d87fca1678}, deviceProductInfo DeviceProductInfo{name=VG27WQ, manufacturerPnpId=AUS, productId=10027, modelYear=null, manufactureDate=ManufactureDate{week=50, year=2020}, connectionToSinkType=2}, removeMode 0, refreshRateOverride 0.0, brightnessMinimum 0.0, brightnessMaximum 1.0, brightnessDefault 0.39763778, installOrientation ROTATION_0, layoutLimitedRefreshRate null, hdrSdrRatio not_available, thermalRefreshRateThrottling {}, thermalBrightnessThrottlingDataId default}
+    mOverrideDisplayInfo=DisplayInfo{"Wbudowany ekran", displayId 0, displayGroupId 0, FLAG_SECURE, FLAG_SUPPORTS_PROTECTED_BUFFERS, FLAG_TRUSTED, real 1920 x 1080, largest app 1920 x 1920, smallest app 1080 x 1080, appVsyncOff 2000000, presDeadline 17000000, mode 651250.0, defaultMode 6512, modes [{id=6512, width=1920, height=1080, fps=50.0, alternativeRefreshRates=[], supportedHdrTypes=[]}], hdrCapabilities HdrCapabilities{mSupportedHdrTypes=[], mMaxLuminance=500.0, mMaxAverageLuminance=500.0, mMinLuminance=0.0}, isForceSdr false, userDisabledHdrTypes [], minimalPostProcessingSupported false, rotation 0, state ON, committedState ON, type INTERNAL, uniqueId "local:4625716335649126413", app 1920 x 1080, density 320 (81.28 x 80.682) dpi, layerStack 0, colorMode 0, supportedColorModes [0], address {port=13, model=0x4031d87fca1678}, deviceProductInfo DeviceProductInfo{name=Linux FHD, manufacturerPnpId=LNX, productId=0, modelYear=null, manufactureDate=ManufactureDate{week=5, year=2012}, connectionToSinkType=0}, removeMode 0, refreshRateOverride 50.0, brightnessMinimum 0.0, brightnessMaximum 1.0, brightnessDefault 0.39763778, installOrientation ROTATION_0, layoutLimitedRefreshRate null, hdrSdrRatio not_available, thermalRefreshRateThrottling {}, thermalBrightnessThrottlingDataId default}
+=== GFXINFO_YT_NO_RESET ===
+Total frames rendered: 0
+Janky frames: 0 (0.00%)
+Janky frames (legacy): 0 (0.00%)
+50th percentile: 4950ms
+90th percentile: 4950ms
+95th percentile: 4950ms
+99th percentile: 4950ms
+Number Missed Vsync: 0
+50th gpu percentile: 4950ms
+90th gpu percentile: 4950ms
+95th gpu percentile: 4950ms
+99th gpu percentile: 4950ms
+=== RESOURCE_MANAGER ===
+ResourceManagerService: 0xf5640290
+  Policies:
+    SupportsMultipleSecureCodecs: 1
+    SupportsSecureWithNonSecureCodec: 1
+  Processes:
+    Pid: 319
+    Priority: <unknown>
+    Pid: 363
+    Priority: <unknown>
+    Pid: 462
+    Priority: <unknown>
+    Pid: 676
+    Priority: -800
+    Pid: 677
+    Priority: <unknown>
+    Pid: 777
+    Priority: <unknown>
+    Pid: 806
+    Priority: <unknown>
+    Pid: 815
+    Priority: <unknown>
+    Pid: 985
+    Priority: <unknown>
+    Pid: 1056
+    Priority: <unknown>
+    Pid: 1280
+    Priority: 100
+    Pid: 1293
+    Priority: <unknown>
+    Pid: 1313
+    Priority: <unknown>
+    Pid: 1421
+    Priority: <unknown>
+    Pid: 1609
+    Priority: <unknown>
+    Pid: 1611
+    Priority: <unknown>
+    Pid: 1646
+    Priority: <unknown>
+    Pid: 1693
+    Priority: <unknown>
+    Pid: 1767
+    Priority: <unknown>
+    Pid: 1805
+    Priority: <unknown>
+    Pid: 1975
+    Priority: 905
+      Client:
+        Id: 16
+        Name: <unknown client>
+=== LOGCAT_MEDIA_YT ===
+12-27 18:15:08.104   541   541 E CompositionEngine: [SurfaceView[com.google.android.youtube.tv/com.google.android.apps.youtube.tv.activity.MainActivity](BLAST)#27853] Invalid device requested composition type change: Client (1) --> Device (2)
+12-27 18:15:08.110   407   526 E MesonHwc:  open file [/sys/class/amhdmitx/amhdmitx0/aud_mute] error:No such file or directory
+12-27 18:15:08.124   541   541 E CompositionEngine: [SurfaceView[com.google.android.youtube.tv/com.google.android.apps.youtube.tv.activity.MainActivity](BLAST)#27853] Invalid device requested composition type change: Client (1) --> Device (2)
+12-27 18:15:08.215   541   541 I SurfaceFlinger: Reconnecting display 4625716335649126413 (HAL ID 0)
+12-27 18:15:08.224   541   541 E HWC2    : destroyLayer(0, 439) failed: BadLayer (3)
+12-27 18:15:08.224   541   541 E HWC2    : destroyLayer(0, 182) failed: BadLayer (3)
+12-27 18:15:08.259   393   493 I audio_hw_hal_streamMgr: [aml_get_is_exist_active_stream:249]  ptmp:0xed5c5710  pStream:0xeaac2950, amlStream:0xeaac2950, streamCount:8 nodeIndex:2, retValue:1
+12-27 18:15:08.294   541   541 D SurfaceFlinger: Setting power mode 2 on display 4625716335649126413
+12-27 18:15:08.294   541   541 D SurfaceFlinger: Finished setting power mode 2 on display 4625716335649126413
+12-27 18:15:08.328   676   825 D LocalDisplayAdapter: The active mode was changed from SurfaceFlinger or the display device to {id=6523, width=1920, height=1080, fps=50.0, alternativeRefreshRates=[], supportedHdrTypes=[2]}
+12-27 18:15:08.512   676   979 E HDMI    : [1]:Failed to send <Give Device Vendor Id> 40:8C with errorCode=1
+12-27 18:15:08.528 32365 32365 I hdcp_tx22: <INFO>:[vendor/amlogic/esm_tx/android/host_lib/esm_host_lib_init.c/47] 
+12-27 18:15:08.528 32365 32365 I hdcp_tx22: <INFO>:[vendor/amlogic/esm_tx/android/host_lib/esm_host_lib_init.c/48] 
+12-27 18:15:08.554   393   393 I audio_hw_hal_streamMgr: [aml_get_is_exist_active_stream:249]  ptmp:0xed5c5710  pStream:0xeaac2950, amlStream:0xeaac2950, streamCount:4 nodeIndex:2, retValue:1
+12-27 18:15:08.633   676   979 E HDMI    : [1]:Failed to send <Set Osd Name> 40:47:53:61:6C:6F:6E:3F:20:74:65:6C:65:77:69:7A with errorCode=1
+12-27 18:15:08.658   393   931 I audio_hw_hal_primary: [audiohal_get_latency:1059] io 69: out:0xeaac2950 frames:1024 rate:48000 whole_latency:21 alsa_latency:21
+12-27 18:15:08.735 32365 32365 I hdcp_tx22: <INFO>:[vendor/amlogic/esm_tx/android/host_lib/esm_host_lib_init.c/121] 
+12-27 18:15:08.735 32365 32365 I hdcp_tx22: <INFO>:[vendor/amlogic/esm_tx/android/host_lib/esm_host_lib_init.c/129] 
+12-27 18:15:08.735 32365 32365 I hdcp_tx22: <INFO>:[vendor/amlogic/esm_tx/android/host_lib/esm_host_lib_init.c/147] 
+12-27 18:15:08.735 32365 32365 I hdcp_tx22: <INFO>:[vendor/amlogic/esm_tx/android/host_lib/esm_host_lib_init.c/155] 
+12-27 18:15:08.735 32365 32365 I hdcp_tx22: <INFO>:[vendor/amlogic/esm_tx/android/host_lib/esm_host_lib_init.c/163] 
+12-27 18:15:08.736 32365 32365 I hdcp_tx22: <INFO>:[vendor/amlogic/esm_tx/android/host_lib/esm_host_lib_init.c/271] 
+12-27 18:15:08.736 32365 32365 I hdcp_tx22: <INFO>:[vendor/amlogic/esm_tx/android/host_lib/esm_host_lib_init.c/279] 
+12-27 18:15:08.736 32365 32365 I hdcp_tx22: <INFO>:[vendor/amlogic/esm_tx/android/host_lib/esm_host_lib_init.c/280] 
+12-27 18:15:08.736 32365 32365 I hdcp_tx22: <INFO>:[vendor/amlogic/esm_tx/android/host_lib/esm_host_lib_init.c/281] 
+12-27 18:15:08.736 32365 32365 I hdcp_tx22: <INFO>:[vendor/amlogic/esm_tx/android/host_lib/esm_host_lib_init.c/283] 
+12-27 18:15:08.736 32365 32365 I hdcp_tx22: <INFO>:[vendor/amlogic/esm_tx/android/host_lib/esm_host_lib_init.c/322] 
+12-27 18:15:08.736 32365 32365 I hdcp_tx22: <INFO>:[vendor/amlogic/esm_tx/android/host_lib/esm_host_lib_init.c/323] 
+12-27 18:15:08.736 32365 32365 I hdcp_tx22: <INFO>:[vendor/amlogic/esm_tx/android/host_lib/esm_host_lib_init.c/324] 
+12-27 18:15:08.736 32365 32365 I hdcp_tx22: <INFO>:[vendor/amlogic/esm_tx/android/host_lib/esm_host_lib_init.c/325] 
+12-27 18:15:08.736 32365 32365 I hdcp_tx22: <INFO>:[vendor/amlogic/esm_tx/android/host_lib/esm_host_lib_init.c/326] 
+12-27 18:15:08.736 32365 32365 I hdcp_tx22: <INFO>:[vendor/amlogic/esm_tx/android/host_lib/esm_host_lib_init.c/327] 
+12-27 18:15:08.736 32365 32365 I hdcp_tx22: <INFO>:[vendor/amlogic/esm_tx/android/host_lib/esm_host_lib_init.c/328] 
+12-27 18:15:08.736 32365 32365 I hdcp_tx22: <INFO>:[vendor/amlogic/esm_tx/android/host_lib/esm_host_lib_init.c/329] 
+12-27 18:15:08.736 32365 32365 I hdcp_tx22: <INFO>:[vendor/amlogic/esm_tx/android/host_lib/esm_host_lib_init.c/330] 
+12-27 18:15:08.736 32365 32365 I hdcp_tx22: <INFO>:[vendor/amlogic/esm_tx/android/host_lib/esm_host_lib_init.c/331] 
+12-27 18:15:08.736 32365 32365 I hdcp_tx22: <INFO>:[vendor/amlogic/esm_tx/android/host_lib/esm_host_lib_init.c/332] 
+12-27 18:15:08.736 32365 32365 I hdcp_tx22: <INFO>:[vendor/amlogic/esm_tx/android/host_lib/esm_host_lib_init.c/333] 
+12-27 18:15:08.736 32365 32365 I hdcp_tx22: <INFO>:[vendor/amlogic/esm_tx/android/host_lib/esm_host_lib_init.c/334] 
+12-27 18:15:08.736 32365 32365 I hdcp_tx22: <INFO>:[vendor/amlogic/esm_tx/android/host_lib/esm_host_lib_init.c/335] 
+12-27 18:15:08.736 32365 32365 I hdcp_tx22: <INFO>:[vendor/amlogic/esm_tx/android/host_lib/esm_host_lib_init.c/336] 
+12-27 18:15:08.736 32365 32365 I hdcp_tx22: <INFO>:[vendor/amlogic/esm_tx/android/host_lib/esm_host_lib_init.c/337] 
+12-27 18:15:08.736 32365 32365 I hdcp_tx22: <INFO>:[vendor/amlogic/esm_tx/android/host_lib/esm_host_lib_init.c/338] 
+12-27 18:15:08.736 32365 32365 I hdcp_tx22: <INFO>:[vendor/amlogic/esm_tx/android/host_lib/esm_host_lib_init.c/340] 
+12-27 18:15:08.736 32365 32365 I hdcp_tx22: <INFO>:[vendor/amlogic/esm_tx/android/host_lib/esm_host_lib_init.c/341] 
+12-27 18:15:08.736 32365 32365 I hdcp_tx22: <INFO>:[vendor/amlogic/esm_tx/android/host_lib/esm_host_lib_init.c/342] 
+12-27 18:15:08.736 32365 32365 I hdcp_tx22: <INFO>:[vendor/amlogic/esm_tx/android/host_lib/esm_host_lib_init.c/343] 
+12-27 18:15:08.736 32365 32365 I hdcp_tx22: <INFO>:[vendor/amlogic/esm_tx/android/host_lib/esm_host_lib_init.c/344] 
+12-27 18:15:08.736 32365 32365 I hdcp_tx22: <INFO>:[vendor/amlogic/esm_tx/android/host_lib/esm_host_lib_init.c/345] 
+12-27 18:15:08.736 32365 32365 I hdcp_tx22: <INFO>:[vendor/amlogic/esm_tx/android/host_lib/esm_host_lib_init.c/346] 
+12-27 18:15:08.736 32365 32365 I hdcp_tx22: <INFO>:[vendor/amlogic/esm_tx/android/host_lib/esm_host_lib_init.c/347] 
+12-27 18:15:08.736 32365 32365 I hdcp_tx22: <INFO>:[vendor/amlogic/esm_tx/android/host_lib/esm_host_lib_init.c/348] 
+12-27 18:15:08.771  1280  1280 W MediaManagerImp: type=1400 audit(0.0:60004): avc:  denied  { read } for  name="u:object_r:vendor_netflix_prop:s0" dev="tmpfs" ino=383 scontext=u:r:mediashell_app:s0:c61,c256,c512,c768 tcontext=u:object_r:vendor_netflix_prop:s0 tclass=file permissive=0 app=com.google.android.apps.mediashell
+12-27 18:15:08.746   676   979 E HDMI    : [1]:Failed to send <Give System Audio Mode Status> 45:7D with errorCode=1
+12-27 18:15:08.813   393   931 I audio_hw_hal_primary: [audiohal_get_latency:1059] io 69: out:0xeaac2950 frames:1280 rate:48000 whole_latency:26 alsa_latency:26
+12-27 18:15:08.843  1280  1280 W MediaManagerImp: type=1400 audit(0.0:60005): avc:  denied  { read } for  name="u:object_r:vendor_netflix_prop:s0" dev="tmpfs" ino=383 scontext=u:r:mediashell_app:s0:c61,c256,c512,c768 tcontext=u:object_r:vendor_netflix_prop:s0 tclass=file permissive=0 app=com.google.android.apps.mediashell
+12-27 18:15:08.871   676   979 E HDMI    : [1]:Failed to send <Give Device Power Status> 40:8F with errorCode=1
+12-27 18:15:09.547 27603 27603 W AudioMediaPlayerWrapper: onMetadataChanged(): com.google.android.youtube.tv tried to update with no new data
+12-27 18:15:09.562 27603 27603 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): com.google.android.youtube.tv : PlaybackState {state=PLAYING(3), position=139141, buffered position=0, speed=1.0, updated=263524383, actions=382, custom actions=[], active item id=-1, error=null}
+12-27 18:15:09.580 27603 27603 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for com.google.android.youtube.tv
+12-27 18:15:09.581 27603 27603 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=PLAYING(3), position=139378, buffered position=0, speed=1.0, updated=263524620, actions=382, custom actions=[], active item id=-1, error=null}
+12-27 18:15:10.591 32365 32365 E hdcp_tx22: <ERROR>:[vendor/amlogic/esm_tx/android/host_lib/esm_host_lib_auth.c/219] 
+12-27 18:15:10.695  1280  1280 W MediaManagerImp: type=1400 audit(0.0:60006): avc:  denied  { read } for  name="u:object_r:vendor_netflix_prop:s0" dev="tmpfs" ino=383 scontext=u:r:mediashell_app:s0:c61,c256,c512,c768 tcontext=u:object_r:vendor_netflix_prop:s0 tclass=file permissive=0 app=com.google.android.apps.mediashell
+12-27 18:15:11.013 31718 31976 D BufferPoolAccessor2.0: bufferpool2 0xef3cfc28 : 9(75497472 size) total buffers - 9(75497472 size) used buffers - 8447/8456 (recycle/alloc) - 9/8455 (fetch/transfer)
+12-27 18:15:11.133   393   931 I audio_hw_hal_stream: aml_stream_out_info_print: out:0xeaac2950, stream_type:pcm, sync_mode:non tunnel, input_size:5860830720 bytes
+12-27 18:15:16.153   393   931 I audio_hw_hal_stream: aml_stream_out_info_print: out:0xeaac2950, stream_type:pcm, sync_mode:non tunnel, input_size:5861794560 bytes
+12-27 18:15:16.181 31718 31976 D BufferPoolAccessor2.0: bufferpool2 0xef3cfc28 : 9(75497472 size) total buffers - 9(75497472 size) used buffers - 8759/8768 (recycle/alloc) - 9/8767 (fetch/transfer)
+12-27 18:15:21.173   393   931 I audio_hw_hal_stream: aml_stream_out_info_print: out:0xeaac2950, stream_type:pcm, sync_mode:non tunnel, input_size:5862758400 bytes
+12-27 18:15:21.361 31718 31976 D BufferPoolAccessor2.0: bufferpool2 0xef3cfc28 : 9(75497472 size) total buffers - 9(75497472 size) used buffers - 9067/9076 (recycle/alloc) - 9/9075 (fetch/transfer)
+12-27 18:15:26.173   393   931 I audio_hw_hal_stream: aml_stream_out_info_print: out:0xeaac2950, stream_type:pcm, sync_mode:non tunnel, input_size:5863718400 bytes
+12-27 18:15:26.684 31718 32184 D BufferPoolAccessor2.0: bufferpool2 0xef3cfc28 : 9(75497472 size) total buffers - 8(67108864 size) used buffers - 9385/9394 (recycle/alloc) - 9/9393 (fetch/transfer)
+12-27 18:15:31.193   393   931 I audio_hw_hal_stream: aml_stream_out_info_print: out:0xeaac2950, stream_type:pcm, sync_mode:non tunnel, input_size:5864682240 bytes
+12-27 18:15:31.849 31718 31976 D BufferPoolAccessor2.0: bufferpool2 0xef3cfc28 : 9(75497472 size) total buffers - 9(75497472 size) used buffers - 9695/9704 (recycle/alloc) - 9/9703 (fetch/transfer)
+12-27 18:15:36.213   393   931 I audio_hw_hal_stream: aml_stream_out_info_print: out:0xeaac2950, stream_type:pcm, sync_mode:non tunnel, input_size:5865646080 bytes
+12-27 18:15:37.065 31718 31976 D BufferPoolAccessor2.0: bufferpool2 0xef3cfc28 : 9(75497472 size) total buffers - 9(75497472 size) used buffers - 10007/10016 (recycle/alloc) - 9/10015 (fetch/transfer)
+12-27 18:15:41.213   393   931 I audio_hw_hal_stream: aml_stream_out_info_print: out:0xeaac2950, stream_type:pcm, sync_mode:non tunnel, input_size:5866606080 bytes
+12-27 18:15:42.263 31718 31976 D BufferPoolAccessor2.0: bufferpool2 0xef3cfc28 : 9(75497472 size) total buffers - 9(75497472 size) used buffers - 10319/10328 (recycle/alloc) - 9/10327 (fetch/transfer)
+12-27 18:15:46.234   393   931 I audio_hw_hal_stream: aml_stream_out_info_print: out:0xeaac2950, stream_type:pcm, sync_mode:non tunnel, input_size:5867569920 bytes
+12-27 18:15:46.602   676   871 D ActivityManager: sync unfroze 32234 com.google.android.youtube.tv.recommendations for 19
+12-27 18:15:47.522 31718 31976 D BufferPoolAccessor2.0: bufferpool2 0xef3cfc28 : 9(75497472 size) total buffers - 9(75497472 size) used buffers - 10635/10644 (recycle/alloc) - 9/10643 (fetch/transfer)

@@ -1,0 +1,38 @@
+﻿SWITCH_TEST_OSIRIS_FIRST 20261227_173831
+HOLD_SECONDS=120
+WINDOW_SEC=12
+=== GFXINFO com.arczi.osiris ===
+Total frames rendered: 79
+Janky frames: 13 (16.46%)
+Janky frames (legacy): 10 (12.66%)
+50th percentile: 10ms
+90th percentile: 26ms
+95th percentile: 31ms
+99th percentile: 69ms
+Number Missed Vsync: 1
+50th gpu percentile: 2ms
+90th gpu percentile: 7ms
+95th gpu percentile: 9ms
+99th gpu percentile: 9ms
+=== GFXINFO ar.tvplayer.tv ===
+Total frames rendered: 32
+Janky frames: 10 (31.25%)
+Janky frames (legacy): 23 (71.88%)
+50th percentile: 44ms
+90th percentile: 89ms
+95th percentile: 105ms
+99th percentile: 650ms
+Number Missed Vsync: 2
+50th gpu percentile: 25ms
+90th gpu percentile: 4950ms
+95th gpu percentile: 4950ms
+99th gpu percentile: 4950ms
+=== FULL_BENCH ===
+RAPORT: F:\Gry\Osiris\_audit\full_bench_tivimate_vs_osiris_20261227_174113.txt
+
+App      Pkg              PID   PSS_MB RSS_MB GL_MB Threads
+---      ---              ---   ------ ------ ----- -------
+OSIRIS   com.arczi.osiris 28064 119,0  132,8  10,5  44     
+TIVIMATE ar.tvplayer.tv   21998 178,1  219,1  9,5   98     
+
+

@@ -1,0 +1,23 @@
+﻿BRACE_ERR: PlayerActivity.kt end=-1 min=-1
+TODO: MainActivity.kt:1523: val btnRefresh = makeActionBtn("↻ " + when ((resources.configuration.locales.get(0)?.language ?: java.util.Locale.getDefault().language).lowercase()) { "de" -> "Alles aktualisieren"; "fr" -> "Tout actualiser"; "es" -> "Actualizar todo"; "ar" -> "تحديث الكل"; "ja" -> "すべて更新"; "en" -> "Refresh all"; else -> "Refresh all" }, 0) {
+TODO: MainActivity.kt:1759: "es" -> "Actualizar todo (TV, EPG, Películas, Series)"
+TODO: SettingsActivity.kt:798: is Float -> { entry.put("t", "f"); entry.put("v", v.toDouble()) }
+TODO: DevicePerformanceManager.kt:89: val totalRamGb = (memInfo.totalMem.toDouble() / (1024.0 * 1024.0 * 1024.0)).toFloat()
+TODO: BackupManager.kt:45: is Float -> { entry.put("t", "f"); entry.put("v", v.toDouble()) }
+TODO: CatalogActivity.kt:826: val num = cleaned.toDoubleOrNull() ?: return "N/A"
+TODO: OsirisLang.kt:189: "loading" to "Cargando...", "all" to "Todos"
+AUDIO: PlayerActivity.kt:2771: private enum class AudioOutputMode(val prefValue: String, val labelPl: String) {
+AUDIO: PlayerActivity.kt:2777: private fun osirisGetAudioOutputMode(): AudioOutputMode {
+AUDIO: PlayerActivity.kt:2778: val prefs = getSharedPreferences("osiris_audio_prefs", Context.MODE_PRIVATE)
+AUDIO: PlayerActivity.kt:2779: val raw = prefs.getString("audio_output_mode", "auto")
+AUDIO: PlayerActivity.kt:2780: return when (raw) { "passthrough" -> AudioOutputMode.PASSTHROUGH; "pcm" -> AudioOutputMode.PCM; else -> AudioOutputMode.AUTO }
+AUDIO: PlayerActivity.kt:2783: private fun osirisSetAudioOutputMode(mode: AudioOutputMode) {
+AUDIO: PlayerActivity.kt:2784: getSharedPreferences("osiris_audio_prefs", Context.MODE_PRIVATE)
+AUDIO: PlayerActivity.kt:2786: .putString("audio_output_mode", when (mode) { AudioOutputMode.PASSTHROUGH -> "passthrough"; AudioOutputMode.PCM -> "pcm"; AudioOutputMode.AUTO -> "auto" })
+AUDIO: PlayerActivity.kt:2790: private fun osirisAudioMaxChannels(): Int = when (osirisGetAudioOutputMode()) {
+AUDIO: PlayerActivity.kt:2791: AudioOutputMode.PCM -> 2
+AUDIO: PlayerActivity.kt:2792: AudioOutputMode.AUTO -> 8
+AUDIO: PlayerActivity.kt:2793: AudioOutputMode.PASSTHROUGH -> 10
+AUDIO: PlayerActivity.kt:2797: val offloadMode = when (osirisGetAudioOutputMode()) {
+AUDIO: PlayerActivity.kt:2798: AudioOutputMode.PCM ->
+AUDIO: PlayerActivity.kt:2800: AudioOutputMode.AUTO, AudioOutputMode.PASSTHROUGH ->

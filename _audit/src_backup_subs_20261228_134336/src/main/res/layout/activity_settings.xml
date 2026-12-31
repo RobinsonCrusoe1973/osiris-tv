@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0B1120"
+    android:padding="9dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="USTAWIENIA — OSIRIS IPTV"
+            android:tag="os_title"
+            android:textColor="#38BDF8"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="5dp" />
+
+        <!-- SEKCJA: WYDAJNOŚĆ I TEST URZĄDZENIA -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="1. Wydajność i diagnostyka urządzenia"
+            android:tag="os_sec1"
+            android:textColor="#E2E8F0"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="2dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="2dp">
+
+<Button
+                android:id="@+id/btnOsdEpgToggle"
+                android:layout_width="0dp"
+                android:layout_height="32dp"
+                android:layout_weight="1"
+                android:text="OSD / EPG"
+                android:textSize="12sp"
+                android:maxLines="1"
+                android:paddingHorizontal="8dp"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#0F766E"
+                android:focusable="true" />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="4dp">
+            <Button
+                android:id="@+id/btnOpenLogin"
+                android:layout_width="0dp"
+                android:layout_height="34dp"
+                android:layout_weight="1"
+                android:text="Logowanie"
+                android:textSize="12sp"
+                android:maxLines="1"
+                android:ellipsize="end"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#1D4ED8"
+                android:focusable="true"
+                android:layout_marginEnd="6dp" />
+
+<Button
+                android:id="@+id/btnEpgSec"
+                android:layout_width="0dp"
+                android:layout_height="34dp"
+                android:layout_weight="1"
+                android:text="EPG CZAS: 5s (1-15s)"
+                android:textSize="12sp"
+                android:maxLines="1"
+                android:ellipsize="end"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#1E293B"
+                android:focusable="true"
+                android:layout_marginEnd="6dp" />
+
+            <Button
+                android:id="@+id/btnOsdSec"
+                android:layout_width="0dp"
+                android:layout_height="34dp"
+                android:layout_weight="1"
+                android:text="OSD CZAS: 5s (1-15s)"
+                android:textSize="12sp"
+                android:maxLines="1"
+                android:ellipsize="end"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#1E293B"
+                android:focusable="true" />
+        </LinearLayout>
+        </LinearLayout>
+
+<TextView
+            android:id="@+id/tvSettingsStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textColor="#F59E0B"
+            android:textSize="11sp"
+            android:layout_marginTop="3dp"
+            android:layout_marginBottom="6dp" />
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="220dp"
+            android:layout_height="35dp"
+            android:text="Back"
+            android:textColor="#0B1120"
+            android:backgroundTint="#94A3B8"
+            android:focusable="true" />
+    <!-- OsirisSettingsRequiredIdsV1 -->
+    <LinearLayout android:layout_width="0dp" android:layout_height="0dp" android:visibility="gone">
+        <Button android:id="@+id/btnRunDeviceCheck" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Sprawdź urządzenie" />
+        <Button android:id="@+id/btnCyclePerfMode" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Tryb wydajności" />
+        <TextView android:id="@+id/tvDeviceVerdict" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" />
+        <Button android:id="@+id/btnBtSettings" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Ustawienia BT" />
+        <Button android:id="@+id/btnToggleBtSync" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="BT Sync" />
+        <TextView android:id="@+id/tvBtStatus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" />
+        <Button android:id="@+id/btnCycleRefresh" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Odświeżanie" />
+        <Button android:id="@+id/btnExportBackup" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Kopia JSON" />
+    </LinearLayout>
+</LinearLayout>
+</ScrollView>

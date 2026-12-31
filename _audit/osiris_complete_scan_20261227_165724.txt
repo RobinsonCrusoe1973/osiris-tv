@@ -1,0 +1,129 @@
+============================================================
+[SUMMARY]
+============================================================
+PROJECT=F:\Gry\Osiris
+KT_FILES=30
+KT_LINES=11705
+XML_FILES=21
+AUDIO_LOCK=FROZEN
+app                          48,14 MB
+gradle                        0,00 MB
+.idea                         0,13 MB
+.kotlin                       0,00 MB
+.gradle                       2,11 MB
+_backups                    265,42 MB
+_audit                        0,22 MB
+_local_env                  177,29 MB
+_snapshots                    0,57 MB
+_scripts                      0,00 MB
+
+============================================================
+[MANIFEST_COMPONENTS]
+============================================================
+ACTIVITY  .SplashActivity                               
+ACTIVITY  .MainActivity                                 
+ACTIVITY  .PlayerActivity                               
+ACTIVITY  .LoginActivity                                
+ACTIVITY  .SettingsActivity                             
+ACTIVITY  .CatalogActivity                              
+
+============================================================
+[KT_INVENTORY]
+============================================================
+- AutoRefreshManager.kt (8 ln) | Types: AutoRefreshManager:3 | TopFun: -
+- BackupManager.kt (126 ln) | Types: BackupManager:8 | TopFun: -
+- BluetoothAudioManager.kt (27 ln) | Types: BluetoothAudioManager:10 | TopFun: -
+- CatalogActivity.kt (1586 ln) | Types: CatalogActivity:32, CategoryEntry:38, MediaItemEntry:40 | TopFun: renderTiles:480
+- ConfigBackupManager.kt (105 ln) | Types: ConfigBackupManager:8 | TopFun: -
+- DevicePerformanceManager.kt (144 ln) | Types: PerformanceMode:7, BufferProfile:14, DeviceCheckResult:20, EffectivePerformanceConfig:32, DevicePerformanceManager:43 | TopFun: -
+- GroupVisibilityManager.kt (41 ln) | Types: GroupVisibilityManager:5 | TopFun: -
+- LoginActivity.kt (245 ln) | Types: LoginActivity:22 | TopFun: -
+- MainActivity.kt (3401 ln) | Types: MainActivity:28, ChannelEntry:407 | TopFun: osirisAttachTileRefresh:1286, osirisShowFilteredNewlyAdded:1382, osirisShowNewlyAddedDialog:1425, osirisSkipHistoryEntry:3176
+- MediaAssistantHelper.kt (116 ln) | Types: MediaQueryIntent:5, MediaCatalogItem:13, MediaAssistantReply:23, MediaAssistantHelper:30 | TopFun: -
+- MediaAssistantHook.kt (116 ln) | Types: MediaAssistantHook:16 | TopFun: -
+- MediaAssistantPrefs.kt (36 ln) | Types: MediaAssistantPrefs:6 | TopFun: -
+- OsirisDialogStyle.kt (42 ln) | Types: - | TopFun: osirisTintDialogTree:11, osirisApplyCalmDialogWindow:28, osirisApplyCalmDialogStyle:36, osirisApplyCalmDialogStyle:40
+- OsirisEpgOverlayBinder.kt (81 ln) | Types: OsirisEpgEntry:10, OsirisEpgOverlayBinder:16 | TopFun: -
+- OsirisLang.kt (206 ln) | Types: OsirisLang:14 | TopFun: -
+- OsirisLiveChannelCache.kt (29 ln) | Types: OsirisLiveChannelCache:5, Entry:6 | TopFun: -
+- OsirisShortEpg.kt (153 ln) | Types: OsirisShortEpg:11, Entry:12 | TopFun: osirisBindOverlayEpg:145
+- PlayerActivity.kt (3038 ln) | Types: PlayerActivity:57, Entry:823, OsirisEpgEntry:2342, AudioOutputMode:2831 | TopFun: osirisFixMojibake:50, formatResumeClock:1178, showResumeChoiceDialogIfNeeded:1186, osirisFormatDiagnosticsLine:2870, osirisToggleLiveFavorite:2899, osirisShowLiveFavHud:2942
+- PlaylistInputHelper.kt (44 ln) | Types: PlaylistInputHelper:5, XtreamConfig:6 | TopFun: -
+- QrLoginHelper.kt (17 ln) | Types: QrLoginHelper:3 | TopFun: -
+- ReminderBubbleView.kt (92 ln) | Types: ReminderBubbleView:15 | TopFun: -
+- ReminderMessagesProvider.kt (168 ln) | Types: ReminderMessagesProvider:3 | TopFun: -
+- ReminderPlayerHook.kt (51 ln) | Types: ReminderPlayerHook:10 | TopFun: -
+- ReminderPresets.kt (66 ln) | Types: ReminderScene:5, ReminderUrgency:15, ReminderPreset:17, ReminderPresets:24 | TopFun: -
+- ReminderScheduler.kt (160 ln) | Types: ScheduledReminder:8, ReminderScheduler:18 | TopFun: -
+- ReminderStageView.kt (89 ln) | Types: ReminderStageView:12 | TopFun: -
+- SettingsActivity.kt (1103 ln) | Types: SettingsActivity:15 | TopFun: -
+- SplashActivity.kt (267 ln) | Types: SplashActivity:11 | TopFun: -
+- StreamDiagnosticsFormatter.kt (42 ln) | Types: StreamDiagnosticsFormatter:5 | TopFun: -
+- TmdbAssistantClient.kt (106 ln) | Types: TmdbAssistantClient:9 | TopFun: -
+
+============================================================
+[FEATURES_MATRIX]
+============================================================
+FAV_HUD_V2           hits=  9  files=[PlayerActivity.kt]
+FAV_CB_ROOT          hits=  4  files=[PlayerActivity.kt]
+DIALOG_STYLE         hits= 36  files=[CatalogActivity.kt, MainActivity.kt, OsirisDialogStyle.kt, PlayerActivity.kt]
+SHORT_EPG            hits= 15  files=[OsirisShortEpg.kt, PlayerActivity.kt]
+EPG_OVERLAY          hits=  2  files=[OsirisEpgOverlayBinder.kt, OsirisShortEpg.kt]
+REMINDERS            hits=  5  files=[MainActivity.kt, ReminderMessagesProvider.kt, ReminderPlayerHook.kt, ReminderScheduler.kt]
+AUTO_REFRESH         hits=  3  files=[AutoRefreshManager.kt, SettingsActivity.kt]
+BACKUP_CONFIG        hits=  2  files=[ConfigBackupManager.kt, SettingsActivity.kt]
+AUDIO_LOCK_REFS      hits= 19  files=[ConfigBackupManager.kt, PlayerActivity.kt, StreamDiagnosticsFormatter.kt]
+ZOOM_RECONNECT       hits=  4  files=[PlayerActivity.kt]
+
+============================================================
+[PREFERENCES]
+============================================================
+osiris_audio_prefs                 3x  -> PlayerActivity.kt, StreamDiagnosticsFormatter.kt
+osiris_auth_prefs                 44x  -> CatalogActivity.kt, LoginActivity.kt, MainActivity.kt, PlayerActivity.kt, SettingsActivity.kt
+osiris_bt_prefs                    1x  -> BluetoothAudioManager.kt
+osiris_epg_prefs                   5x  -> PlayerActivity.kt, SettingsActivity.kt
+osiris_favorites_prefs             6x  -> MainActivity.kt, PlayerActivity.kt
+osiris_history_prefs               4x  -> MainActivity.kt, PlayerActivity.kt
+osiris_home_widgets_prefs          1x  -> MainActivity.kt
+osiris_osd_prefs                   6x  -> PlayerActivity.kt, SettingsActivity.kt
+osiris_performance_prefs           1x  -> DevicePerformanceManager.kt
+osiris_player_prefs                9x  -> MainActivity.kt, PlayerActivity.kt, SettingsActivity.kt
+osiris_prefs                       3x  -> PlayerActivity.kt, SettingsActivity.kt
+osiris_refresh_prefs              12x  -> AutoRefreshManager.kt, CatalogActivity.kt, MainActivity.kt
+osiris_reminder_prefs              1x  -> MainActivity.kt
+osiris_resume_prefs                9x  -> CatalogActivity.kt, MainActivity.kt, PlayerActivity.kt
+osiris_settings_prefs              1x  -> SettingsActivity.kt
+osiris_vod_resume_prefs            2x  -> PlayerActivity.kt
+
+============================================================
+[DUPLICATE_TYPES]
+============================================================
+OsirisEpgEntry: OsirisEpgOverlayBinder.kt:10, PlayerActivity.kt:2342
+Entry: OsirisLiveChannelCache.kt:6, OsirisShortEpg.kt:12, PlayerActivity.kt:823
+
+============================================================
+[MOJIBAKE]
+============================================================
+LoginActivity.kt: 5
+MainActivity.kt: 7
+MediaAssistantHelper.kt: 1
+OsirisLang.kt: 1
+PlayerActivity.kt: 3
+ReminderMessagesProvider.kt: 2
+SettingsActivity.kt: 10
+
+============================================================
+[LAYOUTS]
+============================================================
+activity_login.xml                   USED
+activity_main.xml                    USED
+activity_settings.xml                USED
+activity_splash.xml                  USED
+osd_epg_overlay.xml                  UNUSED
+
+============================================================
+[QUARANTINE_AND_SNAPSHOTS]
+============================================================
+quarantine_kt: XtreamModels.kt, AiAssistantManager.kt, UpdateManager.kt, LicenseManager.kt, ReminderAnimationHelper.kt, SoundManager.kt, OsirisUiLabels.kt
+latest_snapshots: snap_20261227_165511
+

@@ -1,0 +1,89 @@
+﻿=== OSIRIS COHERENCE AUDIT (20261229_181201) ===
+
+--- MANIFEST ---
+4: <uses-permission android:name="android.permission.INTERNET" />
+5: <uses-permission android:name="android.permission.RECORD_AUDIO" />
+7: <uses-feature android:name="android.software.leanback" android:required="false" />
+8: <uses-feature android:name="android.hardware.touchscreen" android:required="false" />
+20: android:name=".SplashActivity"
+21: android:exported="true"
+23: <intent-filter>
+24: <action android:name="android.intent.action.MAIN" />
+25: <category android:name="android.intent.category.LEANBACK_LAUNCHER" />
+26: </intent-filter>
+30: android:name=".MainActivity"
+31: android:exported="false"
+35: android:name=".PlayerActivity"
+36: android:exported="false"
+40: <activity android:name=".LoginActivity" android:exported="false" />
+41: <activity android:name=".SettingsActivity" android:exported="false" />
+43: <activity android:name=".CatalogActivity" android:exported="false" />
+
+--- PLAYER CHECK ---
+220: Toast.makeText(this, osirisPlayerStr("no_stream_url"), Toast.LENGTH_SHORT).show()
+315: .setUserAgent(ua)
+317: .setConnectTimeoutMs(15000)
+318: .setReadTimeoutMs(25000)
+707: Toast.makeText(this, osirisPlayerStr("ts_fallback", hostMatch), Toast.LENGTH_SHORT).show()
+900: epgBannerText = osirisPlayerStr("epg_err", e.message.orEmpty())
+954: (epgBannerText.startsWith(osirisPlayerStr("now_prefix")) || epgBannerText.startsWith((when ((resources.configuration.locales.get(0)?.language ?: java.util.Locale.getDefault().language).lowercase()) { "de" -> "Kein EPG"; "fr" -> "Pas d EPG"; "en" -> "No EPG"; else -> "Brak EPG" })))
+956: epgBannerText = osirisPlayerStr("now_line", title)
+1130: .setTitle(osirisPlayerStr("audio_subs_title"))
+1141: android.widget.Toast.makeText(this, osirisPlayerStr("no_audio_tracks"), android.widget.Toast.LENGTH_SHORT).show()
+1153: .setTitle(osirisPlayerStr("select_audio_title"))
+1191: .setTitle(osirisPlayerStr("select_subs_title"))
+1239: .setTitle(osirisPlayerStr("resume_title"))
+1240: .setMessage(osirisPlayerStr("resume_stopped_at", label))
+1286: .setTitle(osirisPlayerStr("resume_title"))
+1287: .setMessage(osirisPlayerStr("resume_stopped_at", label))
+1313: private fun osirisPlayerStr(key: String, a: String = "", b: String = ""): String {
+1376: "pl" -> osirisPlayerStr("no_audio_tracks")
+
+--- ENCODING CHECK ---
+HIT: app\src\main\java\com\arczi\osiris\MainActivity.kt
+
+--- FROZEN AUDIO GUARD ---
+app\src\main\java\com\arczi\osiris\PlayerActivity.kt: 18 trafien
+app\src\main\java\com\arczi\osiris\ConfigBackupManager.kt: 2 trafien
+app\src\main\java\com\arczi\osiris\StreamDiagnosticsFormatter.kt: 1 trafien
+
+--- APK CANDIDATES ---
+
+FullName                                                                                                               
+--------                                                                                                               
+F:\Gry\Osiris\app\build\outputs\apk\debug\app-debug.apk                                                                
+F:\Gry\osiris\app\build\outputs\apk\debug\app-debug.apk                                                                
+F:\Gry\Osiris_LAB\app\build\outputs\apk\release\app-release.apk                                                        
+F:\Gry\Osiris_LAB\app\build\outputs\apk\debug\app-debug.apk                                                            
+F:\Gry\osiris\app\build\outputs\apk\androidTest\debug\app-debug-androidTest.apk                                        
+F:\Gry\Osiris\app\build\outputs\apk\androidTest\debug\app-debug-androidTest.apk                                        
+F:\Gry\Osiris\_work\pkg_stage_20261228_232913\app-debug.apk                                                            
+F:\Gry\Osiris_LAB\_work\osiris_clean_snapshot_20261228_232415\app-debug.apk                                            
+F:\Gry\Osiris\_base_pack\app-debug.apk                                                                                 
+F:\Gry\Osiris\_work\verify_20261228_232913\app-debug.apk                                                               
+F:\Gry\osiris\_work\pkg_stage_20261228_232913\app-debug.apk                                                            
+F:\Gry\osiris\_work\verify_20261228_232913\app-debug.apk                                                               
+F:\Gry\osiris\_base_pack\app-debug.apk                                                                                 
+F:\Gry\Osiris_archive_20261228\20261228_155031\_backups\external_sessions\_Osiris_archive_20261227_152036\_snapshots...
+F:\Gry\Osiris_archive_20261228\20261228_155031\_backups\external_sessions\_Osiris_archive_20261227_152036\_snapshots...
+F:\Gry\Osiris_archive_20261228\20261228_155031\_backups\external_sessions\_Osiris_archive_20261227_152036\_backups\s...
+F:\Gry\Osiris_archive_20261228\20261228_155031\_backups\external_sessions\_Osiris_archive_20261227_152036\_backups\s...
+F:\Gry\Osiris_archive_20261228\20261228_155031\_backups\external_sessions\_Osiris_archive_20261227_152036\.backups\l...
+F:\Gry\Osiris_archive_20261228\20261228_155031\_backups\external_sessions\_Osiris_archive_20261227_152036\_release_s...
+F:\Gry\Osiris_archive_20261228\20261228_155031\_backups\external_sessions\_Osiris_archive_20261227_152036\_release_s...
+F:\Gry\Osiris_archive_20261228\20261228_155031\_backups\external_sessions\_Osiris_archive_20261227_152036\_release_s...
+F:\Gry\Osiris_archive_20261228\20261228_155031\_backups\external_sessions\_Osiris_archive_20261227_152036\_release_s...
+F:\Gry\Osiris_archive_20261228\20261228_155031\_backups\external_sessions\_Osiris_archive_20261227_152036\_release_s...
+F:\Gry\Osiris_archive_20261228\20261228_155031\_backups\external_sessions\_Osiris_archive_20261227_152036\_release_s...
+F:\Gry\Osiris_archive_20261228\20261228_155031\_backups\external_sessions\_Osiris_archive_20261227_152036\_release_s...
+F:\Gry\Osiris_archive_20261228\20261228_155031\_backups\external_sessions\_Osiris_archive_20261227_152036\_release_s...
+F:\Gry\Osiris_archive_20261228\20261228_155031\_backups\external_sessions\_Osiris_archive_20261227_152036\_release_s...
+F:\Gry\osiris\_backups\external_root\_LOCK_OSIRIS_RESUME_OK_20261224_200644\app-debug.apk                              
+F:\Gry\Osiris\_backups\external_root\_LOCK_OSIRIS_RESUME_OK_20261224_200644\app-debug.apk                              
+F:\Gry\osiris\_backups\external_root\_LOCK_OSIRIS_OK_20261224_194833\app-debug.apk                                     
+F:\Gry\Osiris\_backups\external_root\_LOCK_OSIRIS_OK_20261224_194833\app-debug.apk                                     
+F:\Gry\_LOCK_WORKING_20261224_174439\app-debug.apk                                                                     
+
+
+
+STAGED_APK: F:\Gry\osiris\_deploy_ready\osiris_clean_latest.apk | SHA256: 47264CED33ED787F33A27011B51A4E2C8ADD542150E0C73E75F480050C895B12 | SRC: F:\Gry\Osiris\app\build\outputs\apk\debug\app-debug.apk

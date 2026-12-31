@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0B192C"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="32dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="OSIRIS IPTV"
+            android:textColor="#FFFFFF"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="24dp"
+            android:text="Logowanie do serwera"
+            android:textColor="#94A3B8"
+            android:textSize="15sp" />
+
+        <EditText
+            android:id="@+id/etServerUrl"
+            android:layout_width="460dp"
+            android:layout_height="52dp"
+            android:background="#1D4ED8"
+            android:hint="Adres serwera (http://...)"
+            android:inputType="textUri"
+            android:paddingHorizontal="16dp"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#CBD5E1"
+            android:textSize="16sp" />
+
+        <EditText
+            android:id="@+id/etUsername"
+            android:layout_width="460dp"
+            android:layout_height="52dp"
+            android:layout_marginTop="12dp"
+            android:background="#1D4ED8"
+            android:hint="Login"
+            android:inputType="text"
+            android:paddingHorizontal="16dp"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#CBD5E1"
+            android:textSize="16sp" />
+
+        <LinearLayout
+            android:layout_width="460dp"
+            android:layout_height="52dp"
+            android:layout_marginTop="12dp"
+            android:orientation="horizontal">
+
+            <EditText
+                android:id="@+id/etPassword"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="#1D4ED8"
+                android:hint="Haslo"
+                android:inputType="textPassword"
+                android:paddingHorizontal="16dp"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#CBD5E1"
+                android:textSize="16sp" />
+
+            <ImageButton
+                android:id="@+id/btnTogglePassword"
+                android:layout_width="64dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="8dp"
+                android:background="#1E293B"
+                android:contentDescription="Pokaz haslo"
+                android:src="@android:drawable/ic_menu_view" />
+        </LinearLayout>
+
+        <CheckBox
+            android:id="@+id/cbRemember_unused" android:visibility="gone"
+            android:layout_width="460dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:checked="true"
+            android:text="Zapamietaj dane"
+            android:textColor="#E2E8F0" />
+
+                <TextView
+            android:id="@+id/tvLoginStatus"
+            android:layout_width="460dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text=""
+            android:textColor="#94A3B8"
+            android:visibility="gone" />
+
+        <CheckBox
+            android:id="@+id/cbRememberMe"
+            android:layout_width="460dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:checked="true"
+            android:text="Zapamietaj dane"
+            android:textColor="#E2E8F0" />
+
+        <Button
+            android:id="@+id/btnQrLogin"
+            android:layout_width="460dp"
+            android:layout_height="48dp"
+            android:layout_marginTop="8dp"
+            android:text="QR"
+            android:visibility="gone" />
+        <Button
+            android:id="@+id/btnLogin"
+            android:layout_width="460dp"
+            android:layout_height="56dp"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="#0EA5E9"
+            android:text="ZALOGUJ"
+            android:textColor="#FFFFFF"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+</ScrollView>

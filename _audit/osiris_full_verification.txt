@@ -1,0 +1,57 @@
+
+=== LAST_FAV_BACKUP ===
+F:\Gry\Osiris\_backups\fav_hud_20261227_164500
+
+=== DUP_TYPES ===
+Entry: PlayerActivity.kt:823, OsirisShortEpg.kt:12, OsirisLiveChannelCache.kt:6
+OsirisEpgEntry: PlayerActivity.kt:2342, OsirisEpgOverlayBinder.kt:10
+
+=== DUP_TOP_LEVEL_FUNS ===
+osirisApplyCalmDialogStyle: OsirisDialogStyle.kt:36, OsirisDialogStyle.kt:40
+
+=== EMPTY_OR_BROKEN_PREFS ===
+BRAK
+
+=== PREFS_MAP ===
+osiris_audio_prefs (3x) -> PlayerActivity.kt, StreamDiagnosticsFormatter.kt
+osiris_auth_prefs (44x) -> PlayerActivity.kt, MainActivity.kt, LoginActivity.kt, SettingsActivity.kt, CatalogActivity.kt
+osiris_bt_prefs (1x) -> BluetoothAudioManager.kt
+osiris_epg_prefs (5x) -> PlayerActivity.kt, SettingsActivity.kt
+osiris_favorites_prefs (5x) -> PlayerActivity.kt, MainActivity.kt
+osiris_history_prefs (4x) -> PlayerActivity.kt, MainActivity.kt
+osiris_home_widgets_prefs (1x) -> MainActivity.kt
+osiris_osd_prefs (6x) -> PlayerActivity.kt, SettingsActivity.kt
+osiris_performance_prefs (1x) -> DevicePerformanceManager.kt
+osiris_player_prefs (9x) -> PlayerActivity.kt, MainActivity.kt, SettingsActivity.kt
+osiris_prefs (3x) -> PlayerActivity.kt, SettingsActivity.kt
+osiris_refresh_prefs (12x) -> MainActivity.kt, AutoRefreshManager.kt, CatalogActivity.kt
+osiris_reminder_prefs (1x) -> MainActivity.kt
+osiris_resume_prefs (9x) -> PlayerActivity.kt, MainActivity.kt, CatalogActivity.kt
+osiris_settings_prefs (1x) -> SettingsActivity.kt
+osiris_vod_resume_prefs (2x) -> PlayerActivity.kt
+
+=== MOJIBAKE_KT ===
+PlayerActivity.kt: 3 trafien
+MainActivity.kt: 7 trafien
+LoginActivity.kt: 5 trafien
+SettingsActivity.kt: 10 trafien
+ReminderMessagesProvider.kt: 2 trafien
+OsirisLang.kt: 1 trafien
+MediaAssistantHelper.kt: 1 trafien
+
+=== UNUSED_LAYOUTS ===
+osd_epg_overlay
+
+=== PROJECT_DIRS_SIZE ===
+app                               48,1 MB
+gradle                             0,0 MB
+.idea                              0,1 MB
+.kotlin                            0,0 MB
+.gradle                            2,1 MB
+_backups                         265,3 MB
+_audit                             0,2 MB
+_local_env                       177,2 MB
+
+=== QUARANTINE_AND_AUDIO_LOCK ===
+quarantine_kt=7
+

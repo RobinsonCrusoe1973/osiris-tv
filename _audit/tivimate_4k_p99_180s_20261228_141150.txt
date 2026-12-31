@@ -1,0 +1,58 @@
+LABEL=tivimate_4k_p99_180s PKG=ar.tvplayer.tv DURATION_SEC=180
+LOGCAT_LINES=5036
+UNDERRUN_HITS=5
+NO_FENCE_HITS=9
+GC_EXPLICIT_HITS=12
+FATAL_ANR_HITS=0
+SAMPLES:
+T+15s | Native Heap:    16432                          18432 | TOTAL PSS:   235363            TOTAL RSS:   265160       TOTAL SWAP PSS:    16406 | topResumedActivity=ActivityRecord{736ba97 u0 ar.tvplayer.tv/.ui.MainActivity t766}
+T+30s | Native Heap:    16464                          18464 | TOTAL PSS:   289764            TOTAL RSS:   320072       TOTAL SWAP PSS:    15891 | topResumedActivity=ActivityRecord{736ba97 u0 ar.tvplayer.tv/.ui.MainActivity t766}
+T+45s | Native Heap:    16456                          18452 | TOTAL PSS:   290044            TOTAL RSS:   320460       TOTAL SWAP PSS:    15883 | topResumedActivity=ActivityRecord{736ba97 u0 ar.tvplayer.tv/.ui.MainActivity t766}
+T+60s | Native Heap:    16460                          18456 | TOTAL PSS:   289982            TOTAL RSS:   320456       TOTAL SWAP PSS:    15879 | topResumedActivity=ActivityRecord{736ba97 u0 ar.tvplayer.tv/.ui.MainActivity t766}
+T+75s | Native Heap:    16464                          18460 | TOTAL PSS:   289915            TOTAL RSS:   320588       TOTAL SWAP PSS:    15871 | topResumedActivity=ActivityRecord{736ba97 u0 ar.tvplayer.tv/.ui.MainActivity t766}
+T+90s | Native Heap:    16480                          18472 | TOTAL PSS:   290013            TOTAL RSS:   320744       TOTAL SWAP PSS:    15867 | topResumedActivity=ActivityRecord{736ba97 u0 ar.tvplayer.tv/.ui.MainActivity t766}
+T+105s | Native Heap:    16488                          18480 | TOTAL PSS:   290189            TOTAL RSS:   321000       TOTAL SWAP PSS:    15863 | topResumedActivity=ActivityRecord{736ba97 u0 ar.tvplayer.tv/.ui.MainActivity t766}
+T+120s | Native Heap:    16140                          18060 | TOTAL PSS:   267803            TOTAL RSS:   292828       TOTAL SWAP PSS:    16456 | topResumedActivity=ActivityRecord{736ba97 u0 ar.tvplayer.tv/.ui.MainActivity t766}
+T+135s | Native Heap:    16120                          18036 | TOTAL PSS:   267650            TOTAL RSS:   290264       TOTAL SWAP PSS:    16498 | topResumedActivity=ActivityRecord{736ba97 u0 ar.tvplayer.tv/.ui.MainActivity t766}
+T+150s | Native Heap:    16124                          18040 | TOTAL PSS:   267854            TOTAL RSS:   290024       TOTAL SWAP PSS:    16279 | topResumedActivity=ActivityRecord{736ba97 u0 ar.tvplayer.tv/.ui.MainActivity t766}
+T+165s | Native Heap:    16188                          18104 | TOTAL PSS:   268229            TOTAL RSS:   290492       TOTAL SWAP PSS:    16274 | topResumedActivity=ActivityRecord{736ba97 u0 ar.tvplayer.tv/.ui.MainActivity t766}
+T+180s | Native Heap:    16204                          18120 | TOTAL PSS:   268495            TOTAL RSS:   290820       TOTAL SWAP PSS:    16270 | topResumedActivity=ActivityRecord{736ba97 u0 ar.tvplayer.tv/.ui.MainActivity t766}
+GFXINFO:
+Total frames rendered: 59
+Janky frames: 30 (50.85%)
+Janky frames (legacy): 39 (66.10%)
+90th percentile: 105ms
+95th percentile: 117ms
+99th percentile: 300ms
+Total frames rendered: 59
+Janky frames: 30 (50.85%)
+Janky frames (legacy): 39 (66.10%)
+90th percentile: 105ms
+95th percentile: 117ms
+99th percentile: 300ms
+AUDIO_TRACK:
+5240  10113  ar.tvplayer.tv
+689    1    5240  10113  ar.tvplayer.tv
+Sample rate: 48000 Hz
+HAL format: 0x1 (AUDIO_FORMAT_PCM_16_BIT)
+Channel count: 2
+Type     Id Active Client Session Port Id S  Flags   Format Chn mask  SRate ST Usg CT  G db  L dB  R dB  VS dB   Server FrmCnt  FrmRdy F Underruns  Flushed BitPerfect   Latency
+Sample rate: 48000 Hz
+HAL format: 0x1 (AUDIO_FORMAT_PCM_16_BIT)
+Channel count: 2
+Sample rate: 48000 Hz
+HAL format: 0x9000000 (AUDIO_FORMAT_AC3)
+Channel count: 6
+Type     Id Active Client Session Port Id S  Flags   Format Chn mask  SRate ST Usg CT  G db  L dB  R dB  VS dB   Server FrmCnt  FrmRdy F Underruns  Flushed BitPerfect
+62	ENUM	1	Audio HAL Format                        PCM, DTS_EXPRESS, > DOLBY_DIGITAL, DTS, DOLBY_DIGITAL_PLUS, DTS_HD, MULTI_CHANNEL PCM, DOLBY_TRUEHD, DTS_HD_MA, HIFI PCM, DOLBY_AC4, DOLBY_MAT, DOLBY_DDP_ATMOS, DOLBY_THD_ATMOS, DOLBY_MAT_ATMOS, DOLBY_AC4_ATMOS, DTS_HP, DOLBY_DDP_ATMOS_PROMPT_ON_ATMOS, DOLBY_THD_ATMOS_PROMPT_ON_ATMOS, DOLBY_MAT_ATMOS_PROMPT_ON_ATMOS, DOLBY_AC4_ATMOS_PROMPT_ON_ATMOS,
+-   Sample rate: 32000 Hz
+-   HAL format: 0x9000000 (AUDIO_FORMAT_AC3)
+-   Channel count: 1
+-   Sample rate: 32000 Hz
+-   HAL format: 0x9000000 (AUDIO_FORMAT_AC3)
+-   Channel count: 1
+-   Sample rate: 44100 Hz
+-   HAL format: 0x22000000 (AUDIO_FORMAT_AC4)
+-   Channel count: 1
+-   Sample rate: 48000 Hz
+-   HAL format: 0x1 (AUDIO_FORMAT_PCM_16_BIT)

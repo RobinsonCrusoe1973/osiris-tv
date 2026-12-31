@@ -1,0 +1,21 @@
+﻿Projekt Osiris (com.arczi.osiris) — Android TV IPTV player (Strong LEAP-S3+, Android 14).
+Sciezka: F:\Gry\Osiris | Audyty/backupy: F:\Gry\Osiris\_audit | Raport: status_osiris_20261228_102504.txt.
+APK: app\build\outputs\apk\debug\app-debug.apk (9,62 MB, 2026-12-27 17:27 — starsze niz PlayerActivity.kt z 2026-12-27 19:10, wymaga przebudowy).
+Kluczowe pliki (32 pliki .kt/.java w src/main): PlayerActivity.kt, MainActivity.kt, CatalogActivity.kt, SettingsActivity.kt, OsirisEpgOverlayBinder.kt, OsirisShortEpg.kt, OsirisLiveChannelCache.kt, res/layout/osd_epg_overlay.xml, res/drawable/bg_osd_card.xml.
+Backup: _audit\PlayerActivity.kt.bak_20261227_190947.
+Stan OSD/EPG w PlayerActivity.kt: scrubBadge L184 (bottomMargin=220), epgBannerView L747-759 (maxLines=1, ellipsize=END, bottomMargin=156), overlay L2427 (bottomMargin=96), osirisCenterOsdView L2823/L2834 (bottomMargin=168, laczenie "  |  ").
+Tor audio (AudioOutputMode, osiris_audio_prefs, TrackSelector — 18 trafien): odmrozony na czas prac nad Osiris, ale gotowych i niezwiazanych z biezacym zadaniem plikow nie ruszamy.
+Nastepne kroki: przebudowac app-debug.apk na PC, wgrac testowo przez ADB na Strong LEAP-S3+, zebrac logcat, przetestowac na zywo (VOD/film, przewijanie, brak kolizji z Media3, audio).
+
+=== RUN_20261228_141023 ===
+BENCH_4K_180S=osiris_vs_tivimate_4k_auto_180s_20261228_135625.txt
+OSIRIS_PSS=204.6->212.8MB SWAP=1.3->1.0MB UNDERRUN=3 NO_FENCE=7 JANK=32.22% P99=500ms FATAL=0
+TIVIMATE_PSS=219.4->293.9MB SWAP=14.6->11.5MB UNDERRUN=6 NO_FENCE=11 JANK=37.97% P99=300ms FATAL=0
+SUBTITLES_PATCH=TRACK_TYPE_TEXT disabled on paramsBuilder + manual select verified
+SCORE_0_10=Osiris 8.4 vs TiviMate 8.0
+
+=== RUN_20261228_141150_P99 ===
+BENCH_4K_180S=osiris_vs_tivimate_4k_p99_180s_20261228_141150.txt
+OSIRIS_PSS=203.1->219.2MB SWAP=0.14->0.30MB NATIVE=27.9MB
+TIVIMATE_PSS=235.4->268.5MB SWAP=16.4->16.3MB NATIVE=16.2MB
+SURFACE_PATCH=OSIRIS_SURFACE_CACHE_V1

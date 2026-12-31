@@ -1,0 +1,21 @@
+﻿=== OSIRIS FINAL VERIFY (20261229_182020) ===
+
+    versionCode=1 minSdk=24 targetSdk=35
+    versionName=1.0
+    lastUpdateTime=2026-12-29 18:20:12
+  * Task{b034be0 #911 type=standard A=10121:com.arczi.osiris U=0 visible=true visibleRequested=true mode=fullscreen tra
+nslucent=false sz=2}
+    mLastPausedActivity: ActivityRecord{4b35e3 u0 com.arczi.osiris/.SplashActivity t911 f}}
+    topResumedActivity=ActivityRecord{cd969c u0 com.arczi.osiris/.MainActivity t911}
+    * Hist  #1: ActivityRecord{cd969c u0 com.arczi.osiris/.MainActivity t911}
+      packageName=com.arczi.osiris processName=com.arczi.osiris
+      launchedFromUid=10121 launchedFromPackage=com.arczi.osiris launchedFromFeature=null userId=0
+      app=ProcessRecord{79af55e 17402:com.arczi.osiris/u0a121}
+      Intent { cmp=com.arczi.osiris/.MainActivity }
+      rootOfTask=true task=Task{b034be0 #911 type=standard A=10121:com.arczi.osiris}
+      taskAffinity=10121:com.arczi.osiris
+      mActivityComponent=com.arczi.osiris/.MainActivity
+      baseDir=/data/app/~~DVYT1SMt1tYg4bzSnaUeig==/com.arczi.osiris-tVAIiRPM8BzPN2waXgfXFA==/base.apk
+--- LOGCAT ERRORS ---
+
+

@@ -1,0 +1,37 @@
+﻿=== OSIRIS PLAY & AUDIO CHECK (20261229_181909) ===
+
+  * Task{d72d2e1 #910 type=standard A=10121:com.arczi.osiris U=0 visible=true visibleRequested=true mode=fullscreen tra
+nslucent=false sz=1}
+    mLastPausedActivity: ActivityRecord{4f26448 u0 com.arczi.osiris/.SplashActivity t-1 f}}
+    topResumedActivity=ActivityRecord{4d517a2 u0 com.arczi.osiris/.MainActivity t910}
+    * Hist  #0: ActivityRecord{4d517a2 u0 com.arczi.osiris/.MainActivity t910}
+      packageName=com.arczi.osiris processName=com.arczi.osiris
+      launchedFromUid=10121 launchedFromPackage=com.arczi.osiris launchedFromFeature=null userId=0
+      app=ProcessRecord{f31eec7 17182:com.arczi.osiris/u0a121}
+      Intent { cmp=com.arczi.osiris/.MainActivity }
+      rootOfTask=true task=Task{d72d2e1 #910 type=standard A=10121:com.arczi.osiris}
+      taskAffinity=10121:com.arczi.osiris
+      mActivityComponent=com.arczi.osiris/.MainActivity
+      baseDir=/data/app/~~CM3npTTidPeV3ZAETWwQSA==/com.arczi.osiris-ycoIgGlNn6LkMEEExMPApg==/base.apk
+      dataDir=/data/user/0/com.arczi.osiris
+      windows=[Window{922d569 u0 com.arczi.osiris/com.arczi.osiris.MainActivity}]
+    Resumed: ActivityRecord{4d517a2 u0 com.arczi.osiris/.MainActivity t910}
+--- PREFS (run-as) ---
+total 56
+drwxrwx--x 2 u0_a121 u0_a121 4096 2026-12-29 14:37 .
+drwx------ 6 u0_a121 u0_a121 4096 2026-12-26 20:03 ..
+-rw-rw---- 1 u0_a121 u0_a121  567 2026-12-26 20:04 com.arczi.osiris_preferences.xml
+-rw-rw---- 1 u0_a121 u0_a121 1761 2026-12-29 14:31 osiris_auth_prefs.xml
+-rw-rw---- 1 u0_a121 u0_a121  111 2026-12-26 22:48 osiris_epg_prefs.xml
+-rw-rw---- 1 u0_a121 u0_a121 2400 2026-12-27 16:54 osiris_favorites_prefs.xml
+-rw-rw---- 1 u0_a121 u0_a121  921 2026-12-29 14:31 osiris_history_prefs.xml
+-rw-rw---- 1 u0_a121 u0_a121  530 2026-12-26 20:04 osiris_performance_prefs.xml
+-rw-rw---- 1 u0_a121 u0_a121  167 2026-12-29 12:52 osiris_player_prefs.xml
+-rw-rw---- 1 u0_a121 u0_a121  567 2026-12-26 20:04 osiris_prefs.xml
+-rw-rw---- 1 u0_a121 u0_a121  409 2026-12-29 14:30 osiris_refresh_prefs.xml
+-rw-rw---- 1 u0_a121 u0_a121  394 2026-12-29 14:37 osiris_resume_prefs.xml
+-rw-rw---- 1 u0_a121 u0_a121  115 2026-12-26 22:48 osiris_settings_prefs.xml
+-rw-rw---- 1 u0_a121 u0_a121 1456 2026-12-29 13:45 osiris_vod_resume_prefs.xml
+--- LOGCAT (OSTATNIE 40) ---
+
+

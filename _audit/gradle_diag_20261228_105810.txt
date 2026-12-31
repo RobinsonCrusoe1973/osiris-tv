@@ -1,0 +1,37 @@
+﻿ROOT_FILES:
+  app                                 |            | 22.12.2026 20:10:36
+  gradle                              |            | 22.12.2026 20:21:30
+  .idea                               |            | 22.12.2026 20:28:57
+  .kotlin                             |            | 22.12.2026 20:36:39
+  .gradle                             |            | 26.12.2026 19:26:58
+  _backups                            |            | 27.12.2026 15:27:00
+  _audit                              |            | 27.12.2026 16:13:23
+  _local_env                          |            | 27.12.2026 16:16:49
+  _snapshots                          |            | 27.12.2026 16:55:11
+  _scripts                            |            | 27.12.2026 16:56:22
+  settings.gradle.kts                 |        328 | 22.12.2026 20:10:38
+  build.gradle.kts                    |        218 | 23.12.2026 00:36:34
+  gradle.properties                   |        183 | 22.12.2026 23:25:12
+  local.properties                    |         37 | 24.12.2026 11:41:10
+  BACK_HANDLER_SNIPPET.kt             |        753 | 26.12.2026 18:06:04
+  .osiris_last_sync                   |         24 | 26.12.2026 19:33:00
+  OSIRIS_STATE_20261226.md            |        550 | 26.12.2026 20:07:24
+  audio_diag_report.txt               |       9810 | 26.12.2026 23:38:12
+  osiris_live_60s.txt                 |     327690 | 26.12.2026 23:55:50
+  osiris_audio_watch.txt              |        872 | 26.12.2026 23:55:50
+  _osiris_audit.txt                   |      34678 | 27.12.2026 00:18:52
+  _osiris_active_audit.txt            |       2437 | 27.12.2026 00:20:36
+  osiris_logic_audit_20261227_005821.txt |      18231 | 27.12.2026 00:58:28
+  osiris_vs_tivimate_20261227_010252.txt |      12683 | 27.12.2026 01:03:20
+
+GRADLE_IN_PATH:
+BRAK gradle w PATH
+
+ENV_GRADLE_ANDROID:
+  ANDROID_HOME=F:\AndroidSdkData\Sdk
+  ANDROID_SDK_ROOT=F:\AndroidSdkData\Sdk
+  GRADLE_HOME=
+  GRADLE_USER_HOME=F:\AndroidSdkData\.gradle
+  JAVA_HOME=F:\AndroidSdkData\jdk-17
+
+POSSIBLE_GRADLEW:
