@@ -7,3 +7,17 @@ local.properties
 *.bak
 *.bak_*
 _releases/
+_audit/
+_backups/
+_fix_backups/
+_local_env/
+_release/
+_scan_history/
+_scripts/
+_snapshots/
+_work/
+_deploy_ready/*.apk
+OSIRIS_FINAL/*.apk
+OSIRIS_FINAL/*.sha256
+.kotlin/
+*.log
