@@ -114,7 +114,7 @@ class SettingsActivity : AppCompatActivity() {
             val updateBtn = Button(this).apply {
                 tag = "osiris_update_btn"
                 text = osirisUpdateTr("updates_title")
-                setOnClickListener { osirisDownloadAndInstallApk("https://github.com/RobinsonCrusoe1973/osiris-tv/releases/download/v1.0-clean/Osiris-TV-clean.apk", "") }
+                setOnClickListener { osirisDownloadAndInstallApk("https://github.com/RobinsonCrusoe1973/osiris-tv/releases/download/v1.0-clean-18/app-debug.apk", "3b60ba8f411231cfc2df4e9ac743d59cd676d72e2b96218a4ad73d4527c050b8") }
             }
             styleTvButton(updateBtn)
             host.addView(updateBtn)
@@ -1113,7 +1113,7 @@ class SettingsActivity : AppCompatActivity() {
 
     private fun osirisCheckAndShowUpdates(defaultUrl: String) {
         val prefs = getSharedPreferences("osiris_update_prefs", MODE_PRIVATE)
-        val savedUrl = defaultUrl.ifBlank { "https://github.com/RobinsonCrusoe1973/osiris-tv/releases/download/v1.0-clean/Osiris-TV-clean.apk" }
+        val savedUrl = defaultUrl.ifBlank { "https://github.com/RobinsonCrusoe1973/osiris-tv/releases/download/v1.0-clean-18/app-debug.apk" }
         if (savedUrl.isBlank()) {
             osirisPromptManifestUrl(prefs, defaultUrl)
             return
