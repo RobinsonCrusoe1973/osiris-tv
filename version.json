@@ -1,9 +1,9 @@
 {
-    "tag":  "v1.0-clean-18",
+    "tag":  "v1.0-clean-18-r2",
     "versionCode":  18,
     "versionName":  "1.0.6-clean",
     "apk":  "app-debug.apk",
-    "sizeBytes":  10101592,
-    "sha256":  "3b60ba8f411231cfc2df4e9ac743d59cd676d72e2b96218a4ad73d4527c050b8",
-    "updatedAt":  "2027-01-01T14:54:32+01:00"
+    "sizeBytes":  10101691,
+    "sha256":  "d81c7f65b661895b470d0e9eb37dfe8ae3c8e343cb3c8e5f2716f55d5dfb3909",
+    "updatedAt":  "2027-01-01T15:07:37+01:00"
 }
