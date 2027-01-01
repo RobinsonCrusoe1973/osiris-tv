@@ -125,7 +125,7 @@ object OsirisShortEpg {
 
                 val arr = JSONObject(body).optJSONArray("epg_listings")
                 val firstObj = if (arr != null && arr.length() > 0) arr.optJSONObject(0) else null
-                val nowTitle = if (firstObj != null) decodeField(firstObj.optString("title", "")) else ""
+                val nowTitle = if (firstObj != null) decodeField(repairMojibake(firstObj.optString("title", ""))) else ""
                 val nextTitle = if (arr != null && arr.length() > 1) decodeField(arr.optJSONObject(1).optString("title", "")) else ""
                 val stopMs = if (firstObj != null) parseStopEpochMs(firstObj) else 0L
 
@@ -150,4 +150,16 @@ fun osirisBindOverlayEpg(
     nowMs: Long = System.currentTimeMillis()
 ) {
     OsirisEpgOverlayBinder.bind(root, channelName, categoryName, entries, nowMs)
+}
+private fun repairMojibake(input: String): String {
+    if (input.isEmpty()) return input
+    val markers = listOf("\u00C3", "\u00C4", "\u00C5", "\u00C2", "\u00E2\u0080", "\u00EF\u00BF\u00BD")
+    if (markers.none { input.contains(it) }) return input
+    return try {
+        val bytes = input.toByteArray(Charsets.ISO_8859_1)
+        val decoded = String(bytes, Charsets.UTF_8)
+        if (decoded.contains('\uFFFD')) input else decoded
+    } catch (_: Exception) {
+        input
+    }
 }

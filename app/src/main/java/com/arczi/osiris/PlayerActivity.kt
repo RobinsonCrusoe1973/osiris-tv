@@ -1,8 +1,7 @@
-﻿@file:OptIn(androidx.media3.common.util.UnstableApi::class)
+@file:OptIn(androidx.media3.common.util.UnstableApi::class)
 package com.arczi.osiris
 import android.view.ViewGroup
 import androidx.annotation.OptIn
-
 import android.content.Context
 import android.graphics.Color
 import android.app.AlertDialog
@@ -45,7 +44,6 @@ import java.net.URL
 import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
-
 @androidx.media3.common.util.UnstableApi
 fun osirisFixMojibake(s: String): String {
     if (!s.contains("\u00c3") && !s.contains("\u00c4") && !s.contains("\u00c5") && !s.contains("\u00e2")) return s
@@ -72,8 +70,6 @@ class PlayerActivity : AppCompatActivity() {
     companion object {
         @Volatile var osirisPlaybackActive: Boolean = false
     }
-
-
     override fun attachBaseContext(newBase: Context) {
         super.attachBaseContext(OsirisLang.wrap(newBase))
     }
@@ -83,23 +79,18 @@ class PlayerActivity : AppCompatActivity() {
     private var mediaAssistantHook: MediaAssistantHook? = null
     private lateinit var perfManager: DevicePerformanceManager
     private lateinit var btManager: BluetoothAudioManager
-
     private val mainHandler = Handler(Looper.getMainLooper())
     private var retryCount = 0
     private val maxRetries = 1
     private var currentStreamUrl: String = ""
     private var currentMediaTitle: String = ""
-
     private var epgBannerView: TextView? = null
     private var epgBannerText: String = ""
     private val epgHideHandler = Handler(Looper.getMainLooper())
     private val epgHideRunnable = Runnable { epgBannerView?.visibility = View.GONE }
-
     private var titleChipView: TextView? = null
     private val titleHideRunnable = Runnable { titleChipView?.visibility = View.GONE }
-
     private var triedM3u8Fallback = false
-
     private val reconnectRunnable = Runnable {
         val exo = player ?: return@Runnable
         if (currentStreamUrl.isNotBlank()) {
@@ -111,7 +102,6 @@ class PlayerActivity : AppCompatActivity() {
         private var osirisSurfaceConfigured = false
         private var osirisCachedVideoViewId: Int? = null
         private var osirisCachedEpgId: Int? = null
-
         private fun ensureVideoSurfaceVisible() {
         runCatching {
             if (!osirisSurfaceConfigured) {
@@ -148,18 +138,16 @@ class PlayerActivity : AppCompatActivity() {
             }
         }
     }
-
-
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         runCatching { osirisRecordHistoryOnStart() }
         if (epgBannerText.isBlank()) {
-            epgBannerText = when ((resources.configuration.locales.get(0)?.language ?: java.util.Locale.getDefault().language).lowercase()) {
+            epgBannerText = osirisFixMojibake(when ((resources.configuration.locales.get(0)?.language ?: java.util.Locale.getDefault().language).lowercase()) {
                 "de" -> "Keine EPG-Daten"
                 "fr" -> "Aucun EPG"
                 "en" -> "No EPG data"
                 else -> "Brak EPG"
-            }
+            })
         }
         playerView = PlayerView(this).apply {
             controllerAutoShow = false
@@ -211,34 +199,28 @@ class PlayerActivity : AppCompatActivity() {
             )
         }
         attachTimeBarScrub(playerView, scrubBadge)
-
         val streamUrl = intent.getStringExtra("STREAM_URL")?.trim().orEmpty()
         val streamId = intent.getStringExtra("STREAM_ID")?.trim().orEmpty()
         val streamTitle = intent.getStringExtra("STREAM_TITLE")?.trim().orEmpty()
             .ifBlank { intent.getStringExtra("CHANNEL_NAME")?.trim().orEmpty() }
-
         if (streamUrl.isEmpty()) {
             Toast.makeText(this, osirisPlayerStr("no_stream_url"), Toast.LENGTH_SHORT).show()
             finish()
             return
         }
-
         currentStreamUrl = streamUrl
         android.util.Log.i("OsirisLiveUrl", "id=$streamId url=$currentStreamUrl")
         resumePrefsKey = buildResumeKey(streamUrl, streamId)
         resumeSeekApplied = false
-        currentMediaTitle = streamTitle.ifBlank { "Ĺadowanie tytuĹ‚..." }
-
+        currentMediaTitle = streamTitle.ifBlank { "Ä‚â€žĂ„â€¦Ä‚â€šĂ‚Âadowanie tytuÄ‚â€žĂ„â€¦Ä‚ËĂ˘â€šÂ¬ÄąË‡..." }
         showTitleChip(currentMediaTitle)
         loadAndShowEpg(streamUrl, streamId)
         if (streamTitle.isBlank()) resolveTitleFromApi(streamUrl, streamId)
-
         perfManager = DevicePerformanceManager(this)
         btManager = BluetoothAudioManager(this)
         val perfConfig = perfManager.resolveEffectiveConfig()
         val isBtActive = btManager.getConnectedDeviceName() != null && btManager.isAutoSyncEnabled()
         val btDelayMs = if (isBtActive) btManager.getBluetoothDelayMs() else 0
-
         val trackSelector = DefaultTrackSelector(this).apply {
         // OSIRIS_TS_NO_TEXT_INIT
         parameters = parameters.buildUpon().setTrackTypeDisabled(androidx.media3.common.C.TRACK_TYPE_TEXT, true).setSelectUndeterminedTextLanguage(false).build()
@@ -251,7 +233,6 @@ class PlayerActivity : AppCompatActivity() {
                 // OSIRIS_PARAMS_NO_TEXT
                 .setTrackTypeDisabled(androidx.media3.common.C.TRACK_TYPE_TEXT, true)
                 .setSelectUndeterminedTextLanguage(false)
-
             if (perfConfig.allow4K) {
                 paramsBuilder.clearVideoSizeConstraints()
                 paramsBuilder.setMaxVideoSize(3840, 2160)
@@ -266,7 +247,6 @@ class PlayerActivity : AppCompatActivity() {
             )
             setParameters(paramsBuilder)
         }
-
         val safeMinBuffer = maxOf(perfConfig.bufferProfile.minBufferMs, 3000)
         val safeMaxBuffer = maxOf(perfConfig.bufferProfile.maxBufferMs, safeMinBuffer)
         val isLiveStream = intent?.getStringExtra("STREAM_TYPE")?.equals("live", ignoreCase = true) == true ||
@@ -281,14 +261,12 @@ class PlayerActivity : AppCompatActivity() {
             .setBackBuffer(backBufferMs, false)
             .setBufferDurationsMs(effectiveMinBuffer, effectiveMaxBuffer, playbackBufferMs, requestedRebufferMs)
             .build()
-
         val isFireTv = FireTvAudioHelper.isFireTv()
         val extMode = if (perfConfig.forceSoftwareDecoder || isFireTv) {
             DefaultRenderersFactory.EXTENSION_RENDERER_MODE_PREFER
         } else {
             DefaultRenderersFactory.EXTENSION_RENDERER_MODE_ON
         }
-
         val renderersFactory = object : DefaultRenderersFactory(this) {
             override fun buildAudioSink(
                 context: Context,
@@ -304,12 +282,10 @@ class PlayerActivity : AppCompatActivity() {
                 return builder.build()
             }
         }.setExtensionRendererMode(extMode).setEnableDecoderFallback(true)
-
         val audioAttributes = AudioAttributes.Builder()
             .setUsage(C.USAGE_MEDIA)
             .setContentType(C.AUDIO_CONTENT_TYPE_MOVIE)
             .build()
-
         val audioManager = getSystemService(Context.AUDIO_SERVICE) as AudioManager
         audioManager.mode = AudioManager.MODE_NORMAL
         val ua = intent.getStringExtra("USER_AGENT")?.takeIf { it.isNotBlank() } ?: "IPTVSmartersPro"
@@ -318,9 +294,7 @@ class PlayerActivity : AppCompatActivity() {
             .setAllowCrossProtocolRedirects(true)
             .setConnectTimeoutMs(5000)
             .setReadTimeoutMs(10000)
-
         val mediaSourceFactory = DefaultMediaSourceFactory(httpDataSourceFactory)
-
         player = ExoPlayer.Builder(this, renderersFactory)
             .setMediaSourceFactory(mediaSourceFactory)
             .setTrackSelector(trackSelector)
@@ -342,12 +316,11 @@ class PlayerActivity : AppCompatActivity() {
                             retryCount = 0
                         }
                     }
-
                     override fun onPlayerError(error: PlaybackException) {
         val causeMsg = error.cause?.toString() ?: ""
         android.util.Log.e("OsirisVideoDebug", "ERR ${error.errorCode} cause=$causeMsg")
         android.util.Log.e("OsirisVideoDebug", "code=${error.errorCode} name=${error.errorCodeName} msg=${error.message}")
-        /* OsirisErrToast */ runOnUiThread { if (!isFinishing && !isDestroyed) Toast.makeText(this@PlayerActivity, "BĹ‚Ä…d strumienia: ${error.errorCodeName}", Toast.LENGTH_SHORT).show() }
+        /* OsirisErrToast */ runOnUiThread { if (!isFinishing && !isDestroyed) Toast.makeText(this@PlayerActivity, "BÄ‚â€žĂ„â€¦Ä‚ËĂ˘â€šÂ¬ÄąË‡Ă„â€šĂ˘â‚¬ĹľÄ‚ËĂ˘â€šÂ¬Ă‚Â¦d strumienia: ${error.errorCodeName}", Toast.LENGTH_SHORT).show() }
         ensureVideoSurfaceVisible()
                         when (error.errorCode) {
                             PlaybackException.ERROR_CODE_BEHIND_LIVE_WINDOW -> {
@@ -383,7 +356,6 @@ class PlayerActivity : AppCompatActivity() {
                 val forceStart = intent.getBooleanExtra("FORCE_START_POS", false)
                 val forcedStartMs = intent.getLongExtra("START_POS_MS", 0L).coerceAtLeast(0L)
                 val resumeMs = if (forceStart) forcedStartMs else if (isResumeRecapEnabled()) loadResumeMinusOneMinMs() else 0L
-
                 if (resumeMs > 0L) showResumeRecapBanner(resumeMs, intent.getStringExtra("PREV_EP_URL")?.trim().orEmpty())
                 mainResumeTargetMs = resumeMs
                 val prevEpUrl = intent.getStringExtra("PREV_EP_URL")?.trim().orEmpty()
@@ -461,12 +433,10 @@ class PlayerActivity : AppCompatActivity() {
                 }
                 freezeHandler.postDelayed(freezeCheck, 4000L)
             }
-
         if (isBtActive && btDelayMs > 0) {
             Toast.makeText(this, "Bluetooth audio sync: ${btDelayMs} ms", Toast.LENGTH_SHORT).show()
         }
     }
-
     override fun onPause() {
         runCatching { osirisSaveVodPosition() }
         reminderHook?.stop()
@@ -474,7 +444,6 @@ class PlayerActivity : AppCompatActivity() {
         super.onPause()
         player?.playWhenReady = false
     }
-
     override fun onResume() {
         osirisPlaybackActive = true
         runCatching { osirisRefreshShortEpg(showOverlay = true) }
@@ -488,7 +457,6 @@ super.onResume()
         ensureVideoSurfaceVisible()
         player?.playWhenReady = true
     }
-
     override fun onStop() {
         // OSIRIS_LOGO_CACHE_STOP_CLEAR (audio frozen - untouched)
         runCatching { osirisDrawerLogoCache.clear() }
@@ -514,7 +482,6 @@ super.onResume()
         player?.release()
         player = null
     }
-
     private fun markStreamBroken(streamId: String, streamUrl: String) {
         val key = if (streamId.isNotBlank()) streamId else streamUrl
         if (key.isBlank()) return
@@ -523,7 +490,6 @@ super.onResume()
         current.add(key)
         prefs.edit().putStringSet("broken_streams", current).apply()
     }
-
     private fun showTitleChip(title: String) {
         if (title.isBlank()) return
         val tv = titleChipView ?: TextView(this).apply {
@@ -545,7 +511,6 @@ super.onResume()
         epgHideHandler.removeCallbacks(titleHideRunnable)
         epgHideHandler.postDelayed(titleHideRunnable, osirisGetEpgTimeoutMs())
     }
-
     private fun showEpgBanner() {
         runCatching {
             osirisCenterOsdHandler.removeCallbacks(osirisHideCenterOsdRunnable)
@@ -557,7 +522,7 @@ super.onResume()
         tv.text = if (
             epgBannerText.isBlank() ||
             epgBannerText.startsWith((when ((resources.configuration.locales.get(0)?.language ?: java.util.Locale.getDefault().language).lowercase()) { "de" -> "Kein EPG"; "fr" -> "Pas d EPG"; "en" -> "No EPG"; else -> "Brak EPG" })) ||
-            epgBannerText.startsWith((when ((resources.configuration.locales.get(0)?.language ?: java.util.Locale.getDefault().language).lowercase()) { "de" -> "EPG-Fehler"; "fr" -> "Erreur EPG"; "en" -> "EPG error"; else -> "BĹ‚Ä…d EPG" }))
+            epgBannerText.startsWith((when ((resources.configuration.locales.get(0)?.language ?: java.util.Locale.getDefault().language).lowercase()) { "de" -> "EPG-Fehler"; "fr" -> "Erreur EPG"; "en" -> "EPG error"; else -> "BÄ‚â€žĂ„â€¦Ä‚ËĂ˘â€šÂ¬ÄąË‡Ă„â€šĂ˘â‚¬ĹľÄ‚ËĂ˘â€šÂ¬Ă‚Â¦d EPG" }))
         ) {
             (when ((resources.configuration.locales.get(0)?.language ?: java.util.Locale.getDefault().language).lowercase()) { "de" -> "JETZT: $currentMediaTitle"; "fr" -> "MAINTENANT : $currentMediaTitle"; "en" -> "NOW: $currentMediaTitle"; else -> "TERAZ: $currentMediaTitle" })
         } else {
@@ -567,8 +532,29 @@ super.onResume()
         epgHideHandler.removeCallbacks(epgHideRunnable)
         epgHideHandler.postDelayed(epgHideRunnable, osirisGetEpgTimeoutMs())
     }
-
     override fun dispatchKeyEvent(event: KeyEvent): Boolean {
+        if (event.action == KeyEvent.ACTION_DOWN && osirisIsLiveMode() &&
+            (event.keyCode == KeyEvent.KEYCODE_BACK)) {
+            val now = android.os.SystemClock.elapsedRealtime()
+            if (osirisBackPending && (now - osirisLastBackMs) <= 650L) {
+                osirisBackHandler.removeCallbacks(osirisOpenDrawerRunnable)
+                osirisBackPending = false
+                osirisLastBackMs = 0L
+                runCatching { osirisCloseChannelDrawer() }
+                finish()
+                return true
+            }
+            osirisLastBackMs = now
+            if (osirisDrawerOpen) {
+                osirisBackPending = false
+                osirisCloseChannelDrawer()
+                return true
+            }
+            osirisBackPending = true
+            osirisBackHandler.removeCallbacks(osirisOpenDrawerRunnable)
+            osirisBackHandler.postDelayed(osirisOpenDrawerRunnable, 260L)
+            return true
+        }
         if (event.action == KeyEvent.ACTION_DOWN && (event.keyCode == KeyEvent.KEYCODE_DPAD_CENTER || event.keyCode == KeyEvent.KEYCODE_ENTER)) {
             val focused = currentFocus
             if (focused?.tag == "osiris_fav_hud_v2") {
@@ -595,11 +581,6 @@ super.onResume()
                 when (event.keyCode) {
                     KeyEvent.KEYCODE_BACK -> {
                         osirisCloseChannelDrawer()
-                        osirisApplyLiveDrawerPolicy(false)
-                        if (osirisIsLiveMode()) {
-                            osirisExitLiveToMenu()
-                            return true
-                        }
                         return true
                     }
                     KeyEvent.KEYCODE_DPAD_DOWN -> {
@@ -646,10 +627,11 @@ super.onResume()
                     if (cached != null && cached.streamId == curSid && (cached.now.isNotBlank() || cached.next.isNotBlank())) {
                         val lines = buildList {
                             if (cached.now.isNotBlank()) { val rem = osirisFormatRemainingMin(cached.stopEpochMs); add(if (rem.isNotEmpty()) "TERAZ: ${cached.now} ($rem)" else "TERAZ: ${cached.now}") }
-                            if (cached.next.isNotBlank()) add("NASTÄPNIE: ${cached.next}")
+                            if (cached.next.isNotBlank()) add("NASTĘPNIE: ${cached.next}")
                         }
                         if (lines.isNotEmpty()) {
-                            epgBannerText = lines.joinToString("\n")
+                            epgBannerText = osirisFixMojibake(lines.joinToString("\n")
+)
                         }
                     }
                     runCatching { showEpgBanner() }
@@ -672,12 +654,6 @@ super.onResume()
                 KeyEvent.KEYCODE_BACK -> {
                         if (osirisDrawerOpen) {
                             osirisCloseChannelDrawer()
-                            osirisApplyLiveDrawerPolicy(false)
-                            return true
-                        }
-                        if (osirisIsLiveMode()) {
-                            osirisOpenChannelDrawer()
-                            osirisApplyLiveDrawerPolicy(true)
                             return true
                         }
                         finish()
@@ -695,7 +671,6 @@ super.onResume()
         val causeMsg = error.cause?.message.orEmpty()
         val hostMatch = Regex("""/(\d+\.\d+\.\d+\.\d+:\d+)""").find(causeMsg)?.groupValues?.get(1)
             ?: Regex("""https?://([^/]+)""").find(currentUrl)?.groupValues?.get(1).orEmpty()
-
         if (!triedM3u8Fallback && currentUrl.contains(".ts")) {
             triedM3u8Fallback = true
             val altUrl = currentUrl.replace(".ts", ".m3u8")
@@ -732,23 +707,18 @@ super.onResume()
         if (ch.isBlank()) return pr
         if (pr.isBlank()) return ch
         if (pr.startsWith(ch, ignoreCase = true)) return pr
-        return "$ch â€” $pr"
+        return "$ch Ă„â€šĂ‹ÂÄ‚ËĂ˘â‚¬ĹˇĂ‚Â¬Ä‚ËĂ˘â€šÂ¬ÄąÄ„ $pr"
     }
-
     private fun isBackupEpgEntry(name: String): Boolean {
         val n = name.lowercase().trim()
         return Regex("""(\s+|[-_/(\[])(b|backup|zapapas|rezerw|alt|mirror)(\s*|[-_)\]]|$)""").containsMatchIn(n)
     }
-
-
-
     private fun loadAndShowEpg(streamUrl: String, streamIdExtra: String) {
         val isBackupVariantTitle = Regex("""(\s+|[-_/(\[])(b|backup|zapapas|rezerw|alt|mirror)(\s*|[-_)\]]|$)""", RegexOption.IGNORE_CASE).containsMatchIn(currentMediaTitle)
         if (isBackupVariantTitle) { epgBannerText = ""; return }
         val resolvedId = streamIdExtra.ifBlank {
             Regex("""/(\d+)\.(ts|m3u8)(\?.*)?$""").find(streamUrl)?.groupValues?.get(1).orEmpty()
         }
-
         val tv = TextView(this).apply {
             setBackgroundColor(Color.parseColor("#E6000000"))
             setTextColor(Color.WHITE)
@@ -769,21 +739,20 @@ super.onResume()
         }
         addContentView(tv, lp)
         epgBannerView = tv
-
         if (streamUrl.contains("/movie/") || streamUrl.contains("/series/")) {
-            epgBannerText = (when ((resources.configuration.locales.get(0)?.language ?: java.util.Locale.getDefault().language).lowercase()) { "de" -> "JETZT: $currentMediaTitle"; "fr" -> "MAINTENANT : $currentMediaTitle"; "en" -> "NOW: $currentMediaTitle"; else -> "TERAZ: $currentMediaTitle" })
+            epgBannerText = osirisFixMojibake((when ((resources.configuration.locales.get(0)?.language ?: java.util.Locale.getDefault().language).lowercase()) { "de" -> "JETZT: $currentMediaTitle"; "fr" -> "MAINTENANT : $currentMediaTitle"; "en" -> "NOW: $currentMediaTitle"; else -> "TERAZ: $currentMediaTitle" })
+)
             return
         }
-
         val prefs = getSharedPreferences("osiris_auth_prefs", MODE_PRIVATE)
         val server = prefs.getString("server_url", "")?.trim()?.trimEnd('/').orEmpty()
         val user = prefs.getString("username", "")?.trim().orEmpty()
         val pass = prefs.getString("password", "")?.trim().orEmpty()
         if (server.isBlank() || user.isBlank() || pass.isBlank() || resolvedId.isBlank()) {
-            epgBannerText = (when ((resources.configuration.locales.get(0)?.language ?: java.util.Locale.getDefault().language).lowercase()) { "de" -> "Keine EPG-/Kontodaten"; "fr" -> "Pas de donnĂ©es EPG/compte"; "en" -> "No EPG/account data"; else -> "Brak danych EPG/konta" })
+            epgBannerText = osirisFixMojibake((when ((resources.configuration.locales.get(0)?.language ?: java.util.Locale.getDefault().language).lowercase()) { "de" -> "Keine EPG-/Kontodaten"; "fr" -> "Pas de donnÄ‚â€žĂ˘â‚¬ĹˇÄ‚â€šĂ‚Â©es EPG/compte"; "en" -> "No EPG/account data"; else -> "Brak danych EPG/konta" })
+)
             return
         }
-
         Thread {
             try {
                 fun fetchJson(u: String): String {
@@ -794,7 +763,6 @@ super.onResume()
                     return conn.inputStream.bufferedReader(Charsets.UTF_8).use { it.readText() }
                         .also { conn.disconnect() }
                 }
-
                 fun decodeB64(raw: String): String {
                     if (raw.isBlank()) return ""
                     return try {
@@ -803,11 +771,9 @@ super.onResume()
                         raw
                     }
                 }
-
                 val timeFmt = SimpleDateFormat("HH:mm", Locale.getDefault())
                 val sdf = SimpleDateFormat("yyyy-MM-dd HH:mm:ss", Locale.getDefault())
                 val nowSec = System.currentTimeMillis() / 1000L
-
                 fun parseSec(obj: JSONObject, tsKey: String, strKey: String): Long {
                     obj.optString(tsKey, "").trim().toLongOrNull()?.let {
                         return if (it > 10_000_000_000L) it / 1000L else it
@@ -820,7 +786,6 @@ super.onResume()
                     }
                     return 0L
                 }
-
                 val neighborLines = mutableListOf<String>()
                 try {
                     val streamsArr = JSONArray(
@@ -845,11 +810,9 @@ super.onResume()
                         }
                     }
                 } catch (_: Exception) { android.util.Log.w("OsirisCatch", "PlayerActivity.kt#2") }
-
                 val epgArr = JSONObject(
                     fetchJson("$server/player_api.php?username=$user&password=$pass&action=get_short_epg&stream_id=$resolvedId&limit=8")
                 ).optJSONArray("epg_listings")
-
                 data class Entry(val title: String, val startSec: Long, val endSec: Long)
                 val entries = mutableListOf<Entry>()
                 if (epgArr != null) {
@@ -866,38 +829,36 @@ super.onResume()
                         )
                     }
                 }
-
                 val sorted = entries.sortedBy { it.startSec }
                 val curIdx = sorted.indexOfFirst { it.startSec <= nowSec && nowSec < it.endSec }
                     .let { if (it >= 0) it else sorted.indexOfFirst { it.endSec >= nowSec }.coerceAtLeast(0) }
-
                 val out = mutableListOf<String>()
                 if (sorted.isNotEmpty()) {
                     val cur = sorted[curIdx]
                     val leftMin = if (cur.endSec > nowSec) ((cur.endSec - nowSec) / 60L) else 0L
-                    val leftStr = if (leftMin > 0) " â€˘ zostaĹ‚o $leftMin min" else ""
+                    val leftStr = if (leftMin > 0) " Ă„â€šĂ‹ÂÄ‚ËĂ˘â‚¬ĹˇĂ‚Â¬Ä‚â€ąĂ‚Â zostaÄ‚â€žĂ„â€¦Ä‚ËĂ˘â€šÂ¬ÄąË‡o $leftMin min" else ""
                     val sTxt = if (cur.startSec > 0) timeFmt.format(Date(cur.startSec * 1000L)) else ""
                     val eTxt = if (cur.endSec > 0) timeFmt.format(Date(cur.endSec * 1000L)) else ""
                     out.add("TERAZ ($sTxt-$eTxt)$leftStr: ${cur.title}")
                     sorted.drop(curIdx + 1).take(2).forEachIndexed { i, item ->
                         val ns = if (item.startSec > 0) timeFmt.format(Date(item.startSec * 1000L)) else ""
                         val ne = if (item.endSec > 0) timeFmt.format(Date(item.endSec * 1000L)) else ""
-                        out.add("${if (i == 0) "NASTEPNIE" else "POTEM"} ($ns-$ne): ${item.title}")
+                        out.add("${if (i == 0) "NASTĘPNIE" else "POTEM"} ($ns-$ne): ${item.title}")
                     }
                 } else {
                     out.add(formatEpgLineWithChannel(currentMediaTitle, "Brak EPG dla kanalu $resolvedId"))
                 }
-
-                epgBannerText = out.joinToString("\n")
+                epgBannerText = osirisFixMojibake(out.joinToString("\n")
+)
                 runOnUiThread {
                     if (epgBannerView?.visibility == View.VISIBLE) epgBannerView?.text = epgBannerText
                 }
             } catch (e: Exception) {
-                epgBannerText = osirisPlayerStr("epg_err", e.message.orEmpty())
+                epgBannerText = osirisFixMojibake(osirisPlayerStr("epg_err", e.message.orEmpty())
+)
             }
         }.start()
     }
-
     private fun resolveTitleFromApi(streamUrl: String, streamId: String) {
         if (streamId.isBlank()) return
         val prefs = getSharedPreferences("osiris_auth_prefs", MODE_PRIVATE)
@@ -905,7 +866,6 @@ super.onResume()
         val user = prefs.getString("username", "")?.trim().orEmpty()
         val pass = prefs.getString("password", "")?.trim().orEmpty()
         if (server.isBlank() || user.isBlank() || pass.isBlank()) return
-
         Thread {
             try {
                 val action = when {
@@ -949,7 +909,8 @@ super.onResume()
                         if (epgBannerView?.visibility == View.VISIBLE &&
                             (epgBannerText.startsWith(osirisPlayerStr("now_prefix")) || epgBannerText.startsWith((when ((resources.configuration.locales.get(0)?.language ?: java.util.Locale.getDefault().language).lowercase()) { "de" -> "Kein EPG"; "fr" -> "Pas d EPG"; "en" -> "No EPG"; else -> "Brak EPG" })))
                         ) {
-                            epgBannerText = osirisPlayerStr("now_line", title)
+                            epgBannerText = osirisFixMojibake(osirisPlayerStr("now_line", title)
+)
                             epgBannerView?.text = epgBannerText
                         }
                     }
@@ -957,7 +918,6 @@ super.onResume()
             } catch (_: Exception) { android.util.Log.w("OsirisCatch", "PlayerActivity.kt#3") }
         }.start()
     }
-
     private var isPlayingRecapClips: Boolean = false
     private var mainResumeTargetMs: Long = 0L
     private var resumePrefsKey: String = ""
@@ -968,7 +928,6 @@ super.onResume()
             mainHandler.postDelayed(this, 5000L)
         }
     }
-
     private fun buildRecapMediaItems(
         streamUrl: String,
         resumeMs: Long,
@@ -998,7 +957,6 @@ super.onResume()
         }
         return items
     }
-
     private fun skipRecapToMain(exo: ExoPlayer?) {
         val e = exo ?: return
         if (!isPlayingRecapClips) return
@@ -1008,10 +966,8 @@ super.onResume()
         e.prepare()
         e.playWhenReady = true
     }
-
     private fun isVodOrSeries(url: String): Boolean =
         url.contains("/movie/") || url.contains("/series/")
-
     private fun buildResumeKey(streamUrl: String, streamId: String): String {
         val cleanUrl = streamUrl.substringBefore("?").trim()
         val idFromUrl = Regex("""/(\d+)\.[a-zA-Z0-9]+$""").find(cleanUrl)?.groupValues?.get(1).orEmpty()
@@ -1028,7 +984,6 @@ super.onResume()
         }
         return prefix + base
     }
-
     private fun saveResumePosition(exo: ExoPlayer?) {
         val e = exo ?: return
         if (resumePrefsKey.isBlank() || currentStreamUrl.isBlank()) return
@@ -1046,7 +1001,6 @@ super.onResume()
         prefs.putLong("${k}_ts", System.currentTimeMillis())
         prefs.apply()
     }
-
     private fun loadResumeMinusOneMinMs(): Long {
         if (resumePrefsKey.isBlank() || currentStreamUrl.isBlank()) return 0L
         val prefs = getSharedPreferences("osiris_resume_prefs", Context.MODE_PRIVATE)
@@ -1054,25 +1008,22 @@ super.onResume()
         if (savedPos <= 5_000L) return 0L
         return (savedPos - 60_000L).coerceAtLeast(0L)
     }
-
     private fun showResumeRecapBanner(resumeMs: Long, prevEpUrl: String) {
         return
         val min = resumeMs / 60_000L
         val sec = (resumeMs % 60_000L) / 1000L
-        val fromPrev = if (prevEpUrl.isNotBlank()) " â€˘ z poprzedniego odcinka" else ""
-        val msg = "WczeĹ›niej$fromPrev â€˘ Wznawiam ${min}m ${sec}s (-60s)"
+        val fromPrev = if (prevEpUrl.isNotBlank()) " Ă„â€šĂ‹ÂÄ‚ËĂ˘â‚¬ĹˇĂ‚Â¬Ä‚â€ąĂ‚Â z poprzedniego odcinka" else ""
+        val msg = "WCZESNIEJ$fromPrev Ă„â€šĂ‹ÂÄ‚ËĂ˘â‚¬ĹˇĂ‚Â¬Ä‚â€ąĂ‚Â Wznawiam ${min}m ${sec}s (-60s)"
         runOnUiThread {
             showTitleChip(currentMediaTitle)
-            epgBannerText = msg
+            epgBannerText = osirisFixMojibake(msg)
             showEpgBanner()
         }
     }
-
     private fun isResumeRecapEnabled(): Boolean {
         val prefs = getSharedPreferences("osiris_player_prefs", Context.MODE_PRIVATE)
         return prefs.getBoolean("resume_recap_enabled", true)
     }
-
     private fun attachTimeBarScrub(view: PlayerView, badge: TextView) {
         val timeBar = view.findViewById<DefaultTimeBar>(androidx.media3.ui.R.id.exo_progress) ?: return
         timeBar.addListener(object : TimeBar.OnScrubListener {
@@ -1081,12 +1032,10 @@ super.onResume()
                 badge.text = formatScrubTime(position, player?.duration ?: 0L)
                 badge.visibility = View.VISIBLE
             }
-
             override fun onScrubMove(bar: TimeBar, position: Long) {
                 if (!osirisIsLiveMode()) view.showController()
                 badge.text = formatScrubTime(position, player?.duration ?: 0L)
             }
-
             override fun onScrubStop(bar: TimeBar, position: Long, canceled: Boolean) {
                 badge.visibility = View.GONE
                 if (!canceled && position >= 0L) {
@@ -1095,12 +1044,10 @@ super.onResume()
             }
         })
     }
-
     private fun formatScrubTime(posMs: Long, durMs: Long): String {
         val cur = fmtClock(posMs.coerceAtLeast(0L))
         return if (durMs > 0L) "$cur / ${fmtClock(durMs)}" else cur
     }
-
     private fun fmtClock(ms: Long): String {
         val totalSec = ms / 1000L
         val h = totalSec / 3600L
@@ -1108,20 +1055,18 @@ super.onResume()
         val s = totalSec % 60L
         return if (h > 0L) String.format("%d:%02d:%02d", h, m, s) else String.format("%02d:%02d", m, s)
     }
-
     fun askMediaAssistant(question: String, currentTitle: String) {
         val cleanTitle = currentTitle.trim().ifBlank { intent?.getStringExtra("title").orEmpty().trim() }
         if (cleanTitle.isBlank()) return
         mediaAssistantHook?.ask(question, cleanTitle)
     }
-
     // OsirisTrackDialogsV1
     private fun showTracksMenuDialog() {
         val exo = player ?: return
         val audioCnt = exo.currentTracks.groups.count { it.type == C.TRACK_TYPE_AUDIO && it.length > 0 }
         val textCnt  = exo.currentTracks.groups.count { it.type == C.TRACK_TYPE_TEXT && it.length > 0 }
         android.util.Log.i("OsirisTrackInfo", "audioGroups=$audioCnt textGroups=$textCnt")
-        val options = arrayOf("ĹšcieĹĽka audio ($audioCnt)", "Napisy ($textCnt)")
+        val options = arrayOf("Ä‚â€žĂ„â€¦Ă„Ä…Ă‹â€ˇcieÄ‚â€žĂ„â€¦Ä‚â€žĂ‹ĹĄka audio ($audioCnt)", "Napisy ($textCnt)")
         AlertDialog.Builder(this)
             .setTitle(osirisPlayerStr("audio_subs_title"))
             .setItems(options) { _, which ->
@@ -1129,7 +1074,6 @@ super.onResume()
             }
 .create().also { osirisApplyCalmDialogStyle(it); it.show() }
     }
-
     private fun showAudioTrackDialog() {
         val exo = player ?: return
         val groups = exo.currentTracks.groups.filter { it.type == C.TRACK_TYPE_AUDIO && it.length > 0 }
@@ -1158,7 +1102,6 @@ super.onResume()
             }
 .create().also { osirisApplyCalmDialogStyle(it); it.show() }
     }
-
     private fun showSubtitleTrackDialog() {
         val exo = player ?: return
         val rawGroups = exo.currentTracks.groups.filter { it.type == C.TRACK_TYPE_TEXT && it.length > 0 }
@@ -1174,7 +1117,7 @@ super.onResume()
                 val key = "${(f.language ?: "und").lowercase()}|${(f.label ?: "").lowercase()}|${f.selectionFlags}|${f.roleFlags}"
                 seenKeys.add(key)
             } // OsirisSubDedupV1
-        val labels = mutableListOf("WyĹ‚Ä…cz napisy")
+        val labels = mutableListOf("WyÄ‚â€žĂ„â€¦Ä‚ËĂ˘â€šÂ¬ÄąË‡Ă„â€šĂ˘â‚¬ĹľÄ‚ËĂ˘â€šÂ¬Ă‚Â¦cz napisy")
         groups.forEachIndexed { idx, g ->
             val fmt = g.getTrackFormat(0)
             val lang = fmt.language ?: "und"
@@ -1201,10 +1144,8 @@ super.onResume()
             }
 .create().also { osirisApplyCalmDialogStyle(it); it.show() }
     }
-
 // OsirisResumePromptV3
 private var resumeChoiceShown = false
-
 private fun formatResumeClock(ms: Long): String {
     val secTotal = (ms / 1000L).coerceAtLeast(0L)
     val h = secTotal / 3600L
@@ -1212,7 +1153,6 @@ private fun formatResumeClock(ms: Long): String {
     val s = secTotal % 60L
     return if (h > 0L) String.format("%d:%02d:%02d", h, m, s) else String.format("%02d:%02d", m, s)
 }
-
 private fun showResumeChoiceDialogIfNeeded(exo: ExoPlayer) {
     if (resumeChoiceShown || resumePrefsKey.isBlank()) return
     if (intent?.getBooleanExtra("osiris_resume_choice_done", false) == true) {
@@ -1241,7 +1181,7 @@ private fun showResumeChoiceDialogIfNeeded(exo: ExoPlayer) {
             exo.play()
             dlg.dismiss()
         }
-        .setNegativeButton("Od poczÄ…tku") { dlg, _ ->
+        .setNegativeButton("Od poczatku") { dlg, _ ->
             resumeSeekApplied = true
             mainResumeTargetMs = 0L
             prefs.edit()
@@ -1257,10 +1197,8 @@ private fun showResumeChoiceDialogIfNeeded(exo: ExoPlayer) {
         .setCancelable(false)
 .create().also { osirisApplyCalmDialogStyle(it); it.show() }
 }
-
     // OsirisResumePromptV4
     private var resumePromptShownV4 = false
-
     private fun formatClockV4(ms: Long): String {
         val sec = (ms / 1000L).coerceAtLeast(0L)
         val h = sec / 3600L
@@ -1268,7 +1206,6 @@ private fun showResumeChoiceDialogIfNeeded(exo: ExoPlayer) {
         val s = sec % 60L
         return if (h > 0L) String.format("%d:%02d:%02d", h, m, s) else String.format("%02d:%02d", m, s)
     }
-
     private fun showResumeChoiceDialogV4(exo: ExoPlayer) {
         return
         if (resumePromptShownV4 || resumePrefsKey.isBlank()) return
@@ -1288,7 +1225,7 @@ private fun showResumeChoiceDialogIfNeeded(exo: ExoPlayer) {
                 exo.play()
                 dlg.dismiss()
             }
-            .setNegativeButton("Od poczÄ…tku") { dlg, _ ->
+            .setNegativeButton("Od poczatku") { dlg, _ ->
                 resumeSeekApplied = true
                 mainResumeTargetMs = 0L
                 prefs.edit()
@@ -1304,7 +1241,6 @@ private fun showResumeChoiceDialogIfNeeded(exo: ExoPlayer) {
             .setCancelable(false)
 .create().also { osirisApplyCalmDialogStyle(it); it.show() }
     }
-
     // OsirisPlayerI18nV1
     private fun osirisPlayerStr(key: String, a: String = "", b: String = ""): String {
         val code = runCatching {
@@ -1315,21 +1251,21 @@ private fun showResumeChoiceDialogIfNeeded(exo: ExoPlayer) {
         }.getOrDefault("en")
         val tpl = when (key) {
             "ts_fallback" -> when (code) {
-                "pl" -> "BĹ‚Ä…d .ts ({0}) â€” prĂłbujÄ™ .m3u8"
-                "de" -> ".ts-Fehler ({0}) â€” versuche .m3u8"
-                "fr" -> "Erreur .ts ({0}) â€” essai .m3u8"
-                "es" -> "Error .ts ({0}) â€” probando .m3u8"
-                "ar" -> "??? .ts ({0}) â€” ???? ????? .m3u8"
-                "ja" -> ".ts??â€”({0})â€” .m3u8 ????"
-                else -> ".ts error ({0}) â€” trying .m3u8"
+                "pl" -> "BÄ‚â€žĂ„â€¦Ä‚ËĂ˘â€šÂ¬ÄąË‡Ă„â€šĂ˘â‚¬ĹľÄ‚ËĂ˘â€šÂ¬Ă‚Â¦d .ts ({0}) Ă„â€šĂ‹ÂÄ‚ËĂ˘â‚¬ĹˇĂ‚Â¬Ä‚ËĂ˘â€šÂ¬ÄąÄ„ prÄ‚â€žĂ˘â‚¬ĹˇĂ„Ä…Ă˘â‚¬ĹˇbujĂ„â€šĂ˘â‚¬ĹľÄ‚ËĂ˘â‚¬ĹľĂ‹Â .m3u8"
+                "de" -> ".ts-Fehler ({0}) Ă„â€šĂ‹ÂÄ‚ËĂ˘â‚¬ĹˇĂ‚Â¬Ä‚ËĂ˘â€šÂ¬ÄąÄ„ versuche .m3u8"
+                "fr" -> "Erreur .ts ({0}) Ă„â€šĂ‹ÂÄ‚ËĂ˘â‚¬ĹˇĂ‚Â¬Ä‚ËĂ˘â€šÂ¬ÄąÄ„ essai .m3u8"
+                "es" -> "Error .ts ({0}) Ă„â€šĂ‹ÂÄ‚ËĂ˘â‚¬ĹˇĂ‚Â¬Ä‚ËĂ˘â€šÂ¬ÄąÄ„ probando .m3u8"
+                "ar" -> "??? .ts ({0}) Ă„â€šĂ‹ÂÄ‚ËĂ˘â‚¬ĹˇĂ‚Â¬Ä‚ËĂ˘â€šÂ¬ÄąÄ„ ???? ????? .m3u8"
+                "ja" -> ".ts??Ă„â€šĂ‹ÂÄ‚ËĂ˘â‚¬ĹˇĂ‚Â¬Ä‚ËĂ˘â€šÂ¬ÄąÄ„({0})Ă„â€šĂ‹ÂÄ‚ËĂ˘â‚¬ĹˇĂ‚Â¬Ä‚ËĂ˘â€šÂ¬ÄąÄ„ .m3u8 ????"
+                else -> ".ts error ({0}) Ă„â€šĂ‹ÂÄ‚ËĂ˘â‚¬ĹˇĂ‚Â¬Ä‚ËĂ˘â€šÂ¬ÄąÄ„ trying .m3u8"
             }
             "epg_err" -> when (code) {
-                "pl" -> "BĹ‚Ä…d EPG: {0}"
+                "pl" -> "BÄ‚â€žĂ„â€¦Ä‚ËĂ˘â€šÂ¬ÄąË‡Ă„â€šĂ˘â‚¬ĹľÄ‚ËĂ˘â€šÂ¬Ă‚Â¦d EPG: {0}"
                 "de" -> "EPG-Fehler: {0}"
                 "fr" -> "Erreur EPG : {0}"
                 "es" -> "Error de EPG: {0}"
                 "ar" -> "??? EPG: {0}"
-                "ja" -> "EPG??â€”: {0}"
+                "ja" -> "EPG??Ă„â€šĂ‹ÂÄ‚ËĂ˘â‚¬ĹˇĂ‚Â¬Ä‚ËĂ˘â€šÂ¬ÄąÄ„: {0}"
                 else -> "EPG error: {0}"
             }
             "no_stream_url" -> when (code) {
@@ -1338,7 +1274,7 @@ private fun showResumeChoiceDialogIfNeeded(exo: ExoPlayer) {
                 "fr" -> "URL de flux manquante"
                 "es" -> "Falta la URL del flujo"
                 "ar" -> "????? ???? ??? ?????"
-                "ja" -> "???â€”?URL??????"
+                "ja" -> "???Ă„â€šĂ‹ÂÄ‚ËĂ˘â‚¬ĹˇĂ‚Â¬Ä‚ËĂ˘â€šÂ¬ÄąÄ„?URL??????"
                 else -> "Missing stream URL"
             }
             "now_prefix" -> when (code) {
@@ -1360,16 +1296,16 @@ private fun showResumeChoiceDialogIfNeeded(exo: ExoPlayer) {
                 else -> "NOW: {0}"
             }
             "audio_subs_title" -> when (code) {
-                "pl" -> "DĹşwiÄ™k i napisy"
+                "pl" -> "DÄ‚â€žĂ„â€¦Ă„Ä…ÄąĹźwiĂ„â€šĂ˘â‚¬ĹľÄ‚ËĂ˘â‚¬ĹľĂ‹Âk i napisy"
                 "de" -> "Audio und Untertitel"
                 "fr" -> "Audio et sous-titres"
-                "es" -> "Audio y subtĂ­tulos"
+                "es" -> "Audio y subtÄ‚â€žĂ˘â‚¬ĹˇÄ‚â€šĂ‚Â­tulos"
                 "ar" -> "????? ????????"
                 "ja" -> "?????"
                 else -> "Audio and subtitles"
             }
             "no_audio_tracks" -> when (code) {
-                "pl" -> when (code) { "de" -> "Keine Tonspuren"; "fr" -> "Aucune piste audio"; "en" -> "No audio tracks"; else -> "Brak Ĺ›cieĹĽek audio" }
+                "pl" -> when (code) { "de" -> "Keine Tonspuren"; "fr" -> "Aucune piste audio"; "en" -> "No audio tracks"; else -> "Brak Ä‚â€žĂ„â€¦Ä‚ËĂ˘â€šÂ¬ÄąĹşcieÄ‚â€žĂ„â€¦Ä‚â€žĂ‹ĹĄek audio" }
                 "de" -> "Keine Tonspuren"
                 "fr" -> "Aucune piste audio"
                 "es" -> "Sin pistas de audio"
@@ -1378,8 +1314,8 @@ private fun showResumeChoiceDialogIfNeeded(exo: ExoPlayer) {
                 else -> "No audio tracks"
             }
             "select_audio_title" -> when (code) {
-                "pl" -> "Wybierz Ĺ›cieĹĽkÄ™ audio"
-                "de" -> "Tonspur wĂ¤hlen"
+                "pl" -> "Wybierz Ä‚â€žĂ„â€¦Ä‚ËĂ˘â€šÂ¬ÄąĹşcieÄ‚â€žĂ„â€¦Ä‚â€žĂ‹ĹĄkĂ„â€šĂ˘â‚¬ĹľÄ‚ËĂ˘â‚¬ĹľĂ‹Â audio"
+                "de" -> "Tonspur wÄ‚â€žĂ˘â‚¬ĹˇÄ‚â€šĂ‚Â¤hlen"
                 "fr" -> "Choisir la piste audio"
                 "es" -> "Elegir pista de audio"
                 "ar" -> "???? ?????? ??????"
@@ -1388,15 +1324,15 @@ private fun showResumeChoiceDialogIfNeeded(exo: ExoPlayer) {
             }
             "select_subs_title" -> when (code) {
                 "pl" -> "Wybierz napisy"
-                "de" -> "Untertitel wĂ¤hlen"
+                "de" -> "Untertitel wÄ‚â€žĂ˘â‚¬ĹˇÄ‚â€šĂ‚Â¤hlen"
                 "fr" -> "Choisir les sous-titres"
-                "es" -> "Elegir subtĂ­tulos"
+                "es" -> "Elegir subtÄ‚â€žĂ˘â‚¬ĹˇÄ‚â€šĂ‚Â­tulos"
                 "ar" -> "???? ???????"
                 "ja" -> "?????"
                 else -> "Select subtitles"
             }
             "resume_title" -> when (code) {
-                "pl" -> "KontynuowaÄ‡ oglÄ…danie?"
+                "pl" -> "KontynuowaĂ„â€šĂ˘â‚¬ĹľÄ‚ËĂ˘â€šÂ¬Ă‹â€ˇ oglĂ„â€šĂ˘â‚¬ĹľÄ‚ËĂ˘â€šÂ¬Ă‚Â¦danie?"
                 "de" -> "Wiedergabe fortsetzen?"
                 "fr" -> "Reprendre la lecture ?"
                 "es" -> "?Continuar viendo?"
@@ -1407,18 +1343,16 @@ private fun showResumeChoiceDialogIfNeeded(exo: ExoPlayer) {
             "resume_stopped_at" -> when (code) {
                 "pl" -> "Zatrzymano na: {0}"
                 "de" -> "Gestoppt bei: {0}"
-                "fr" -> "ArretĂ© a : {0}"
+                "fr" -> "ArretÄ‚â€žĂ˘â‚¬ĹˇÄ‚â€šĂ‚Â© a : {0}"
                 "es" -> "Detenido en: {0}"
                 "ar" -> "?? ??????? ???: {0}"
                 "ja" -> "????: {0}"
                 else -> "Stopped at: {0}"
             }
-
             else -> "{0}"
         }
         return tpl.replace("{0}", a).replace("{1}", b)
     }
-
     // OsirisDialogPolish
     private fun osirisStyleDialog(dlg: android.app.AlertDialog?) {
         val dialog = dlg ?: return
@@ -1465,7 +1399,6 @@ private fun showResumeChoiceDialogIfNeeded(exo: ExoPlayer) {
             }
         }
     }
-
     // OsirisHistoryRecordV1
     private fun osirisRecordHistoryOnStart() {
         val url = intent?.getStringExtra("STREAM_URL")?.trim().orEmpty()
@@ -1473,7 +1406,6 @@ private fun showResumeChoiceDialogIfNeeded(exo: ExoPlayer) {
         val titleExtra = intent?.getStringExtra("STREAM_TITLE")?.trim().orEmpty()
         val typeExtra = intent?.getStringExtra("STREAM_TYPE")?.trim().orEmpty()
         if (url.isBlank() && idExtra.isBlank()) return
-
         val inferredType = when {
             typeExtra.isNotBlank() -> typeExtra.lowercase()
             url.contains("/live/", ignoreCase = true) -> "live"
@@ -1484,13 +1416,11 @@ private fun showResumeChoiceDialogIfNeeded(exo: ExoPlayer) {
             Regex("""/(?:live|movie|series)/[^/]+/[^/]+/([^/?#.]+)""").find(url)?.groupValues?.get(1).orEmpty()
         }
         val title = titleExtra.ifBlank {
-            url.substringAfterLast('/').substringBefore('?').ifBlank { inferredId.ifBlank { "MateriaĹ‚" } }
+            url.substringAfterLast('/').substringBefore('?').ifBlank { inferredId.ifBlank { "MateriaÄ‚â€žĂ„â€¦Ä‚ËĂ˘â€šÂ¬ÄąË‡" } }
         }
-
         val sp = getSharedPreferences("osiris_history_prefs", android.content.Context.MODE_PRIVATE)
         val arr = runCatching { org.json.JSONArray(sp.getString("history_entries_json", "[]") ?: "[]") }.getOrElse { org.json.JSONArray() }
         val out = org.json.JSONArray()
-
         val entry = org.json.JSONObject().apply {
             put("id", inferredId)
             put("title", title)
@@ -1499,7 +1429,6 @@ private fun showResumeChoiceDialogIfNeeded(exo: ExoPlayer) {
             put("ts", System.currentTimeMillis())
         }
         out.put(entry)
-
         for (i in 0 until arr.length()) {
             val o = arr.optJSONObject(i) ?: continue
             val oUrl = o.optString("url", "")
@@ -1509,11 +1438,9 @@ private fun showResumeChoiceDialogIfNeeded(exo: ExoPlayer) {
         }
         sp.edit().putString("history_entries_json", out.toString()).apply()
     }
-
     // OsirisRecTimeshiftV1
     @Volatile private var osirisRecActive = false
     private var osirisRecThread: Thread? = null
-
     private fun osirisToggleRecordStream() {
         val url = intent?.getStringExtra("STREAM_URL")?.trim().orEmpty()
         if (url.isBlank()) {
@@ -1529,7 +1456,6 @@ private fun showResumeChoiceDialogIfNeeded(exo: ExoPlayer) {
         val outFile = java.io.File(dir, "osiris_rec_${System.currentTimeMillis()}.ts")
         osirisRecActive = true
         android.widget.Toast.makeText(this, "Nagrywanie: ${outFile.name}", android.widget.Toast.LENGTH_SHORT).show()
-
         osirisRecThread = Thread {
             var conn: java.net.HttpURLConnection? = null
             var fos: java.io.FileOutputStream? = null
@@ -1542,7 +1468,7 @@ private fun showResumeChoiceDialogIfNeeded(exo: ExoPlayer) {
                 conn.connect()
                 if (conn.responseCode !in 200..299) {
                     runOnUiThread {
-                        android.widget.Toast.makeText(this, "Nagrywanie bĹ‚Ä…d HTTP ${conn?.responseCode}", android.widget.Toast.LENGTH_SHORT).show()
+                        android.widget.Toast.makeText(this, "Nagrywanie bÄ‚â€žĂ„â€¦Ä‚ËĂ˘â€šÂ¬ÄąË‡Ă„â€šĂ˘â‚¬ĹľÄ‚ËĂ˘â€šÂ¬Ă‚Â¦d HTTP ${conn?.responseCode}", android.widget.Toast.LENGTH_SHORT).show()
                     }
                     return@Thread
                 }
@@ -1570,7 +1496,6 @@ private fun showResumeChoiceDialogIfNeeded(exo: ExoPlayer) {
             }
         }.also { it.isDaemon = true; it.start() }
     }
-
     private fun osirisPlayMinus2Hours() {
         val sp = getSharedPreferences("osiris_auth_prefs", android.content.Context.MODE_PRIVATE)
         val server = sp.getString("server_url", "")?.trim()?.trimEnd('/').orEmpty()
@@ -1581,12 +1506,11 @@ private fun showResumeChoiceDialogIfNeeded(exo: ExoPlayer) {
             Regex("""/live/[^/]+/[^/]+/([^/?#.]+)""").find(url)?.groupValues?.get(1).orEmpty()
         }
         if (server.isBlank() || user.isBlank() || pass.isBlank() || sid.isBlank()) {
-            android.widget.Toast.makeText(this, "Brak danych timeshiftu dla kanaĹ‚u", android.widget.Toast.LENGTH_SHORT).show()
+            android.widget.Toast.makeText(this, "Brak danych timeshiftu dla kanaÄ‚â€žĂ„â€¦Ä‚ËĂ˘â€šÂ¬ÄąË‡u", android.widget.Toast.LENGTH_SHORT).show()
             return
         }
         val startEpoch = (System.currentTimeMillis() / 1000L) - 7200L
         val candidate = "$server/timeshift/$user/$pass/120/$startEpoch/$sid.ts"
-
         Thread {
             val code = runCatching {
                 val c = (java.net.URL(candidate).openConnection() as java.net.HttpURLConnection).apply {
@@ -1596,7 +1520,6 @@ private fun showResumeChoiceDialogIfNeeded(exo: ExoPlayer) {
                 }
                 c.responseCode.also { c.disconnect() }
             }.getOrElse { -1 }
-
             runOnUiThread {
                 if (code in 200..299) {
                     startActivity(android.content.Intent(this, PlayerActivity::class.java).apply {
@@ -1609,30 +1532,26 @@ private fun showResumeChoiceDialogIfNeeded(exo: ExoPlayer) {
                 } else {
                     android.widget.Toast.makeText(
                         this,
-                        "CofniÄ™cie -2h niedostÄ™pne u dostawcy (HTTP $code)",
+                        "CofniĂ„â€šĂ˘â‚¬ĹľÄ‚ËĂ˘â‚¬ĹľĂ‹Âcie -2h niedostĂ„â€šĂ˘â‚¬ĹľÄ‚ËĂ˘â‚¬ĹľĂ‹Âpne u dostawcy (HTTP $code)",
                         android.widget.Toast.LENGTH_LONG
                     ).show()
                 }
             }
         }.start()
     }
-
     private fun osirisGetOsdTimeoutSec(): Int {
         val prefs = getSharedPreferences("osiris_osd_prefs", MODE_PRIVATE)
         return prefs.getInt("timeout_sec", 6).coerceIn(2, 15)
     }
-
     private fun osirisGetOsdTimeoutMs(): Long {
         val sec = osirisGetOsdTimeoutSec()
         return if (sec <= 0) 0L else sec * 1000L
     }
-
     private fun osirisOpenOsdTimeoutDialog() {
         val values = intArrayOf(3, 5, 6, 10, 15, 30, 0)
         val labels = arrayOf("3 s", "5 s", "6 s", "10 s", "15 s", "30 s", "Bez ukrywania")
         val current = osirisGetOsdTimeoutSec()
         val checkedIdx = values.indexOf(current).let { if (it >= 0) it else 2 }
-
         android.app.AlertDialog.Builder(this)
             .setTitle("Czas znikania OSD")
             .setSingleChoiceItems(labels, checkedIdx) { dialog, which ->
@@ -1648,18 +1567,15 @@ private fun showResumeChoiceDialogIfNeeded(exo: ExoPlayer) {
             .setNegativeButton("Anuluj", null)
 .create().also { osirisApplyCalmDialogStyle(it); it.show() }
     }
-
     private fun osirisSyncOsdTimeoutButton() {
         val content = (window?.decorView?.rootView as? android.view.ViewGroup) ?: return
         val frame = (0 until content.childCount)
             .map { content.getChildAt(it) }
             .firstOrNull { it is android.widget.FrameLayout } as? android.widget.FrameLayout
             ?: return
-
         val tagName = "osiris_osd_timeout_btn"
         val sec = osirisGetOsdTimeoutSec()
         val label = if (sec <= 0) "OSD: ?" else "OSD: ${sec}s"
-
         val btn = (frame.findViewWithTag<android.view.View>(tagName) as? android.widget.Button)
             ?: android.widget.Button(this).apply {
                 tag = tagName
@@ -1688,7 +1604,6 @@ private fun showResumeChoiceDialogIfNeeded(exo: ExoPlayer) {
         btn.bringToFront()
         btn.visibility = android.view.View.GONE
     }
-
     private fun osirisShowRecTimeshiftOsd(statusMsg: String = "Archiwum: 0/2047 (403) | REC .ts: gotowe") {
         runOnUiThread {
             val sec = osirisGetOsdTimeoutSec()
@@ -1726,14 +1641,11 @@ private fun showResumeChoiceDialogIfNeeded(exo: ExoPlayer) {
             }, delayMs)
         }
     }
-
     private fun osirisGetEpgTimeoutSec(): Int =
         getSharedPreferences("osiris_epg_prefs", MODE_PRIVATE)
             .getInt("timeout_sec", osirisGetOsdTimeoutSec())
             .coerceIn(2, 15)
-
     private fun osirisGetEpgTimeoutMs(): Long = osirisGetEpgTimeoutSec() * 1000L
-
     private fun osirisBuildChannelEpgOsd(
         channelName: String,
         prevProg: String?,
@@ -1742,13 +1654,12 @@ private fun showResumeChoiceDialogIfNeeded(exo: ExoPlayer) {
         laterProg: String?
     ): String {
         val lines = mutableListOf<String>()
-        if (!prevProg.isNullOrBlank()) lines.add("WCZEĹšNIEJ: $prevProg")
+        if (!prevProg.isNullOrBlank()) lines.add("WCZESNIEJ: $prevProg")
         lines.add("TERAZ: ${nowProg ?: "Brak danych EPG"}")
-        if (!nextProg.isNullOrBlank()) lines.add("NASTÄPNIE: $nextProg")
+        if (!nextProg.isNullOrBlank()) lines.add("NASTĘPNIE: $nextProg")
         if (!laterProg.isNullOrBlank()) lines.add("POTEM: $laterProg")
         return lines.joinToString("\n")
     }
-
     private fun osirisSingleChannelEpgLines(
         channelTitle: String,
         prevLine: String?,
@@ -1757,13 +1668,12 @@ private fun showResumeChoiceDialogIfNeeded(exo: ExoPlayer) {
         laterLine: String?
     ): List<String> {
         val out = mutableListOf<String>()
-        if (!prevLine.isNullOrBlank()) out.add("WCZEĹšNIEJ ($channelTitle): $prevLine")
+        if (!prevLine.isNullOrBlank()) out.add("WCZESNIEJ ($channelTitle): $prevLine")
         out.add("TERAZ ($channelTitle): ${nowLine ?: "Brak EPG"}")
-        if (!nextLine.isNullOrBlank()) out.add("NASTÄPNIE ($channelTitle): $nextLine")
+        if (!nextLine.isNullOrBlank()) out.add("NASTĘPNIE ($channelTitle): $nextLine")
         if (!laterLine.isNullOrBlank()) out.add("POTEM ($channelTitle): $laterLine")
         return out
     }
-
     private fun osirisToggleFavoriteCurrent() {
         val extras = intent?.extras
         val title = extras?.getString("STREAM_TITLE")
@@ -1778,12 +1688,10 @@ private fun showResumeChoiceDialogIfNeeded(exo: ExoPlayer) {
         val type = extras?.getString("STREAM_TYPE")
             ?: extras?.getString("type")
             ?: "live"
-
         val addedNow = FavoritesStore.toggle(this, id = id, title = title, url = url, type = type)
-        val msg = if (addedNow) "Dodano do Mojej listy: $title" else "UsuniÄ™to z Mojej listy: $title"
+        val msg = if (addedNow) "Dodano do Mojej listy: $title" else "Usunieto z Mojej listy: $title"
         android.widget.Toast.makeText(this, msg, android.widget.Toast.LENGTH_SHORT).show()
     }
-
     
     private fun osirisFindFavoriteBadgeViews(root: android.view.View, out: MutableList<android.view.View>) {
         if (root.tag == "osiris_fav_cb_root") {
@@ -1806,7 +1714,6 @@ private fun showResumeChoiceDialogIfNeeded(exo: ExoPlayer) {
             }
         }
     }
-
     private fun osirisAutoHideFavoriteOsd() {
         val root = (window?.decorView?.rootView as? android.view.ViewGroup) ?: return
         val targets = mutableListOf<android.view.View>()
@@ -1824,11 +1731,8 @@ private fun showResumeChoiceDialogIfNeeded(exo: ExoPlayer) {
             target.postDelayed(hideRunnable, osirisGetEpgTimeoutMs())
         }
     }
-
     private fun osirisBindFavoriteCheckboxToOsd() {
-
         osirisConfigureVodControls()
-
         osirisEnsureVodPlaybackUi()
         val root = findViewById<android.view.View>(android.R.id.content) as? android.view.ViewGroup ?: return
         val frame = (0 until root.childCount)
@@ -1836,16 +1740,13 @@ private fun showResumeChoiceDialogIfNeeded(exo: ExoPlayer) {
             .firstOrNull { it is android.widget.FrameLayout && it.findViewWithTag<android.view.View>("osiris_fav_cb_root") == null } as? android.widget.FrameLayout
             ?: (root.getChildAt(0) as? android.widget.FrameLayout)
             ?: return
-
         if (frame.findViewWithTag<android.view.View>("osiris_fav_cb_root") != null) return
-
         val prefs = getSharedPreferences("osiris_favorites_prefs", MODE_PRIVATE)
         val extras = intent?.extras
         val title = extras?.getString("STREAM_TITLE") ?: extras?.getString("title") ?: "Pozycja"
         val url = extras?.getString("STREAM_URL") ?: extras?.getString("url") ?: ""
         val id = extras?.getString("STREAM_ID") ?: extras?.getString("id") ?: title
         val type = extras?.getString("STREAM_TYPE") ?: extras?.getString("type") ?: "live"
-
         fun isFav(): Boolean {
             val setNow = prefs.getStringSet("favorites_json", emptySet()) ?: emptySet()
             return setNow.any { rawEntry ->
@@ -1855,7 +1756,6 @@ private fun showResumeChoiceDialogIfNeeded(exo: ExoPlayer) {
                 }.getOrDefault(false)
             }
         }
-
         val cb = android.widget.CheckBox(this).apply {
             tag = "osiris_fav_cb_root"
             text = OsirisLang.tr(this@PlayerActivity, "my_list")
@@ -1889,11 +1789,10 @@ private fun showResumeChoiceDialogIfNeeded(exo: ExoPlayer) {
                 } else if (match != null) {
                     setNow.remove(match)
                     prefs.edit().putStringSet("favorites_json", setNow).apply()
-                    android.widget.Toast.makeText(this@PlayerActivity, "UsuniÄ™to z Mojej listy", android.widget.Toast.LENGTH_SHORT).show()
+                    android.widget.Toast.makeText(this@PlayerActivity, "Usunieto z Mojej listy", android.widget.Toast.LENGTH_SHORT).show()
                 }
             }
         }
-
         val lp = android.widget.FrameLayout.LayoutParams(
             android.widget.FrameLayout.LayoutParams.WRAP_CONTENT,
             android.widget.FrameLayout.LayoutParams.WRAP_CONTENT,
@@ -1905,14 +1804,12 @@ private fun showResumeChoiceDialogIfNeeded(exo: ExoPlayer) {
         frame.addView(cb, lp)
         cb.bringToFront()
     }
-
     private fun osirisOpenFavoriteCheckboxDialog() {
         val extras = intent?.extras
         val title = extras?.getString("STREAM_TITLE") ?: extras?.getString("title") ?: "Pozycja"
         val url = extras?.getString("STREAM_URL") ?: extras?.getString("url") ?: ""
         val id = extras?.getString("STREAM_ID") ?: extras?.getString("id") ?: title
         val type = extras?.getString("STREAM_TYPE") ?: extras?.getString("type") ?: "live"
-
         val prefs = getSharedPreferences("osiris_favorites_prefs", MODE_PRIVATE)
         val currentSet = (prefs.getStringSet("favorites_json", emptySet()) ?: emptySet()).toMutableSet()
         val existing = currentSet.firstOrNull { rawEntry ->
@@ -1921,7 +1818,6 @@ private fun showResumeChoiceDialogIfNeeded(exo: ExoPlayer) {
                 (url.isNotBlank() && o.optString("url", "") == url) || o.optString("id", "") == id
             }.getOrDefault(false)
         }
-
         val cb = android.widget.CheckBox(this).apply {
             
                         isFocusable = true
@@ -1951,17 +1847,16 @@ text = "Dodaj do Mojej listy ($title)"
                         setNow.add(obj.toString())
                         prefs.edit().putStringSet("favorites_json", setNow).apply()
                     }
-                    android.widget.Toast.makeText(this@PlayerActivity, "Zaznaczono w Mojej liĹ›cie", android.widget.Toast.LENGTH_SHORT).show()
+                    android.widget.Toast.makeText(this@PlayerActivity, "Zaznaczono w Mojej liscie", android.widget.Toast.LENGTH_SHORT).show()
                 } else {
                     if (match != null) {
                         setNow.remove(match)
                         prefs.edit().putStringSet("favorites_json", setNow).apply()
                     }
-                    android.widget.Toast.makeText(this@PlayerActivity, "UsuniÄ™to z Mojej listy", android.widget.Toast.LENGTH_SHORT).show()
+                    android.widget.Toast.makeText(this@PlayerActivity, "Usunieto z Mojej listy", android.widget.Toast.LENGTH_SHORT).show()
                 }
             }
         }
-
         android.app.AlertDialog.Builder(this)
             .setTitle(OsirisLang.tr(this@PlayerActivity, "my_list"))
             .setView(cb)
@@ -1994,13 +1889,13 @@ text = "Dodaj do Mojej listy ($title)"
         val info = buildString {
             appendLine("Stan: $state | Bufor: $buf%")
             appendLine("Wideo: $res @ $fps fps ($vCodec)")
-            appendLine("Audio: $aCodec | KanaĹ‚y: $ch")
+            appendLine("Audio: $aCodec | KanaÄ‚â€žĂ„â€¦Ä‚ËĂ˘â€šÂ¬ÄąË‡y: $ch")
             append("Dopasowanie obrazu: $resizeName")
         }
         android.app.AlertDialog.Builder(this)
             .setTitle("Info strumienia i obraz")
             .setMessage(info)
-            .setPositiveButton("ZmieĹ„ FIT/FILL/ZOOM") { _, _ ->
+            .setPositiveButton("Zmien FIT/FILL/ZOOM") { _, _ ->
                 val nextMode = when (playerView.resizeMode) {
                     androidx.media3.ui.AspectRatioFrameLayout.RESIZE_MODE_FIT ->
                         androidx.media3.ui.AspectRatioFrameLayout.RESIZE_MODE_ZOOM
@@ -2012,14 +1907,13 @@ text = "Dodaj do Mojej listy ($title)"
                 osirisApplyZoomMode(nextMode, persist = true)
                 android.widget.Toast.makeText(this, "Obraz: ${osirisResizeModeLabel(nextMode)}", android.widget.Toast.LENGTH_SHORT).show()
             }
-            .setNeutralButton("OdĹ›wieĹĽ odtwarzanie") { _, _ ->
+            .setNeutralButton("Odswiez odtwarzanie") { _, _ ->
                 exo?.prepare()
                 exo?.playWhenReady = true
             }
             .setNegativeButton("Zamknij") { _, _ -> window?.decorView?.post { playerView.requestFocus() } } // osiris_focus_restored
 .create().also { osirisApplyCalmDialogStyle(it); it.show() }
     }
-
     override fun onKeyDown(keyCode: Int, event: android.view.KeyEvent?): Boolean {
         if ((keyCode == android.view.KeyEvent.KEYCODE_DPAD_CENTER || keyCode == android.view.KeyEvent.KEYCODE_ENTER) && event != null) {
             event.startTracking()
@@ -2048,13 +1942,11 @@ text = "Dodaj do Mojej listy ($title)"
             else -> false
         }
     }
-
     private fun osirisShowAudioSubtitleDialog() {
         val exo = player ?: return
         val groups = exo.currentTracks.groups
         val actions = mutableListOf<Pair<String, () -> Unit>>()
         var checkedIdx = 0
-
         val autoActive = exo.trackSelectionParameters.overrides.keys.none { it.type == C.TRACK_TYPE_AUDIO }
         actions += (if (autoActive) "? " else "") + "Automatycznie" to {
             val params = exo.trackSelectionParameters.buildUpon()
@@ -2063,7 +1955,6 @@ text = "Dodaj do Mojej listy ($title)"
                 .build()
             exo.trackSelectionParameters = params
         }
-
         for (gIdx in 0 until groups.size) {
             val grp = groups[gIdx]
             if (grp.type == C.TRACK_TYPE_AUDIO) {
@@ -2077,14 +1968,14 @@ text = "Dodaj do Mojej listy ($title)"
                         "Nieznany"
                     }
                     val chLabel = when (fmt.channelCount) {
-                        6 -> "System dĹşwiÄ™ku przestrzennego 5.1"
-                        8 -> "System dĹşwiÄ™ku przestrzennego 7.1"
+                        6 -> "System dÄ‚â€žĂ„â€¦Ă„Ä…ÄąĹźwiĂ„â€šĂ˘â‚¬ĹľÄ‚ËĂ˘â‚¬ĹľĂ‹Âku przestrzennego 5.1"
+                        8 -> "System dÄ‚â€žĂ„â€¦Ă„Ä…ÄąĹźwiĂ„â€šĂ˘â‚¬ĹľÄ‚ËĂ˘â‚¬ĹľĂ‹Âku przestrzennego 7.1"
                         2 -> "Stereo"
                         1 -> "Mono"
                         else -> if (fmt.channelCount > 0) "${fmt.channelCount}ch" else ""
                     }
                     val codec = fmt.sampleMimeType?.substringAfter("/")?.uppercase() ?: ""
-                    val details = listOfNotNull(chLabel.ifBlank { null }, codec.ifBlank { null }).joinToString(" â€˘ ")
+                    val details = listOfNotNull(chLabel.ifBlank { null }, codec.ifBlank { null }).joinToString(" Ă„â€šĂ‹ÂÄ‚ËĂ˘â‚¬ĹˇĂ‚Â¬Ä‚â€ąĂ‚Â ")
                     val selected = grp.isTrackSelected(tIdx)
                     val prefix = if (selected) "? " else ""
                     val label = if (details.isNotBlank()) "$prefix$langName, $details" else "$prefix$langName"
@@ -2118,17 +2009,15 @@ text = "Dodaj do Mojej listy ($title)"
                 }
             }
         }
-
         val offIdx = actions.size
         val textDisabled = exo.trackSelectionParameters.disabledTrackTypes.contains(C.TRACK_TYPE_TEXT)
         if (textDisabled) checkedIdx = offIdx
-        actions += (if (textDisabled) "? " else "") + "Napisy: WyĹ‚Ä…cz" to {
+        actions += (if (textDisabled) "? " else "") + "Napisy: WyÄ‚â€žĂ„â€¦Ä‚ËĂ˘â€šÂ¬ÄąË‡Ă„â€šĂ˘â‚¬ĹľÄ‚ËĂ˘â€šÂ¬Ă‚Â¦cz" to {
             val params = exo.trackSelectionParameters.buildUpon()
                 .setTrackTypeDisabled(C.TRACK_TYPE_TEXT, true)
                 .build()
             exo.trackSelectionParameters = params
         }
-
         val labels = actions.map { it.first }.toTypedArray()
         android.app.AlertDialog.Builder(this)
             .setTitle("Audio i napisy")
@@ -2146,7 +2035,6 @@ text = "Dodaj do Mojej listy ($title)"
     private var osirisReconnectAttempts = 0
     private val osirisReconnectHandler = android.os.Handler(android.os.Looper.getMainLooper())
     private var osirisReconnectListener: Player.Listener? = null
-
     private fun osirisAttachAutoReconnect() {
         val exo = player ?: return
         osirisReconnectListener?.let { exo.removeListener(it) }
@@ -2157,7 +2045,6 @@ text = "Dodaj do Mojej listy ($title)"
                     osirisReconnectHandler.removeCallbacksAndMessages(null)
                 }
             }
-
             override fun onPlayerError(error: PlaybackException) {
                 if (isFinishing || isDestroyed) return
                 if (osirisReconnectAttempts >= 3) {
@@ -2180,7 +2067,6 @@ text = "Dodaj do Mojej listy ($title)"
         exo.addListener(listener)
     }
     private var osirisResumePromptedKey: String? = null
-
     private fun osirisIsVodContext(): Boolean {
         val exo = player ?: return false
         if (exo.isCurrentMediaItemLive) return false
@@ -2196,7 +2082,6 @@ text = "Dodaj do Mojej listy ($title)"
         if (kind.contains("live") || kind.contains("/live/")) return false
         return kind.contains("movie") || kind.contains("vod") || kind.contains("series") || kind.contains("episode") || dur >= 600_000L
     }
-
     private fun osirisVodKey(): String {
         val exo = player
         val uri = exo?.currentMediaItem?.localConfiguration?.uri?.toString()
@@ -2208,7 +2093,6 @@ text = "Dodaj do Mojej listy ($title)"
         val rawKey = if (id.isNotBlank()) "$id|$uri" else uri
         return rawKey.hashCode().toString()
     }
-
     private fun osirisSaveVodPosition() {
         val exo = player ?: return
         if (!osirisIsVodContext()) return
@@ -2224,20 +2108,18 @@ text = "Dodaj do Mojej listy ($title)"
             prefs.edit().putLong("pos_$key", pos).apply()
         }
     }
-
     private fun osirisPromptVodResumeIfNeeded() {
         return
     }
     private fun osirisResizeModeLabel(mode: Int): String {
         return when (mode) {
-            androidx.media3.ui.AspectRatioFrameLayout.RESIZE_MODE_ZOOM -> "ZOOM (wypeĹ‚nienie)"
-            androidx.media3.ui.AspectRatioFrameLayout.RESIZE_MODE_FILL -> "FILL (rozciÄ…gniÄ™cie)"
+            androidx.media3.ui.AspectRatioFrameLayout.RESIZE_MODE_ZOOM -> "ZOOM (wypeÄ‚â€žĂ„â€¦Ä‚ËĂ˘â€šÂ¬ÄąË‡nienie)"
+            androidx.media3.ui.AspectRatioFrameLayout.RESIZE_MODE_FILL -> "FILL (rozciĂ„â€šĂ˘â‚¬ĹľÄ‚ËĂ˘â€šÂ¬Ă‚Â¦gniĂ„â€šĂ˘â‚¬ĹľÄ‚ËĂ˘â‚¬ĹľĂ‹Âcie)"
             androidx.media3.ui.AspectRatioFrameLayout.RESIZE_MODE_FIXED_WIDTH -> "FIXED_WIDTH"
             androidx.media3.ui.AspectRatioFrameLayout.RESIZE_MODE_FIXED_HEIGHT -> "FIXED_HEIGHT"
-            else -> "FIT (oryginaĹ‚)"
+            else -> "FIT (oryginaÄ‚â€žĂ„â€¦Ä‚ËĂ˘â€šÂ¬ÄąË‡)"
         }
     }
-
         private fun osirisApplyZoomMode(mode: Int, persist: Boolean = true) {
         playerView.resizeMode = mode
         val scale = when (mode) {
@@ -2280,7 +2162,6 @@ text = "Dodaj do Mojej listy ($title)"
         val saved = prefs.getInt("resize_mode", androidx.media3.ui.AspectRatioFrameLayout.RESIZE_MODE_FIT)
         osirisApplyZoomMode(saved, persist = false)
     }
-
     private fun osirisCycleZoomMode() {
         val modes = listOf(
             androidx.media3.ui.AspectRatioFrameLayout.RESIZE_MODE_FIT,
@@ -2317,7 +2198,6 @@ text = "Dodaj do Mojej listy ($title)"
             }
 .create().also { osirisApplyCalmDialogStyle(it); it.show() }
     }
-
     override fun onKeyLongPress(keyCode: Int, event: android.view.KeyEvent?): Boolean {
         if (keyCode == android.view.KeyEvent.KEYCODE_DPAD_CENTER || keyCode == android.view.KeyEvent.KEYCODE_ENTER) {
             osirisShowQuickPlayerMenu()
@@ -2327,7 +2207,6 @@ text = "Dodaj do Mojej listy ($title)"
     }
     private var osirisShortEpgNow: String = ""
     private var osirisShortEpgNext: String = ""
-
     private data class OsirisEpgEntry(val streamId: String, val now: String, val next: String, val stopEpochMs: Long = 0L)
     private val osirisEpgCache = java.util.concurrent.ConcurrentHashMap<String, OsirisEpgEntry>()
     private fun osirisFormatRemainingMin(stopEpochMs: Long): String {
@@ -2336,14 +2215,13 @@ text = "Dodaj do Mojej listy ($title)"
         if (diffMin <= 0L) return ""
         val h = diffMin / 60L
         val m = diffMin % 60L
-        return if (h > 0L) "zostaĹ‚o ${h}h ${m}m" else "zostaĹ‚o ${m} min"
+        return if (h > 0L) "zostaÄ‚â€žĂ„â€¦Ä‚ËĂ˘â€šÂ¬ÄąË‡o ${h}h ${m}m" else "zostaÄ‚â€žĂ„â€¦Ä‚ËĂ˘â€šÂ¬ÄąË‡o ${m} min"
     }
     private var osirisActiveStreamId: String = ""
-
     private fun osirisRefreshShortEpg(showOverlay: Boolean = false) {
         val sid = intent?.getStringExtra("STREAM_ID")?.trim().orEmpty()
         if (sid.isEmpty()) return
-        val prefs = getSharedPreferences("osiris_prefs", Context.MODE_PRIVATE)
+        val prefs = getSharedPreferences("osiris_auth_prefs", Context.MODE_PRIVATE)
         val server = listOf(
             intent?.getStringExtra("SERVER_URL"),
             prefs.getString("server_url", ""),
@@ -2353,7 +2231,6 @@ text = "Dodaj do Mojej listy ($title)"
         val user = prefs.getString("username", "")?.trim().orEmpty()
         val pass = prefs.getString("password", "")?.trim().orEmpty()
         if (server.isEmpty() || user.isEmpty() || pass.isEmpty()) return
-
         OsirisShortEpg.fetchAsyncWithMeta(server, user, pass, sid) { nowTitle, nextTitle, stopEpochMs ->
             osirisShortEpgNow = nowTitle
             osirisShortEpgNext = nextTitle
@@ -2366,7 +2243,7 @@ text = "Dodaj do Mojej listy ($title)"
                         if (nowTitle.isNotBlank()) append("Teraz: $nowTitle")
                         if (nextTitle.isNotBlank()) {
                             if (isNotEmpty()) append(" | ")
-                            append("NastÄ™pnie: $nextTitle")
+                            append("Nastepnie: $nextTitle")
                         }
                     }
                     val durMs = osirisGetEpgTimeoutMs()
@@ -2414,10 +2291,15 @@ text = "Dodaj do Mojej listy ($title)"
             }
         }
     }
-
-
-
     private var osirisDrawerOpen = false
+    private var osirisBackPending = false
+    private val osirisBackHandler = android.os.Handler(android.os.Looper.getMainLooper())
+    private val osirisOpenDrawerRunnable = Runnable {
+        osirisBackPending = false
+        if (!isFinishing && !isDestroyed && osirisIsLiveMode() && !osirisDrawerOpen) {
+            osirisOpenChannelDrawer()
+        }
+    }
     private var osirisDrawerContainer: android.widget.LinearLayout? = null
     private var osirisDrawerListView: android.widget.ListView? = null
     private var osirisDrawerHeaderView: android.widget.TextView? = null
@@ -2426,16 +2308,14 @@ text = "Dodaj do Mojej listy ($title)"
     private var osirisPlayerSavedScaleX = 1f
     private var osirisPlayerSavedScaleY = 1f
     private var osirisPlayerSavedTransX = 0f
-
     private fun osirisEnsureChannelDrawer(): android.widget.LinearLayout? {
         osirisDrawerContainer?.let { return it }
         val rootDecor = window?.decorView as? android.view.ViewGroup ?: return null
         val content = rootDecor.findViewById<android.view.ViewGroup>(android.R.id.content) ?: rootDecor
-
         val prefs = getSharedPreferences("osiris_auth_prefs", MODE_PRIVATE)
         val catLabel = prefs.getString("last_live_category_label", null)
             ?.trim()?.ifBlank { null }
-            ?: OsirisLiveChannelCache.categoryLabel.trim().ifBlank { "OgĂłlne" }
+            ?: OsirisLiveChannelCache.categoryLabel.trim().ifBlank { "Ogólne" }
         val items = OsirisLiveChannelCache.groups[catLabel]
             ?: OsirisLiveChannelCache.groups.entries.firstOrNull { (k, _) ->
                 k.equals(catLabel, ignoreCase = true)
@@ -2452,7 +2332,6 @@ text = "Dodaj do Mojej listy ($title)"
                 android.view.Gravity.END
             )
         }
-
         val header = android.widget.TextView(this).apply {
             osirisDrawerHeaderView = this
             val cleanCat = osirisFixMojibake(catLabel).replace(Regex("""\s*\(\d+\)\s*$"""), "").trim(); text = "$cleanCat (${items.size})"
@@ -2462,7 +2341,6 @@ text = "Dodaj do Mojej listy ($title)"
             setPadding(8, 0, 8, 16)
         }
         panel.addView(header)
-
         val listView = android.widget.ListView(this).apply {
             divider = null
             cacheColorHint = android.graphics.Color.TRANSPARENT
@@ -2472,7 +2350,7 @@ text = "Dodaj do Mojej listy ($title)"
             choiceMode = android.widget.ListView.CHOICE_MODE_SINGLE
             selector = android.graphics.drawable.ColorDrawable(android.graphics.Color.parseColor("#3338BDF8"))
             setDrawSelectorOnTop(true)
-            val drawerPrefs = getSharedPreferences("osiris_prefs", Context.MODE_PRIVATE)
+            val drawerPrefs = getSharedPreferences("osiris_auth_prefs", Context.MODE_PRIVATE)
             val epgServer = listOf(
                 intent?.getStringExtra("SERVER_URL"),
                 drawerPrefs.getString("server_url", ""),
@@ -2482,7 +2360,6 @@ text = "Dodaj do Mojej listy ($title)"
             val epgUser = drawerPrefs.getString("username", "")?.trim().orEmpty()
             val epgPass = drawerPrefs.getString("password", "")?.trim().orEmpty()
             val drawerEpgPending = java.util.Collections.newSetFromMap(java.util.concurrent.ConcurrentHashMap<String, Boolean>())
-
             osirisDrawerItems = items.map { it as Any }.toMutableList()
             val drawerAdapter = object : android.widget.BaseAdapter() {
                 override fun getCount(): Int = osirisDrawerItems.size
@@ -2543,7 +2420,6 @@ tv1.text = if (rawTitle.isNotBlank()) rawTitle else ch.toString().trim()
                     tv2.textSize = 13f
                     tv2.maxLines = 1
                     tv2.ellipsize = android.text.TextUtils.TruncateAt.END
-
 val normTitle = tv1.text?.toString()?.trim()?.lowercase().orEmpty()
 val cached = (if (sid.isNotBlank()) osirisEpgCache[sid] else null)
 ?: if (normTitle.isNotBlank()) osirisEpgCache.entries.firstOrNull { (k, _) -> k.equals(normTitle, ignoreCase = true) }?.value else null
@@ -2558,7 +2434,6 @@ val cached = (if (sid.isNotBlank()) osirisEpgCache[sid] else null)
                     } else {
                         "Brak EPG"
                     }
-
                     val cacheKey = if (sid.isNotBlank()) sid else normTitle
                     if (cacheKey.isNotBlank() && cached == null && epgServer.isNotBlank() && epgUser.isNotBlank() && epgPass.isNotBlank() && drawerEpgPending.add(cacheKey)) {
                         OsirisShortEpg.fetchAsyncWithMeta(epgServer, epgUser, epgPass, sid.ifBlank { normTitle }) { nowTitle, nextTitle, stopEpochMs ->
@@ -2566,6 +2441,7 @@ val cached = (if (sid.isNotBlank()) osirisEpgCache[sid] else null)
                             val entry = OsirisEpgEntry(cacheKey, nowTitle.trim(), nextTitle.trim(), stopEpochMs)
                             if (sid.isNotBlank()) osirisEpgCache[sid] = entry
                             if (normTitle.isNotBlank()) osirisEpgCache[normTitle] = entry
+                                runOnUiThread { osirisDrawerAdapter?.notifyDataSetChanged() }
                             runOnUiThread { notifyDataSetChanged() }
                         }
                     }
@@ -2589,9 +2465,9 @@ val cached = (if (sid.isNotBlank()) osirisEpgCache[sid] else null)
                     val nowNextText = if (cached != null && cached.streamId == sid && (cached.now.isNotBlank() || cached.next.isNotBlank())) {
                         listOfNotNull(
                             cached.now.takeIf { it.isNotBlank() }?.let { "TERAZ: $it" },
-                            cached.next.takeIf { it.isNotBlank() }?.let { "NASTÄPNIE: $it" }
+                            cached.next.takeIf { it.isNotBlank() }?.let { "NASTĘPNIE: $it" }
                         ).joinToString("\n")
-                    } else { "TERAZ: Ĺadowanie EPG..." }
+                    } else { "TERAZ: Ä‚â€žĂ„â€¦Ä‚â€šĂ‚Âadowanie EPG..." }
                     runCatching { osirisRefreshShortEpg(showOverlay = true) }
                     player?.let { exo ->
                         exo.setMediaItem(androidx.media3.common.MediaItem.fromUri(osirisDrawerField(chosen, "url", "streamUrl")))
@@ -2608,14 +2484,12 @@ val cached = (if (sid.isNotBlank()) osirisEpgCache[sid] else null)
             0,
             1f
         ))
-
         content.addView(panel)
         osirisDrawerListView = listView
         osirisDrawerContainer = panel
         panel.visibility = android.view.View.GONE
         return panel
     }
-
     private fun osirisDrawerField(item: Any, vararg names: String): String {
         if (item is OsirisLiveChannelCache.Entry) {
             for (n in names) {
@@ -2652,7 +2526,6 @@ val cached = (if (sid.isNotBlank()) osirisEpgCache[sid] else null)
             return
         }
         val panel = osirisEnsureChannelDrawer() ?: return
-        if (osirisDrawerOpen) return
         val favNow = FavoritesStore.loadAll(this)
         if (false && favNow.isNotEmpty()) {
             val allCached = OsirisLiveChannelCache.groups.values.flatten()
@@ -2670,6 +2543,14 @@ val cached = (if (sid.isNotBlank()) osirisEpgCache[sid] else null)
             }
         }
         osirisDrawerOpen = true
+        panel.visibility = android.view.View.VISIBLE
+        panel.bringToFront()
+        osirisDrawerContainer?.visibility = android.view.View.VISIBLE
+        osirisDrawerContainer?.bringToFront()
+        osirisDrawerListView?.let { lv ->
+            lv.visibility = android.view.View.VISIBLE
+            lv.requestFocus()
+        }
         runCatching {
             osirisPlayerSavedScaleX = playerView.scaleX
             osirisPlayerSavedScaleY = playerView.scaleY
@@ -2691,7 +2572,7 @@ val cached = (if (sid.isNotBlank()) osirisEpgCache[sid] else null)
             val curName = intent?.getStringExtra("CHANNEL_NAME").orEmpty()
             val prefs = getSharedPreferences("osiris_auth_prefs", MODE_PRIVATE)
             val catLabel = prefs.getString("last_live_category_label", null)
-                ?.ifBlank { null } ?: OsirisLiveChannelCache.categoryLabel.ifBlank { "OgĂłlne" }
+                ?.ifBlank { null } ?: OsirisLiveChannelCache.categoryLabel.ifBlank { "Ogólne" }
             val resolvedEntries = OsirisLiveChannelCache.groups.entries
             val matchedEntry = resolvedEntries.firstOrNull { (k, _) -> k == catLabel }
                 ?: resolvedEntries.firstOrNull { (k, _) -> k.equals(catLabel, ignoreCase = true) }
@@ -2699,7 +2580,7 @@ val cached = (if (sid.isNotBlank()) osirisEpgCache[sid] else null)
             val items = matchedEntry?.value
                 ?: OsirisLiveChannelCache.groups.values.firstOrNull()
                 ?: emptyList()
-            val cleanCat = osirisFixMojibake(resolvedCat).replace(Regex("""\s*\(\d+\)\s*$"""), "").trim().ifBlank { "OgĂłlne" }
+            val cleanCat = osirisFixMojibake(resolvedCat).replace(Regex("""\s*\(\d+\)\s*$"""), "").trim().ifBlank { "Ogólne" }
             osirisDrawerHeaderView?.text = "$cleanCat (${items.size})"
             osirisDrawerItems.clear()
             osirisDrawerItems.addAll(items)
@@ -2717,10 +2598,9 @@ val cached = (if (sid.isNotBlank()) osirisEpgCache[sid] else null)
             }
         } ?: panel.requestFocus()
     }
-
     private fun osirisCloseChannelDrawer() {
-                        osirisApplyLiveDrawerPolicy(false)
-        if (!osirisDrawerOpen) return
+                        if (!osirisDrawerOpen) return
+        osirisApplyLiveDrawerPolicy(false)
         osirisDrawerOpen = false
         osirisDrawerContainer?.visibility = android.view.View.GONE
         runCatching {
@@ -2733,7 +2613,6 @@ val cached = (if (sid.isNotBlank()) osirisEpgCache[sid] else null)
             playerView.requestFocus()
         }
     }
-
     private var osirisCenterOsdView: android.widget.TextView? = null
     private val osirisCenterOsdHandler = android.os.Handler(android.os.Looper.getMainLooper())
     private val osirisHideCenterOsdRunnable = Runnable {
@@ -2741,7 +2620,6 @@ val cached = (if (sid.isNotBlank()) osirisEpgCache[sid] else null)
             osirisCenterOsdView?.visibility = android.view.View.GONE
         }?.start()
     }
-
     private fun osirisEnsureVodPlaybackUi() {
         if (osirisIsLiveMode()) return
         runCatching {
@@ -2758,9 +2636,7 @@ val cached = (if (sid.isNotBlank()) osirisEpgCache[sid] else null)
             playerView.showController()
         }
     }
-
     private fun osirisConfigureVodControls() {
-
         osirisEnsureVodPlaybackUi()
         if (osirisIsLiveMode()) return
         runCatching {
@@ -2787,7 +2663,6 @@ val cached = (if (sid.isNotBlank()) osirisEpgCache[sid] else null)
         }
         return false
     }
-
             private fun osirisExitLiveToMenu() {
         runCatching {
             getSharedPreferences("osiris_auth_prefs", MODE_PRIVATE)
@@ -2809,7 +2684,6 @@ val cached = (if (sid.isNotBlank()) osirisEpgCache[sid] else null)
         runCatching { startActivity(intent) }
         finish()
     }
-
     private fun osirisApplyLiveDrawerPolicy(drawerOpen: Boolean) {
         if (!osirisIsLiveMode()) return
         runCatching {
@@ -2820,7 +2694,6 @@ val cached = (if (sid.isNotBlank()) osirisEpgCache[sid] else null)
             playerView.visibility = android.view.View.VISIBLE
         }
     }
-
     private fun osirisApplyLiveTransportPolicy() {
         if (!osirisIsLiveMode()) return
         runCatching {
@@ -2839,12 +2712,10 @@ val cached = (if (sid.isNotBlank()) osirisEpgCache[sid] else null)
             )
         }
     }
-
     private fun osirisShowCenterChannelOsd(channelName: String, nowNext: String = "") {
         if (!osirisIsLiveMode()) return
         val rootDecor = window?.decorView as? android.view.ViewGroup ?: return
         val content = rootDecor.findViewById<android.view.ViewGroup>(android.R.id.content) ?: rootDecor
-
         val tv = osirisCenterOsdView ?: android.widget.TextView(this).apply {
             background = android.graphics.drawable.GradientDrawable().apply {
                 shape = android.graphics.drawable.GradientDrawable.RECTANGLE
@@ -2873,52 +2744,44 @@ val cached = (if (sid.isNotBlank()) osirisEpgCache[sid] else null)
             content.addView(this)
             osirisCenterOsdView = this
         }
-
         val epgNow = runCatching { osirisShortEpgNow }.getOrDefault("").trim()
         val epgNext = runCatching { osirisShortEpgNext }.getOrDefault("").trim()
         val fallbackNowNext = buildList {
             if (epgNow.isNotBlank()) add("TERAZ: $epgNow")
-            if (epgNext.isNotBlank()) add("NASTÄPNIE: $epgNext")
+            if (epgNext.isNotBlank()) add("NASTĘPNIE: $epgNext")
         }.joinToString("  |  ")
         val body = if (nowNext.isNotBlank()) nowNext.trim() else fallbackNowNext
         tv.text = if (body.isNotBlank()) body else "Brak danych EPG"
         tv.alpha = 1f
         tv.visibility = android.view.View.VISIBLE
         tv.bringToFront()
-
         val prefs = getSharedPreferences("osiris_player_prefs", MODE_PRIVATE)
         val timeoutMs = runCatching { osirisGetEpgTimeoutMs() }.getOrDefault(4000L).coerceIn(1000L, 30000L)
         osirisCenterOsdHandler.removeCallbacks(osirisHideCenterOsdRunnable)
         osirisCenterOsdHandler.postDelayed(osirisHideCenterOsdRunnable, timeoutMs)
     }
 }
-
-
     private enum class AudioOutputMode(val prefValue: String, val labelPl: String) {
         AUTO("auto", "Automatycznie"),
         PASSTHROUGH("passthrough", "Passthrough (Kino 5.1/7.1)"),
         PCM("pcm", "PCM Stereo (Bezpieczny)")
     }
-
     private fun osirisGetAudioOutputMode(context: Context): AudioOutputMode {
         val prefs = context.getSharedPreferences("osiris_audio_prefs", Context.MODE_PRIVATE)
         val raw = prefs.getString("audio_output_mode", "auto")
         return when (raw) { "passthrough" -> AudioOutputMode.PASSTHROUGH; "pcm" -> AudioOutputMode.PCM; else -> AudioOutputMode.AUTO }
     }
-
     private fun osirisSetAudioOutputMode(context: Context, mode: AudioOutputMode) {
         context.getSharedPreferences("osiris_audio_prefs", Context.MODE_PRIVATE)
             .edit()
             .putString("audio_output_mode", when (mode) { AudioOutputMode.PASSTHROUGH -> "passthrough"; AudioOutputMode.PCM -> "pcm"; AudioOutputMode.AUTO -> "auto" })
             .apply()
     }
-
     private fun osirisAudioMaxChannels(context: Context): Int = when (osirisGetAudioOutputMode(context)) {
         AudioOutputMode.PCM -> 2
         AudioOutputMode.AUTO -> 8
         AudioOutputMode.PASSTHROUGH -> 10
     }
-
     private fun osirisBuildOffloadPreferences(context: Context): androidx.media3.common.TrackSelectionParameters.AudioOffloadPreferences {
         val offloadMode = when (osirisGetAudioOutputMode(context)) {
             AudioOutputMode.PCM ->
@@ -2934,7 +2797,6 @@ val cached = (if (sid.isNotBlank()) osirisEpgCache[sid] else null)
             .setIsSpeedChangeSupportRequired(false)
             .build()
     }
-
 private fun osirisFormatDiagnosticsLine(
     context: Context,
     width: Int,
@@ -2954,16 +2816,10 @@ private fun osirisFormatDiagnosticsLine(
         bufferMs = bufferMs,
         audioModeLabel = modeLabel
     )
-
 }
-
-
-
-
 // === OSIRIS_FAV_HUD_V2_START ===
 private val osirisHudHandler = android.os.Handler(android.os.Looper.getMainLooper())
 private var osirisHudHideRunnable: Runnable? = null
-
 internal fun osirisToggleLiveFavorite(activity: android.app.Activity, durationMs: Long = 6000L) {
     val intent = activity.intent ?: return
     val extras = intent.extras
@@ -2982,11 +2838,10 @@ internal fun osirisToggleLiveFavorite(activity: android.app.Activity, durationMs
     osirisShowLiveFavHud(activity, durationMs, requestFocusNow = true)
     android.widget.Toast.makeText(
         activity,
-        if (addedNow) "Dodano do ulubionych" else "UsuniÄ™to z ulubionych",
+        if (addedNow) "Dodano do ulubionych" else "Usunieto z ulubionych",
         android.widget.Toast.LENGTH_SHORT
     ).show()
 }
-
 internal fun osirisShowLiveFavHud(
     activity: android.app.Activity,
     durationMs: Long = 6000L,
@@ -2996,7 +2851,6 @@ internal fun osirisShowLiveFavHud(
     val extras = activity.intent?.extras
     val t = (extras?.getString("STREAM_TYPE") ?: extras?.getString("type") ?: "live").lowercase()
     if (extras?.getBoolean("is_vod", false) == true || (!t.contains("live") && !t.contains("tv") && t.isNotBlank())) return
-
     val content = activity.findViewById<android.view.ViewGroup>(android.R.id.content) ?: return
     val d = activity.resources.displayMetrics.density
     var chip = content.findViewWithTag<android.widget.TextView>("osiris_fav_hud_v2")
@@ -3042,7 +2896,6 @@ internal fun osirisShowLiveFavHud(
         }
         content.addView(chip)
     }
-
     val intent = activity.intent
     val title = intent?.getStringExtra("CHANNEL_NAME")
         ?: intent?.getStringExtra("STREAM_TITLE")
@@ -3077,8 +2930,3 @@ internal fun osirisShowLiveFavHud(
     osirisHudHandler.postDelayed(osirisHudHideRunnable!!, durationMs)
 }
 // === OSIRIS_FAV_HUD_V2_END ===
-
-
-
-
-

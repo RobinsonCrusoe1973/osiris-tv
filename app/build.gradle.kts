@@ -1,4 +1,4 @@
-﻿import java.util.Properties
+import java.util.Properties
 
 plugins {
     id("com.android.application")
@@ -14,8 +14,8 @@ android {
         applicationId = "com.arczi.osiris"
         minSdk = 24
         targetSdk = 35
-        versionCode = 5
-        versionName = "1.0-firetest"
+        versionCode = 9
+        versionName = "1.0.6-clean"
     }
 
     signingConfigs {
@@ -78,7 +78,7 @@ dependencies {
     implementation("com.squareup.retrofit2:converter-gson:2.11.0")
     implementation("com.squareup.okhttp3:okhttp:4.12.0")
 
-    // Room (Lokalna baza kanaĹ‚Ăłw)
+    // Room (Lokalna baza kana????w)
     val room = "2.6.1"
     implementation("androidx.room:room-runtime:$room")
     implementation("androidx.room:room-ktx:$room")
