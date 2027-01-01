@@ -46,11 +46,16 @@ import java.util.Date
 import java.util.Locale
 @androidx.media3.common.util.UnstableApi
 fun osirisFixMojibake(s: String): String {
-    if (!s.contains("\u00c3") && !s.contains("\u00c4") && !s.contains("\u00c5") && !s.contains("\u00e2")) return s
-    return runCatching {
-        val fixed = String(s.toByteArray(Charsets.ISO_8859_1), Charsets.UTF_8)
-        if (fixed.contains('\uFFFD')) s else fixed
-    }.getOrDefault(s)
+    var cur = s
+    repeat(4) {
+        if (!cur.contains('\u00c3') && !cur.contains('\u00c4') && !cur.contains('\u00c5') && !cur.contains('\u00e2')) return cur
+        val next = runCatching {
+            val fixed = String(cur.toByteArray(Charsets.ISO_8859_1), Charsets.UTF_8)
+            if (fixed.contains('\uFFFD') || fixed == cur) null else fixed
+        }.getOrNull() ?: return cur
+        cur = next
+    }
+    return cur
 }
 class PlayerActivity : AppCompatActivity() {
     private val osirisDrawerLogoViewId = android.view.View.generateViewId()
@@ -626,7 +631,7 @@ super.onResume()
                     val cached = if (curSid.isNotBlank()) osirisEpgCache[curSid] else null
                     if (cached != null && cached.streamId == curSid && (cached.now.isNotBlank() || cached.next.isNotBlank())) {
                         val lines = buildList {
-                            if (cached.now.isNotBlank()) { val rem = osirisFormatRemainingMin(cached.stopEpochMs); add(if (rem.isNotEmpty()) "TERAZ: ${cached.now} ($rem)" else "TERAZ: ${cached.now}") }
+                            if (cached.now.isNotBlank()) { val diffMin = if (cached.stopEpochMs > 0L) ((cached.stopEpochMs - System.currentTimeMillis()) / 60_000L) else 0L; val rem = if (diffMin > 0L) { val h = diffMin / 60L; val m = diffMin % 60L; if (h > 0L) "zostało ${h}h ${m}m" else "zostało ${m} min" } else ""; add(if (rem.isNotEmpty()) "TERAZ: ${cached.now} ($rem)" else "TERAZ: ${cached.now}") }
                             if (cached.next.isNotBlank()) add("NASTĘPNIE: ${cached.next}")
                         }
                         if (lines.isNotEmpty()) {
@@ -749,7 +754,7 @@ super.onResume()
         val user = prefs.getString("username", "")?.trim().orEmpty()
         val pass = prefs.getString("password", "")?.trim().orEmpty()
         if (server.isBlank() || user.isBlank() || pass.isBlank() || resolvedId.isBlank()) {
-            epgBannerText = osirisFixMojibake((when ((resources.configuration.locales.get(0)?.language ?: java.util.Locale.getDefault().language).lowercase()) { "de" -> "Keine EPG-/Kontodaten"; "fr" -> "Pas de donnÄ‚â€žĂ˘â‚¬ĹˇÄ‚â€šĂ‚Â©es EPG/compte"; "en" -> "No EPG/account data"; else -> "Brak danych EPG/konta" })
+            epgBannerText = osirisFixMojibake((when ((resources.configuration.locales.get(0)?.language ?: java.util.Locale.getDefault().language).lowercase()) { "de" -> "Keine EPG-/Kontodaten"; "fr" -> "Pas de donnees EPG/compte"; "en" -> "No EPG/account data"; else -> "Brak danych EPG/konta" })
 )
             return
         }
@@ -836,7 +841,7 @@ super.onResume()
                 if (sorted.isNotEmpty()) {
                     val cur = sorted[curIdx]
                     val leftMin = if (cur.endSec > nowSec) ((cur.endSec - nowSec) / 60L) else 0L
-                    val leftStr = if (leftMin > 0) " Ă„â€šĂ‹ÂÄ‚ËĂ˘â‚¬ĹˇĂ‚Â¬Ä‚â€ąĂ‚Â zostaÄ‚â€žĂ„â€¦Ä‚ËĂ˘â€šÂ¬ÄąË‡o $leftMin min" else ""
+                    val leftStr = if (leftMin > 0) " · pozostało $leftMin min" else ""
                     val sTxt = if (cur.startSec > 0) timeFmt.format(Date(cur.startSec * 1000L)) else ""
                     val eTxt = if (cur.endSec > 0) timeFmt.format(Date(cur.endSec * 1000L)) else ""
                     out.add("TERAZ ($sTxt-$eTxt)$leftStr: ${cur.title}")
@@ -1260,7 +1265,7 @@ private fun showResumeChoiceDialogIfNeeded(exo: ExoPlayer) {
                 else -> ".ts error ({0}) Ă„â€šĂ‹ÂÄ‚ËĂ˘â‚¬ĹˇĂ‚Â¬Ä‚ËĂ˘â€šÂ¬ÄąÄ„ trying .m3u8"
             }
             "epg_err" -> when (code) {
-                "pl" -> "BÄ‚â€žĂ„â€¦Ä‚ËĂ˘â€šÂ¬ÄąË‡Ă„â€šĂ˘â‚¬ĹľÄ‚ËĂ˘â€šÂ¬Ă‚Â¦d EPG: {0}"
+                "pl" -> "Błąd EPG: {0}"
                 "de" -> "EPG-Fehler: {0}"
                 "fr" -> "Erreur EPG : {0}"
                 "es" -> "Error de EPG: {0}"
@@ -1975,7 +1980,7 @@ text = "Dodaj do Mojej listy ($title)"
                         else -> if (fmt.channelCount > 0) "${fmt.channelCount}ch" else ""
                     }
                     val codec = fmt.sampleMimeType?.substringAfter("/")?.uppercase() ?: ""
-                    val details = listOfNotNull(chLabel.ifBlank { null }, codec.ifBlank { null }).joinToString(" Ă„â€šĂ‹ÂÄ‚ËĂ˘â‚¬ĹˇĂ‚Â¬Ä‚â€ąĂ‚Â ")
+                    val details = listOfNotNull(chLabel.ifBlank { null }, codec.ifBlank { null }).joinToString(" · ")
                     val selected = grp.isTrackSelected(tIdx)
                     val prefix = if (selected) "? " else ""
                     val label = if (details.isNotBlank()) "$prefix$langName, $details" else "$prefix$langName"
@@ -2215,7 +2220,7 @@ text = "Dodaj do Mojej listy ($title)"
         if (diffMin <= 0L) return ""
         val h = diffMin / 60L
         val m = diffMin % 60L
-        return if (h > 0L) "zostaÄ‚â€žĂ„â€¦Ä‚ËĂ˘â€šÂ¬ÄąË‡o ${h}h ${m}m" else "zostaÄ‚â€žĂ„â€¦Ä‚ËĂ˘â€šÂ¬ÄąË‡o ${m} min"
+        return if (h > 0L) "pozostało ${h}h ${m}m" else "pozostało ${m} min"
     }
     private var osirisActiveStreamId: String = ""
     private fun osirisRefreshShortEpg(showOverlay: Boolean = false) {
@@ -2930,3 +2935,7 @@ internal fun osirisShowLiveFavHud(
     osirisHudHandler.postDelayed(osirisHudHideRunnable!!, durationMs)
 }
 // === OSIRIS_FAV_HUD_V2_END ===
+
+
+
+

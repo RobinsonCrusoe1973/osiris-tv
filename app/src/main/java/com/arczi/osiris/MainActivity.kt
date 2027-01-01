@@ -248,18 +248,35 @@ class MainActivity : AppCompatActivity() {
     }
 
 
+    override fun onNewIntent(intent: android.content.Intent) {
+        super.onNewIntent(intent)
+        setIntent(intent)
+        if (intent.getBooleanExtra("osiris_open_live_categories", false)) {
+            intent.removeExtra("osiris_open_live_categories")
+            getSharedPreferences("osiris_auth_prefs", MODE_PRIVATE)
+                .edit()
+                .putBoolean("reopen_live_channels", false)
+                .putBoolean("osiris_open_live_categories_once", false)
+                .apply()
+            window?.decorView?.post {
+                runCatching { openLiveTvChannels() }
+                osirisRequestListFocus()
+            }
+        }
+    }
     override fun onResume() {
         
         window?.decorView?.post { window?.decorView?.rootView?.let { osirisBindFavoritesTileClick(it) } }
 super.onResume()
         val authPrefs = getSharedPreferences("osiris_auth_prefs", MODE_PRIVATE)
-        val shouldOpenCats = authPrefs.getBoolean("osiris_open_live_categories_once", false) ||
+        val shouldOpenCats = authPrefs.getBoolean("osiris_force_live_list_once", false) || authPrefs.getBoolean("osiris_open_live_categories_once", false) ||
             intent?.getBooleanExtra("osiris_open_live_categories", false) == true
         if (shouldOpenCats) {
-            authPrefs.edit().putBoolean("osiris_open_live_categories_once", false).putBoolean("reopen_live_channels", false).apply()
+            authPrefs.edit().putBoolean("osiris_force_live_list_once", false).putBoolean("osiris_open_live_categories_once", false).putBoolean("reopen_live_channels", false).apply()
             intent?.removeExtra("osiris_open_live_categories")
             window?.decorView?.post {
                 runCatching { openLiveTvChannels() }
+                osirisRequestListFocus()
             }
             return
         }
@@ -346,6 +363,43 @@ android.util.Log.i("OsirisRefreshDebug", "MainActivity.kt resume")
         }
     }
 
+
+    private fun findFirstFocusableView(v: android.view.View?): android.view.View? {
+        if (v == null || v.visibility != android.view.View.VISIBLE) return null
+        if (v is android.widget.ListView || v is androidx.recyclerview.widget.RecyclerView) {
+            if (v.isFocusable || v.descendantFocusability != android.view.ViewGroup.FOCUS_BLOCK_DESCENDANTS) {
+                return v
+            }
+        }
+        if (v is android.view.ViewGroup) {
+            if (v.descendantFocusability == android.view.ViewGroup.FOCUS_BLOCK_DESCENDANTS) {
+                return if (v.isFocusable) v else null
+            }
+            for (i in 0 until v.childCount) {
+                val found = findFirstFocusableView(v.getChildAt(i))
+                if (found != null) return found
+            }
+        }
+        return if (v.isFocusable && v.isEnabled) v else null
+    }
+
+    private fun osirisRequestListFocus() {
+        val delays = longArrayOf(80L, 260L, 520L)
+        for (d in delays) {
+            window?.decorView?.postDelayed({
+                runCatching {
+                    val root = window?.decorView ?: return@postDelayed
+                    val target = findFirstFocusableView(root) ?: root.focusSearch(android.view.View.FOCUS_DOWN) ?: root
+                    target.isFocusable = true
+                    target.isFocusableInTouchMode = false
+                    target.requestFocus()
+                    if (target is android.widget.ListView && target.adapter != null && target.adapter.count > 0 && target.selectedItemPosition < 0) {
+                        target.setSelection(0)
+                    }
+                }
+            }, d)
+        }
+    }
     private fun openLiveTvChannels() {
         val catPrefs = getSharedPreferences("osiris_auth_prefs", MODE_PRIVATE)
         val savedCat = catPrefs.getString("last_live_category", null)
@@ -2520,7 +2574,7 @@ valueTv.text = findLastMedia().first
                         val ext = if (t == "live") "ts" else "mp4"
                         "$server/$pathSeg/$user/$pass/$id.$ext"
                     } else ""
-                    addItem(id, "$t #$id", url, t, ts)
+                    // skip raw resume fallback without title (no movie #id entries)
                 }
             }
 

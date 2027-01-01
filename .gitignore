@@ -1,4 +1,4 @@
-﻿.gradle/
+.gradle/
 build/
 app/build/
 .idea/
@@ -21,3 +21,7 @@ OSIRIS_FINAL/*.apk
 OSIRIS_FINAL/*.sha256
 .kotlin/
 *.log
+_bak_app/
+_base_pack/
+_osiris_*.txt
+osiris_logic_audit_*.txt
