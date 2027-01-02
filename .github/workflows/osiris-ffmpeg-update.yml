@@ -60,6 +60,10 @@ jobs:
           sed -i 's/^set -eu$/set -e/' "$JNI_DIR/build_ffmpeg.sh"
           sed -i 's/armv7a-linux-androideabi\${ANDROID_ABI}-clang/armv7a-linux-androideabi21-clang/g' "$JNI_DIR/build_ffmpeg.sh"
           sed -i 's/armv7a-linux-androideabi\${ANDROID_ABI}-/armv7a-linux-androideabi21-/g' "$JNI_DIR/build_ffmpeg.sh"
+          sed -i 's/i686-linux-android\${ANDROID_ABI}-clang/i686-linux-android21-clang/g' "$JNI_DIR/build_ffmpeg.sh"
+          sed -i 's/i686-linux-android\${ANDROID_ABI}-/i686-linux-android21-/g' "$JNI_DIR/build_ffmpeg.sh"
+          sed -i 's/x86_64-linux-android\${ANDROID_ABI}-clang/x86_64-linux-android21-clang/g' "$JNI_DIR/build_ffmpeg.sh"
+          sed -i 's/x86_64-linux-android\${ANDROID_ABI}-/x86_64-linux-android21-/g' "$JNI_DIR/build_ffmpeg.sh"
 
           cd "$JNI_DIR"
           for abi in armeabi-v7a arm64-v8a; do
