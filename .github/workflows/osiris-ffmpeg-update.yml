@@ -75,12 +75,19 @@ jobs:
         run: |
           set -e
           cd media3
-          ./gradlew :libraries:decoder_ffmpeg:bundleReleaseAar
+          grep -i "ffmpeg" settings.gradle gradle.properties 2>/dev/null || true
+          PROJ=$(./gradlew projects --console=plain 2>/dev/null | grep -oE ":(lib-)?decoder[-_]ffmpeg" | head -n 1 || true)
+          echo "Detected Gradle project: ${PROJ:-<fallback>}"
+          if [ -n "$PROJ" ]; then
+            ./gradlew "${PROJ}:bundleReleaseAar" --console=plain
+          else
+            ./gradlew :lib-decoder-ffmpeg:bundleReleaseAar --console=plain
+          fi
 
       - name: Collect AAR artifact
         run: |
           mkdir -p dist
-          find media3/libraries/decoder_ffmpeg/build/outputs/aar -name "*.aar" -exec cp {} dist/ \;
+          find media3 -path "*decoder*ffmpeg*/build/outputs/aar/*.aar" -exec cp {} dist/ \;
 
       - name: Upload AAR
         uses: actions/upload-artifact@v4
