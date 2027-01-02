@@ -1,4 +1,4 @@
-﻿name: Osiris TV - Build FFmpeg AAR & Release APK
+name: Osiris TV - Build FFmpeg AAR & Release APK
 
 on:
   workflow_dispatch:
@@ -19,8 +19,12 @@ jobs:
 
       - name: Setup Android SDK & NDK
         uses: android-actions/setup-android@v3
-        with:
-          ndk-version: "27.1.12297006"
+
+      - name: Install Android NDK
+        run: |
+          yes | sdkmanager --licenses >/dev/null
+          sdkmanager "ndk;27.1.12297006"
+          echo "ANDROID_NDK_HOME=$ANDROID_SDK_ROOT/ndk/27.1.12297006" >> "$GITHUB_ENV"
 
       - name: Checkout FFmpeg
         uses: actions/checkout@v4
