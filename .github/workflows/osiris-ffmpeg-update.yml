@@ -87,10 +87,15 @@ jobs:
       - name: Collect AAR artifact
         run: |
           mkdir -p dist
-          find media3 -path "*decoder*ffmpeg*/build/outputs/aar/*.aar" -exec cp {} dist/ \;
+          find media3 -type f -name "*.aar" -print
+          find media3 -type f -path "*ffmpeg*.aar" -exec cp -v {} dist/ \;
+          find media3/libraries -type f -name "*release*.aar" -exec cp -v {} dist/ \; 2>/dev/null || true
+          ls -la dist/
+          ls -1 dist/*.aar >/dev/null 2>&1
 
       - name: Upload AAR
         uses: actions/upload-artifact@v4
         with:
           name: osiris-media3-1.5.0-ffmpeg-aar
           path: dist/*.aar
+          if-no-files-found: error
