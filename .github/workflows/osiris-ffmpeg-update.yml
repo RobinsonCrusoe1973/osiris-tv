@@ -46,7 +46,13 @@ jobs:
           MODULE_DIR="$MEDIA3_DIR/libraries/decoder_ffmpeg"
           ENABLED_DECODERS="--enable-decoder=ac3 --enable-decoder=eac3 --enable-decoder=mp3 --enable-decoder=mp2 --enable-decoder=aac"
 
-          cd "$MODULE_DIR"
+          ls -la "$MODULE_DIR" "$MODULE_DIR/src/main/jni" 2>/dev/null || true
+          INIT_SH="$(find "$MODULE_DIR" -maxdepth 4 -name init_ffmpeg.sh | head -n 1)"
+          BUILD_SH="$(find "$MODULE_DIR" -maxdepth 4 -name build_ffmpeg.sh | head -n 1)"
+          test -n "$INIT_SH" && test -n "$BUILD_SH"
+          JNI_DIR="$(dirname "$INIT_SH")"
+          cd "$JNI_DIR"
+          chmod +x ./init_ffmpeg.sh ./build_ffmpeg.sh
           for abi in armeabi-v7a arm64-v8a; do
             ./init_ffmpeg.sh "$MODULE_DIR" "$ANDROID_NDK" "$HOST_PLATFORM" "$abi"
             ./build_ffmpeg.sh "$MODULE_DIR" "$ANDROID_NDK" "$HOST_PLATFORM" "$abi" $ENABLED_DECODERS
