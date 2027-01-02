@@ -1,0 +1,71 @@
+name: Osiris FFmpeg AAR Only
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build-aar:
+    runs-on: ubuntu-24.04
+    env:
+      MEDIA3_VERSION: "1.5.0"
+      FFMPEG_VERSION: "6.0"
+    steps:
+      - name: Checkout media3
+        uses: actions/checkout@v4
+        with:
+          repository: androidx/media
+          ref: "1.5.0"
+          path: media3
+
+      - name: Setup NDK
+        run: |
+          set -e
+          SDK_ROOT="${ANDROID_SDK_ROOT:-${ANDROID_HOME:-/usr/local/lib/android/sdk}}"
+          echo "ANDROID_SDK_ROOT=$SDK_ROOT" >> "$GITHUB_ENV"
+          SDKMANAGER="$(find "$SDK_ROOT/cmdline-tools" -maxdepth 3 -name sdkmanager 2>/dev/null | sort -V | tail -n 1)"
+          yes | "$SDKMANAGER" --sdk_root="$SDK_ROOT" --licenses >/dev/null || true
+          "$SDKMANAGER" --sdk_root="$SDK_ROOT" "ndk;27.1.12297006"
+          echo "ANDROID_NDK_HOME=$SDK_ROOT/ndk/27.1.12297006" >> "$GITHUB_ENV"
+
+      - name: Checkout FFmpeg
+        uses: actions/checkout@v4
+        with:
+          repository: FFmpeg/FFmpeg
+          ref: "n6.0"
+          path: ffmpeg
+
+      - name: Build FFmpeg and AAR
+        env:
+          ANDROID_NDK: "${{ env.ANDROID_NDK_HOME }}"
+          HOST_PLATFORM: "linux-x86_64"
+        run: |
+          set -e
+          MODULE_DIR="$PWD/media3/libraries/decoder_ffmpeg"
+          JNI_DIR="$MODULE_DIR/src/main/jni"
+          mkdir -p "$MODULE_DIR/jni"
+          ln -sfn "$PWD/ffmpeg" "$MODULE_DIR/jni/ffmpeg"
+          chmod +x "$JNI_DIR/build_ffmpeg.sh"
+          cd "$JNI_DIR"
+          for abi in armeabi-v7a arm64-v8a; do
+            ./build_ffmpeg.sh "$MODULE_DIR" "$ANDROID_NDK" "$HOST_PLATFORM" "$abi" ac3 eac3 mp3 mp2 aac dca
+          done
+          cd "$PWD/media3"
+          ./gradlew :lib-decoder-ffmpeg:bundleReleaseAar --console=plain
+          mkdir -p "$GITHUB_WORKSPACE/dist"
+          find "$MODULE_DIR/buildout" -type f -name "*.aar" -exec cp -v {} "$GITHUB_WORKSPACE/dist/" \;
+          python3 - <<'PY'
+import glob, zipfile
+for p in glob.glob("dist/*.aar"):
+    with zipfile.ZipFile(p) as z:
+        sos = [n for n in z.namelist() if n.startswith("jni/") and n.endswith(".so")]
+        print(p, "SO count:", len(sos))
+        if not sos:
+            raise SystemExit(1)
+PY
+
+      - name: Upload AAR
+        uses: actions/upload-artifact@v4
+        with:
+          name: osiris-media3-1.5.0-ffmpeg-aar
+          path: dist/*.aar
+          if-no-files-found: error
