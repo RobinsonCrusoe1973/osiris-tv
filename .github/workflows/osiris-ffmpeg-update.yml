@@ -51,15 +51,19 @@ jobs:
           test -d "$FFMPEG_SRC"
           test -f "$JNI_DIR/build_ffmpeg.sh"
           chmod +x "$JNI_DIR/build_ffmpeg.sh"
-          if [ ! -e "$MODULE_DIR/ffmpeg" ]; then
-            ln -s "$FFMPEG_SRC" "$MODULE_DIR/ffmpeg"
-          fi
-          grep -n -C 5 "androideabi" "$JNI_DIR/build_ffmpeg.sh" || true
+
+          mkdir -p "$MODULE_DIR/jni"
+          rm -rf "$MODULE_DIR/jni/ffmpeg"
+          ln -s "$FFMPEG_SRC" "$MODULE_DIR/jni/ffmpeg"
+
+          # Naprawa błędu sklejonego ABI w build_ffmpeg.sh (Media3 1.5.0) dla armeabi-v7a
+          sed -i 's/armv7a-linux-androideabi\${ANDROID_ABI}-clang/armv7a-linux-androideabi21-clang/g' "$JNI_DIR/build_ffmpeg.sh"
+          sed -i 's/armv7a-linux-androideabi\${ANDROID_ABI}-/armv7a-linux-androideabi21-/g' "$JNI_DIR/build_ffmpeg.sh"
+
           cd "$JNI_DIR"
-          export ENABLED_DECODERS="ac3 eac3 mp3 mp2 aac"
           for abi in armeabi-v7a arm64-v8a; do
             echo "=== Building FFmpeg for $abi ==="
-            ./build_ffmpeg.sh "$MODULE_DIR" "$ANDROID_NDK" "$HOST_PLATFORM" "$abi"
+            ./build_ffmpeg.sh "$MODULE_DIR" "$ANDROID_NDK" "$HOST_PLATFORM" "$abi" --enable-decoder=ac3 --enable-decoder=eac3 --enable-decoder=mp3 --enable-decoder=mp2 --enable-decoder=aac
           done
 
       - name: Assemble decoder_ffmpeg AAR
