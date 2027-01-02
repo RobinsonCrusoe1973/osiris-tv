@@ -68,7 +68,7 @@ jobs:
           cd "$JNI_DIR"
           for abi in armeabi-v7a arm64-v8a; do
             echo "=== Building FFmpeg for $abi ==="
-            ./build_ffmpeg.sh "$MODULE_DIR" "$ANDROID_NDK" "$HOST_PLATFORM" "$abi" --enable-decoder=ac3 --enable-decoder=eac3 --enable-decoder=mp3 --enable-decoder=mp2 --enable-decoder=aac
+            ./build_ffmpeg.sh "$MODULE_DIR" "$ANDROID_NDK" "$HOST_PLATFORM" "$abi" ac3 eac3 mp3 mp2 aac dca
           done
 
       - name: Assemble decoder_ffmpeg AAR
@@ -78,6 +78,38 @@ jobs:
           grep -i "ffmpeg" settings.gradle gradle.properties 2>/dev/null || true
           PROJ=$(./gradlew projects --console=plain 2>/dev/null | grep -oE ":(lib-)?decoder[-_]ffmpeg" | head -n 1 || true)
           echo "Detected Gradle project: ${PROJ:-<fallback>}"
+          MODULE_DIR="$PWD/libraries/decoder_ffmpeg"
+          JNI_DIR="$MODULE_DIR/src/main/jni"
+          echo "=== JNI / libs check ==="
+          find "$MODULE_DIR" -maxdepth 4 \( -name "CMakeLists.txt" -o -name "Android.mk" -o -name "*.a" -o -name "*.so" \) | head -n 60
+
+          CMAKE_BIN="$ANDROID_NDK/prebuilt/linux-x86_64/bin/cmake"
+          if [ ! -x "$CMAKE_BIN" ]; then
+            CMAKE_BIN="$(command -v cmake || true)"
+          fi
+          if [ -f "$JNI_DIR/CMakeLists.txt" ] && [ -n "$CMAKE_BIN" ]; then
+            for abi in armeabi-v7a arm64-v8a; do
+              BUILD_DIR="$MODULE_DIR/.cxx_ffmpeg/$abi"
+              mkdir -p "$BUILD_DIR" "$MODULE_DIR/src/main/jniLibs/$abi"
+              "$CMAKE_BIN" \
+                -H"$JNI_DIR" \
+                -B"$BUILD_DIR" \
+                -DCMAKE_TOOLCHAIN_FILE="$ANDROID_NDK/build/cmake/android.toolchain.cmake" \
+                -DANDROID_ABI="$abi" \
+                -DANDROID_PLATFORM=android-21 \
+                -DANDROID_STL=c++_static \
+                -G Ninja 2>/dev/null || "$CMAKE_BIN" \
+                -H"$JNI_DIR" \
+                -B"$BUILD_DIR" \
+                -DCMAKE_TOOLCHAIN_FILE="$ANDROID_NDK/build/cmake/android.toolchain.cmake" \
+                -DANDROID_ABI="$abi" \
+                -DANDROID_PLATFORM=android-21 \
+                -DANDROID_STL=c++_static
+              "$CMAKE_BIN" --build "$BUILD_DIR" --parallel
+              find "$BUILD_DIR" -name "*.so" -exec cp -v {} "$MODULE_DIR/src/main/jniLibs/$abi/" \;
+            done
+          fi
+
           if [ -n "$PROJ" ]; then
             ./gradlew "${PROJ}:bundleReleaseAar" --console=plain
           else
@@ -92,6 +124,15 @@ jobs:
           find media3/libraries -type f -name "*release*.aar" -exec cp -v {} dist/ \; 2>/dev/null || true
           ls -la dist/
           ls -1 dist/*.aar >/dev/null 2>&1
+          python3 - <<'PY'
+import glob, zipfile
+for path in glob.glob("dist/*.aar"):
+    with zipfile.ZipFile(path) as zf:
+        sos = [n for n in zf.namelist() if n.startswith("jni/") and n.endswith(".so")]
+        print(path, "SO count:", len(sos), sos)
+        if not sos:
+            raise SystemExit(1)
+PY
 
       - name: Upload AAR
         uses: actions/upload-artifact@v4
