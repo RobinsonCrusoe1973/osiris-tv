@@ -2,6 +2,9 @@ name: Osiris TV - Build FFmpeg AAR & Release APK
 
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - main
 
 jobs:
   build-ffmpeg-aar:
@@ -44,8 +47,6 @@ jobs:
           set -e
           MEDIA3_DIR="$PWD/media3"
           MODULE_DIR="$MEDIA3_DIR/libraries/decoder_ffmpeg"
-          ENABLED_DECODERS="--enable-decoder=ac3 --enable-decoder=eac3 --enable-decoder=mp3 --enable-decoder=mp2 --enable-decoder=aac"
-
           JNI_DIR="$MODULE_DIR/src/main/jni"
           FFMPEG_SRC="$PWD/ffmpeg"
           test -d "$FFMPEG_SRC"
@@ -56,7 +57,6 @@ jobs:
           rm -rf "$MODULE_DIR/jni/ffmpeg"
           ln -s "$FFMPEG_SRC" "$MODULE_DIR/jni/ffmpeg"
 
-          sed -n '55,95p' "$JNI_DIR/build_ffmpeg.sh"
           sed -i 's/^set -eu$/set -e/' "$JNI_DIR/build_ffmpeg.sh"
           sed -i 's/armv7a-linux-androideabi\${ANDROID_ABI}-clang/armv7a-linux-androideabi21-clang/g' "$JNI_DIR/build_ffmpeg.sh"
           sed -i 's/armv7a-linux-androideabi\${ANDROID_ABI}-/armv7a-linux-androideabi21-/g' "$JNI_DIR/build_ffmpeg.sh"
@@ -72,42 +72,23 @@ jobs:
           done
 
       - name: Assemble decoder_ffmpeg AAR
+        env:
+          ANDROID_NDK: "${{ env.ANDROID_NDK_HOME }}"
         run: |
           set -e
           cd media3
-          grep -i "ffmpeg" settings.gradle gradle.properties 2>/dev/null || true
           PROJ=$(./gradlew projects --console=plain 2>/dev/null | grep -oE ":(lib-)?decoder[-_]ffmpeg" | head -n 1 || true)
           echo "Detected Gradle project: ${PROJ:-<fallback>}"
           MODULE_DIR="$PWD/libraries/decoder_ffmpeg"
           JNI_DIR="$MODULE_DIR/src/main/jni"
-          echo "=== JNI / libs check ==="
-          find "$MODULE_DIR" -maxdepth 4 \( -name "CMakeLists.txt" -o -name "Android.mk" -o -name "*.a" -o -name "*.so" \) | head -n 60
 
-          CMAKE_BIN="$ANDROID_NDK/prebuilt/linux-x86_64/bin/cmake"
-          if [ ! -x "$CMAKE_BIN" ]; then
-            CMAKE_BIN="$(command -v cmake || true)"
-          fi
-          if [ -f "$JNI_DIR/CMakeLists.txt" ] && [ -n "$CMAKE_BIN" ]; then
-            for abi in armeabi-v7a arm64-v8a; do
-              BUILD_DIR="$MODULE_DIR/.cxx_ffmpeg/$abi"
-              mkdir -p "$BUILD_DIR" "$MODULE_DIR/src/main/jniLibs/$abi"
-              "$CMAKE_BIN" \
-                -H"$JNI_DIR" \
-                -B"$BUILD_DIR" \
-                -DCMAKE_TOOLCHAIN_FILE="$ANDROID_NDK/build/cmake/android.toolchain.cmake" \
-                -DANDROID_ABI="$abi" \
-                -DANDROID_PLATFORM=android-21 \
-                -DANDROID_STL=c++_static \
-                -G Ninja 2>/dev/null || "$CMAKE_BIN" \
-                -H"$JNI_DIR" \
-                -B"$BUILD_DIR" \
-                -DCMAKE_TOOLCHAIN_FILE="$ANDROID_NDK/build/cmake/android.toolchain.cmake" \
-                -DANDROID_ABI="$abi" \
-                -DANDROID_PLATFORM=android-21 \
-                -DANDROID_STL=c++_static
-              "$CMAKE_BIN" --build "$BUILD_DIR" --parallel
-              find "$BUILD_DIR" -name "*.so" -exec cp -v {} "$MODULE_DIR/src/main/jniLibs/$abi/" \;
-            done
+          NDK_BUILD="$ANDROID_NDK/ndk-build"
+          if [ -f "$JNI_DIR/Android.mk" ] && [ -x "$NDK_BUILD" ]; then
+            "$NDK_BUILD" -C "$JNI_DIR" \
+              APP_ABI="armeabi-v7a arm64-v8a" \
+              APP_PLATFORM=android-21 \
+              NDK_LIBS_OUT="$MODULE_DIR/src/main/jniLibs" \
+              -j4
           fi
 
           if [ -n "$PROJ" ]; then
@@ -118,8 +99,8 @@ jobs:
 
       - name: Collect AAR artifact
         run: |
+          set -e
           mkdir -p dist
-          find media3 -type f -name "*.aar" -print
           find media3 -type f -path "*ffmpeg*.aar" -exec cp -v {} dist/ \;
           find media3/libraries -type f -name "*release*.aar" -exec cp -v {} dist/ \; 2>/dev/null || true
           ls -la dist/
