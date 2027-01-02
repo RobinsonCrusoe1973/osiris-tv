@@ -56,7 +56,8 @@ jobs:
           rm -rf "$MODULE_DIR/jni/ffmpeg"
           ln -s "$FFMPEG_SRC" "$MODULE_DIR/jni/ffmpeg"
 
-          # Naprawa błędu sklejonego ABI w build_ffmpeg.sh (Media3 1.5.0) dla armeabi-v7a
+          sed -n '55,95p' "$JNI_DIR/build_ffmpeg.sh"
+          sed -i 's/^set -eu$/set -e/' "$JNI_DIR/build_ffmpeg.sh"
           sed -i 's/armv7a-linux-androideabi\${ANDROID_ABI}-clang/armv7a-linux-androideabi21-clang/g' "$JNI_DIR/build_ffmpeg.sh"
           sed -i 's/armv7a-linux-androideabi\${ANDROID_ABI}-/armv7a-linux-androideabi21-/g' "$JNI_DIR/build_ffmpeg.sh"
 
