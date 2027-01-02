@@ -1,0 +1,63 @@
+﻿name: Osiris TV - Build FFmpeg AAR & Release APK
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build-ffmpeg-aar:
+    runs-on: ubuntu-24.04
+    env:
+      MEDIA3_VERSION: "1.5.0"
+      FFMPEG_VERSION: "6.0"
+    steps:
+      - name: Checkout androidx/media (1.5.0)
+        uses: actions/checkout@v4
+        with:
+          repository: androidx/media
+          ref: "1.5.0"
+          path: media3
+
+      - name: Setup Android SDK & NDK
+        uses: android-actions/setup-android@v3
+        with:
+          ndk-version: "27.1.12297006"
+
+      - name: Checkout FFmpeg
+        uses: actions/checkout@v4
+        with:
+          repository: FFmpeg/FFmpeg
+          ref: "n${{ env.FFMPEG_VERSION }}"
+          path: ffmpeg
+
+      - name: Build FFmpeg native libs (armeabi-v7a, arm64-v8a)
+        env:
+          ANDROID_NDK: "${{ env.ANDROID_NDK_HOME }}"
+          HOST_PLATFORM: "linux-x86_64"
+        run: |
+          set -e
+          MEDIA3_DIR="$PWD/media3"
+          MODULE_DIR="$MEDIA3_DIR/libraries/decoder_ffmpeg"
+          ENABLED_DECODERS="--enable-decoder=ac3 --enable-decoder=eac3 --enable-decoder=mp3 --enable-decoder=mp2 --enable-decoder=aac"
+
+          cd "$MODULE_DIR"
+          for abi in armeabi-v7a arm64-v8a; do
+            ./init_ffmpeg.sh "$MODULE_DIR" "$ANDROID_NDK" "$HOST_PLATFORM" "$abi"
+            ./build_ffmpeg.sh "$MODULE_DIR" "$ANDROID_NDK" "$HOST_PLATFORM" "$abi" $ENABLED_DECODERS
+          done
+
+      - name: Assemble decoder_ffmpeg AAR
+        run: |
+          set -e
+          cd media3
+          ./gradlew :libraries:decoder_ffmpeg:bundleReleaseAar
+
+      - name: Collect AAR artifact
+        run: |
+          mkdir -p dist
+          find media3/libraries/decoder_ffmpeg/build/outputs/aar -name "*.aar" -exec cp {} dist/ \;
+
+      - name: Upload AAR
+        uses: actions/upload-artifact@v4
+        with:
+          name: osiris-media3-1.5.0-ffmpeg-aar
+          path: dist/*.aar
